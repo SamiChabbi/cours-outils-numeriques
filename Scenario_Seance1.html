@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Séance 1 — Projet Alpha : le scénario</title>
+<style>
+  :root{--bleu:#1a56db;--vert:#0e9f6e;--orange:#e3a008;--rouge:#e02424;--gris:#6b7280;--fond:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:#111827;font-size:18px;line-height:1.5}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;padding:.6em 1em;z-index:5}
+  .barre{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin-top:.4em}
+  .barre div{height:100%;background:linear-gradient(90deg,var(--bleu),var(--vert));width:0;transition:width .4s}
+  .haut{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap}
+  .pastilles{display:flex;gap:.35em;flex-wrap:wrap}
+  .pastilles button{border:2px solid #d1d5db;background:#fff;border-radius:99px;padding:.15em .65em;font-size:.85em;cursor:pointer}
+  .pastilles button.actif{border-color:var(--bleu);color:var(--bleu);font-weight:700}
+  .pastilles button.fini{background:var(--vert);border-color:var(--vert);color:#fff}
+  main{max-width:900px;margin:1.2em auto;padding:0 1em 6em}
+  section{display:none;animation:entre .35s}
+  section.visible{display:block}
+  @keyframes entre{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  h1{font-size:1.7em;margin:.2em 0}
+  .duree{display:inline-block;background:#e0e7ff;color:#3730a3;border-radius:6px;padding:0 .5em;font-size:.8em;font-weight:600}
+  .carte{background:#fff;border-radius:14px;padding:1em 1.2em;margin:1em 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .theorie{border-left:6px solid var(--bleu)}
+  .mission{border-left:6px solid var(--vert)}
+  .piege{border-left:6px solid var(--rouge);background:#fff5f5}
+  .quiz{border-left:6px solid var(--orange)}
+  .carte h2{font-size:1.1em;margin:0 0 .5em}
+  .etape{display:flex;gap:.7em;align-items:flex-start;padding:.45em .3em;border-radius:8px;cursor:pointer}
+  .etape:hover{background:#f0fdf4}
+  .etape input{width:1.3em;height:1.3em;margin-top:.2em;flex:none;accent-color:var(--vert);cursor:pointer}
+  .etape.coche span{color:var(--gris);text-decoration:line-through}
+  .qui{display:inline-block;font-size:.75em;font-weight:700;border-radius:5px;padding:0 .4em;margin-right:.3em;vertical-align:1px}
+  .lui{background:#dbeafe;color:#1e40af}
+  .moi{background:#fce7f3;color:#9d174d}
+  .clic{background:#f3f4f6;border:1px solid #d1d5db;border-radius:5px;padding:0 .3em;font-weight:600;white-space:nowrap}
+  code{background:#111827;color:#a7f3d0;border-radius:5px;padding:0 .35em;font-size:.9em}
+  .verif{margin-top:.6em;padding:.5em .8em;background:#ecfdf5;border-radius:8px;font-size:.95em}
+  details{margin-top:.5em}
+  summary{cursor:pointer;font-weight:600;color:var(--orange)}
+  .rep{margin-top:.4em;padding:.5em .8em;background:#fffbeb;border-radius:8px}
+  .aide{font-size:.85em;color:var(--gris);margin-top:.4em}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e5e7eb;display:flex;justify-content:space-between;padding:.6em 1em}
+  nav button{font-size:1em;padding:.5em 1.2em;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+  #prec{background:#e5e7eb}
+  #suiv{background:var(--bleu);color:#fff}
+  .bravo{font-size:3em;text-align:center}
+  table{border-collapse:collapse;width:100%;font-size:.95em}
+  td,th{border:1px solid #e5e7eb;padding:.35em .6em;text-align:left}
+  th{background:#f9fafb}
+</style>
+</head>
+<body>
+<header>
+  <div class="haut">
+    <strong>🚀 Projet Alpha — séance 1</strong>
+    <div class="pastilles" id="pastilles"></div>
+  </div>
+  <div class="barre"><div id="barre"></div></div>
+</header>
+
+<main>
+
+<!-- ============ 0 ============ -->
+<section data-titre="Départ">
+  <h1>🎬 Le scénario</h1>
+  <div class="carte">
+    <p>Vous lancez <b>Projet Alpha</b> : une application, avec <b>un développeur</b> et <b>un client</b>.
+    Pendant 2 heures, on le monte pour de vrai dans Google, et à chaque étape vous apprenez la notion qui va avec.</p>
+    <p>Deux comptes, deux écrans :</p>
+    <p><span class="qui lui">VOUS</span> le chef de projet, sur votre compte Google.<br>
+       <span class="qui moi">MOI</span> je joue le développeur, puis le client, sur mon compte.</p>
+    <p>Chaque mission : <b>30 secondes de théorie</b> → <b>vous cliquez</b> → <b>une question piège</b>. On coche au fur et à mesure.</p>
+  </div>
+  <div class="carte mission">
+    <h2>✅ Avant de commencer (2 min)</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ouvrez <b>Google Chrome</b> et allez sur <code>drive.google.com</code>, connecté à votre compte.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dites-moi si votre compte est un Gmail perso (…@gmail.com) ou un compte d'entreprise. Deux fonctions du jour (Drive partagé, attribuer une tâche) n'existent qu'en compte d'entreprise.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je vous donne mon adresse : c'est celle du « développeur ».</span></label>
+  </div>
+  <p class="aide">Les intitulés de menus ont été vérifiés le 13/12/2026 sur l'aide officielle Google (support.google.com, en français). Google renomme parfois un bouton : s'il n'est pas là, cherchez un mot proche.</p>
+</section>
+
+<!-- ============ 1 ============ -->
+<section data-titre="1 Ranger">
+  <h1>🗂️ Mission 1 — Construire le classeur <span class="duree">15 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <p>Des dossiers dans des dossiers, ça s'appelle une <b>arborescence</b>. Le chemin pour arriver à un fichier, c'est son <b>chemin d'accès</b> : <code>Mon Drive › Projet Alpha › 02_Livrables</code>.</p>
+    <p>Drive trie les noms <b>par ordre alphabétique</b>. Donc :</p>
+    <ul>
+      <li>un <b>numéro devant</b> le dossier impose l'ordre : <code>01_</code>, <code>02_</code>…</li>
+      <li>une date écrite <b>AAAA-MM-JJ</b> (année d'abord) se trie toute seule dans l'ordre chronologique. <code>14-12-2026</code> ne se trie pas, <code>2026-12-14</code> si.</li>
+    </ul>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> En haut à gauche : <span class="clic">+ Nouveau</span> › <span class="clic">Nouveau dossier</span>. Nom : <code>Projet Alpha</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Double-cliquez dessus pour entrer, puis créez 3 sous-dossiers : <code>01_Admin</code>, <code>02_Livrables</code>, <code>03_Reunions</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans <code>03_Reunions</code> : <span class="clic">+ Nouveau</span> › <span class="clic">Google Docs</span>. Renommez-le (cliquez sur « Document sans titre » en haut à gauche) : <code>2026-12-14_Brief_Projet-Alpha</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Écrivez 3 lignes dedans (objectif de l'appli, date de livraison, budget). On s'en sert juste après.</span></label>
+    <div class="verif">👀 Vérif : en haut du Drive, le chemin affiché est <b>Mon Drive › Projet Alpha › 03_Reunions</b>.</div>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Vous avez <code>Reunion 3 janvier</code>, <code>Reunion 12 decembre</code>, <code>Reunion 20 novembre</code>. Dans quel ordre Drive les affiche-t-il ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">12 décembre, 20 novembre, 3 janvier : Drive compare les caractères, « 1 » avant « 2 » avant « 3 ». Le mois n'est pas compris. Avec <code>2026-11-20</code>, <code>2026-12-12</code>, <code>2027-01-03</code> l'ordre est le bon.</div></details>
+  </div>
+</section>
+
+<!-- ============ 2 ============ -->
+<section data-titre="2 Partager">
+  <h1>🔐 Mission 2 — Faire entrer le développeur <span class="duree">20 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <table>
+      <tr><th>Rôle</th><th>Il peut…</th></tr>
+      <tr><td><b>Lecteur</b></td><td>voir</td></tr>
+      <tr><td><b>Commentateur</b></td><td>voir + commenter + suggérer</td></tr>
+      <tr><td><b>Éditeur</b></td><td>tout modifier… <b>et, par défaut, repartager à qui il veut</b></td></tr>
+    </table>
+    <p><b>Héritage</b> : ce que vous donnez sur un dossier s'applique à tout ce qu'il contient, y compris les fichiers ajoutés plus tard.</p>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>02_Livrables</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span>. Tapez mon adresse, rôle <span class="clic">Commentateur</span>, <span class="clic">Envoyer</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre le dossier et j'essaie d'y créer un fichier → impossible. Je vous montre mon écran.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Repartagez et passez-moi en <span class="clic">Éditeur</span>. Je réessaie → ça marche.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la fenêtre de partage, cliquez sur la roue <span class="clic">⚙ Paramètres</span> et décochez <span class="clic">Autoriser les éditeurs à modifier les autorisations et à partager</span>. Maintenant, je ne peux plus inviter mon cousin.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Regardez la zone <b>Accès général</b> en bas : laissez <span class="clic">Limité</span>. L'autre choix, <span class="clic">Tous les utilisateurs disposant du lien</span>, ouvre le fichier à quiconque reçoit le lien, sans connexion.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Testez l'héritage : ouvrez le partage d'un fichier dans <code>02_Livrables</code>. Mon nom y est déjà : je l'ai reçu par le dossier. Essayez de me mettre en Lecteur sur ce seul fichier.</span></label>
+    <div class="verif">👀 Vérif : vous ne pouvez pas me donner <b>moins</b> sur le fichier que sur le dossier. Pour restreindre, il faut restreindre le dossier, ou sortir le fichier du dossier.</div>
+  </div>
+  <div class="carte piege">
+    <h2>🔥 Le piège classique</h2>
+    <p>Vous mettez le client en Éditeur « pour qu'il corrige une faute ». Il partage le dossier à son stagiaire, qui le partage à… Avec le réglage de l'étape 4 décoché, ça ne peut plus arriver.</p>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Le client doit pouvoir lire <b>et annoter</b> la maquette, sans rien casser. Quel rôle ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep"><b>Commentateur</b>. Il commente, il peut même proposer des modifications en mode suggestion, et c'est vous qui acceptez.</div></details>
+  </div>
+</section>
+
+<!-- ============ 3 ============ -->
+<section data-titre="3 Propriété">
+  <h1>👑 Mission 3 — À qui appartiennent les fichiers ? <span class="duree">15 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <p>Dans <b>Mon Drive</b>, chaque fichier a <b>un propriétaire</b> : celui qui l'a créé. Même dans <i>votre</i> dossier.</p>
+    <p>Si le développeur quitte le projet et supprime son compte, <b>ses</b> fichiers partent avec lui.</p>
+    <p>Deux parades : <b>transférer la propriété</b>, ou, en compte d'entreprise, un <b>Drive partagé</b>, où les fichiers appartiennent à l'équipe et plus à une personne.</p>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je crée un Google Sheets <code>Planning_Dev</code> dans <code>02_Livrables</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Regardez la colonne <b>Propriétaire</b> : c'est moi, pas vous. Pourtant c'est votre dossier.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je fais : clic droit › <span class="clic">Partager</span> › <span class="clic">Partager</span>, flèche à côté de votre nom › <span class="clic">Transférer la propriété</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Vous recevez un e-mail. Dans la barre de recherche de Drive, tapez <code>pendingowner:me</code>, clic droit sur le fichier › <span class="clic">Partager</span> › <span class="clic">Accepter</span>.</span></label>
+    <div class="verif">👀 Vérif : vous êtes propriétaire, et moi je suis redevenu <b>Éditeur</b>.</div>
+    <p class="aide">Limites : on ne peut transférer qu'à quelqu'un avec qui le fichier est déjà partagé, et pas d'un compte perso vers un compte d'entreprise ou d'école. Transférer un dossier ne transfère pas les fichiers qu'il contient.</p>
+  </div>
+  <div class="carte">
+    <h2>🏢 Si vous avez un compte d'entreprise : le Drive partagé</h2>
+    <p>Menu de gauche › <span class="clic">Drive partagés</span> › <span class="clic">+ Nouveau</span>. On y met des <b>membres</b> (5 rôles, jusqu'à Gestionnaire de contenu et Administrateur). Un fichier créé dedans appartient à l'équipe : le départ d'un membre ne change rien.</p>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Vous transférez la propriété du <b>dossier</b> <code>02_Livrables</code>. Le <code>Planning_Dev</code> créé par le dev est-il à vous ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">Non. Transférer un dossier ne transfère pas les fichiers qu'il contient : il faut le faire fichier par fichier.</div></details>
+  </div>
+</section>
+
+<!-- ============ 4 ============ -->
+<section data-titre="4 Raccourcis">
+  <h1>🔗 Mission 4 — Un fichier, deux endroits <span class="duree">10 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <p>Le brief doit apparaître dans <code>03_Reunions</code> <b>et</b> dans <code>02_Livrables</code>. Surtout pas de copie : deux copies divergent dès que l'une est modifiée.</p>
+    <p>Un <b>raccourci</b> est un lien qui renvoie vers le fichier. Il ne duplique rien, et <b>ne donne aucun accès</b> : celui qui n'a pas les droits sur le fichier ne pourra pas l'ouvrir.</p>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>2026-12-14_Brief_Projet-Alpha</code> › <span class="clic">Ajouter un raccourci à Drive</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Choisissez <code>02_Livrables</code> › <span class="clic">Ajouter un raccourci</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Version rapide : sélectionnez le fichier, <code>Ctrl+C</code>, allez dans le dossier, <code>Ctrl+Maj+V</code>. Dans Chrome uniquement ; sur Mac, essayez avec ⌘ à la place de Ctrl.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ajoutez un mot dans le brief, puis ouvrez-le par le raccourci.</span></label>
+    <div class="verif">👀 Vérif : le mot est là. C'est le même fichier. Le raccourci a une petite flèche sur son icône.</div>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Vous supprimez le raccourci. Le brief est-il supprimé ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">Non. On supprime seulement le lien ; le fichier reste à sa place dans <code>03_Reunions</code>.</div></details>
+  </div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section data-titre="5 À plusieurs">
+  <h1>✍️ Mission 5 — Relire le travail du dev sans rien casser <span class="duree">25 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <ul>
+      <li><b>Commentaire</b> : une remarque dans la marge, accrochée à un passage. On peut y <b>mentionner</b> quelqu'un avec <code>@</code> : il reçoit un e-mail.</li>
+      <li><b>Mode suggestion</b> (Docs) : les modifications apparaissent en couleur, en attente. L'auteur les <b>accepte</b> ou les <b>refuse</b>. C'est le « suivi des modifications » de Word.</li>
+      <li><b>Historique des versions</b> : Google enregistre tout, tout seul. On peut revenir en arrière, et <b>nommer</b> une version importante (« V1 envoyée au client »).</li>
+    </ul>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous : commenter</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans le brief, sélectionnez « date de livraison » › icône <span class="clic">Ajouter un commentaire</span> › écrivez <code>@</code> + mon adresse, puis « tu confirmes ? » › <span class="clic">Commenter</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois l'e-mail, je réponds dans le fil.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sujet réglé : cliquez sur la coche, <span class="clic">Fermer la discussion</span>. Le commentaire disparaît de la marge mais reste dans l'historique des commentaires (icône en haut à droite), d'où on peut le <span class="clic">Rouvrir</span>.</span></label>
+    <p class="aide">Compte d'entreprise uniquement : en cochant <span class="clic">Attribuer à</span> sous la mention, le commentaire devient une <b>tâche</b> pour la personne.</p>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous : le mode suggestion</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> En haut à droite, je passe de <span class="clic">Édition</span> à <span class="clic">Suggestion</span>, et je modifie le budget.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ma modification apparaît en couleur. Dans la marge, cliquez sur <span class="clic">✓</span> pour accepter ou <span class="clic">✗</span> pour refuser.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Pour tout traiter d'un coup : <span class="clic">Outils</span> › <span class="clic">Examiner les modifications suggérées</span> › <span class="clic">Tout accepter</span> ou <span class="clic">Tout refuser</span>.</span></label>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous : l'historique</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> En haut à droite, cliquez sur l'icône <span class="clic">Dernière modification</span> (l'horloge). À droite, la liste des versions, avec qui a modifié quoi, en couleur.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sélectionnez une version › <span class="clic">⋮ Plus</span> › <span class="clic">Nommer cette version</span> › <code>V1 envoyée au client</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Cochez <span class="clic">Afficher uniquement les versions ayant un nom</span> : seules les étapes importantes restent.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sur une version plus ancienne : <span class="clic">Restaurer cette version</span>. Rien n'est perdu : la version actuelle reste dans la liste.</span></label>
+    <div class="verif">👀 Vérif : la version « V1 envoyée au client » est en tête de la liste filtrée.</div>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Votre associé vous envoie un <b>.pptx</b> et vous voulez y travailler à plusieurs dans Google. Puis le client le veut en PowerPoint. Que faites-vous ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">On le convertit d'abord : <span class="clic">Fichier</span> › <span class="clic">Enregistrer au format Google Slides</span>. Pour le rendre en PowerPoint : <span class="clic">Fichier</span> › <span class="clic">Télécharger</span> › .pptx.</div></details>
+  </div>
+</section>
+
+<!-- ============ 6 ============ -->
+<section data-titre="6 Agenda">
+  <h1>📅 Mission 6 — Convoquer la réunion de lancement <span class="duree">15 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <ul>
+      <li><b>Inviter</b> à un événement ≠ <b>partager</b> son agenda. Inviter, c'est pour une réunion. Partager, c'est montrer tout son agenda (par exemple à une assistante).</li>
+      <li>Les <b>autorisations des invités</b> décident si les invités peuvent modifier l'événement, inviter d'autres personnes, voir la liste des invités.</li>
+      <li>Un document Drive <b>joint</b> à l'invitation <b>n'est pas automatiquement partagé</b> : Agenda vous demande quoi faire.</li>
+    </ul>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sur <code>calendar.google.com</code> : <span class="clic">+ Créer</span> › <span class="clic">Événement</span>. Titre : <code>Lancement Projet Alpha</code>, demain, 1 h.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ouvrez toutes les options de l'événement (bouton en bas de la petite fenêtre). Ajoutez mon adresse dans les invités.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> À droite, sous <b>Autorisations des invités</b> : laissez <span class="clic">Modifier l'événement</span> décoché, décochez <span class="clic">Inviter d'autres personnes</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Joignez le brief depuis Drive (icône de pièce jointe dans la description), puis <span class="clic">Enregistrer</span>. Lisez bien la fenêtre qui s'ouvre : elle demande si les invités doivent avoir accès au fichier.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois l'invitation. Au lieu de « Oui », je fais <span class="clic">Proposer un autre horaire</span> › <span class="clic">Envoyer la proposition</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Vous recevez ma proposition : vous l'acceptez ou non. Personne d'autre que vous n'a pu déplacer la réunion.</span></label>
+    <div class="verif">👀 Vérif : j'ouvre l'événement de mon côté, je ne peux pas le modifier.</div>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Vous cochez <b>Modifier l'événement</b> pour un invité. Que se passe-t-il pour les deux autres cases ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">Elles se cochent automatiquement : qui peut modifier l'événement peut aussi inviter et voir la liste.</div></details>
+  </div>
+</section>
+
+<!-- ============ 7 ============ -->
+<section data-titre="7 Gmail">
+  <h1>📬 Mission 7 — Que les e-mails du projet se rangent tout seuls <span class="duree">20 min</span></h1>
+  <div class="carte theorie">
+    <h2>⚡ 30 secondes de théorie</h2>
+    <ul>
+      <li>Un <b>libellé</b> n'est pas un dossier : c'est une <b>étiquette</b>. Un même e-mail peut en avoir plusieurs (« Projet Alpha » et « Factures »).</li>
+      <li><b>Archiver</b> = retirer de la boîte de réception sans supprimer. L'e-mail reste dans son libellé et dans « Tous les messages ».</li>
+      <li>Un <b>filtre</b> est une règle automatique : <b>SI</b> l'e-mail correspond à des critères, <b>ALORS</b> Gmail fait des actions (libellé, archive…).</li>
+    </ul>
+  </div>
+  <div class="carte mission">
+    <h2>🎯 À vous</h2>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je vous envoie 3 e-mails dont l'objet commence par <code>[Alpha]</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Panneau de gauche, à côté de <b>Libellés</b> : <span class="clic">+</span> (Nouveau libellé) › <code>Projet Alpha</code> › <span class="clic">Créer</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la barre de recherche, cliquez sur l'icône <span class="clic">Afficher les options de recherche</span> (à droite de la barre). Champ <b>Objet</b> : <code>[Alpha]</code> › <span class="clic">Rechercher</span>. Les 3 e-mails sortent.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Rouvrez les options › <span class="clic">Créer un filtre</span>. Cochez l'action qui applique le libellé et choisissez <code>Projet Alpha</code>, puis cochez l'action dont l'intitulé contient « Archiver ».</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Cochez aussi la case qui applique le filtre aux conversations déjà reçues, puis <span class="clic">Créer un filtre</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'envoie un 4ᵉ e-mail <code>[Alpha] test</code>.</span></label>
+    <div class="verif">👀 Vérif : il n'arrive <b>pas</b> dans la boîte de réception, il est directement dans <b>Projet Alpha</b>. 🎉</div>
+    <p class="aide">Pour modifier ou supprimer un filtre : ⚙ <span class="clic">Paramètres</span> › <span class="clic">Afficher tous les paramètres</span> › <span class="clic">Filtres et adresses bloquées</span>.</p>
+  </div>
+  <div class="carte">
+    <h2>🔎 Bonus : chercher comme un pro</h2>
+    <p>À taper directement dans la barre de recherche :</p>
+    <p><code>from:client@exemple.fr has:attachment</code> · <code>label:projet-alpha is:unread</code> · <code>older_than:1y</code> · <code>filename:pdf</code></p>
+  </div>
+  <div class="carte piege">
+    <h2>🔥 À savoir</h2>
+    <p>Si vous lisez dans Gmail une autre adresse (agence, école) via « Consulter d'autres comptes » (POP) ou Gmailify : Google arrête ces fonctions sur ordinateur en <b>janvier 2027</b>. À anticiper.</p>
+  </div>
+  <div class="carte quiz">
+    <h2>🧠 Question piège</h2>
+    <p>Un e-mail porte les libellés « Projet Alpha » et « Factures ». Vous supprimez le libellé « Factures ». L'e-mail est-il supprimé ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep">Non. Supprimer un libellé retire l'étiquette, pas les e-mails. L'e-mail garde « Projet Alpha ».</div></details>
+  </div>
+</section>
+
+<!-- ============ fin ============ -->
+<section data-titre="🏁">
+  <div class="bravo">🏆</div>
+  <h1 style="text-align:center">Projet Alpha est en place</h1>
+  <div class="carte">
+    <h2>⏱️ Défi chrono final (5 min) : sans regarder, en moins de 3 minutes</h2>
+    <label class="etape"><input type="checkbox"><span>Créer <code>04_Client</code> dans Projet Alpha et le partager à mon adresse en <b>Commentateur</b>.</span></label>
+    <label class="etape"><input type="checkbox"><span>Trouver dans Drive tous vos fichiers ouverts à tout le monde par lien : <code>sharedwith:public</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span>Nommer la version actuelle du brief <code>V2</code>.</span></label>
+    <label class="etape"><input type="checkbox"><span>Retrouver dans Gmail tous les e-mails du projet avec pièce jointe : <code>label:projet-alpha has:attachment</code>.</span></label>
+  </div>
+  <div class="carte">
+    <h2>📚 Pour revoir à tête reposée</h2>
+    <p>Chaque mission a sa fiche (cours + exercices corrigés) dans les dossiers <code>02</code> à <code>07</code> du dépôt.</p>
+  </div>
+</section>
+
+</main>
+
+<nav>
+  <button id="prec">← Précédent</button>
+  <button id="suiv">Suivant →</button>
+</nav>
+
+<script>
+const sections=[...document.querySelectorAll('section')];
+const pastilles=document.getElementById('pastilles');
+const cle='alpha-seance1';
+let etat=JSON.parse(localStorage.getItem(cle)||'{}');
+let courant=etat.page||0;
+const cases=[...document.querySelectorAll('.etape input')];
+cases.forEach((c,i)=>{c.checked=!!(etat.c&&etat.c[i]);maj(c);c.addEventListener('change',()=>{maj(c);sauver();progres();});});
+function maj(c){c.closest('.etape').classList.toggle('coche',c.checked);}
+sections.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.titre;b.onclick=()=>aller(i);pastilles.appendChild(b);});
+function sauver(){etat.c=cases.map(c=>c.checked);etat.page=courant;localStorage.setItem(cle,JSON.stringify(etat));}
+function progres(){
+  document.getElementById('barre').style.width=(100*cases.filter(c=>c.checked).length/cases.length)+'%';
+  sections.forEach((s,i)=>{const cs=[...s.querySelectorAll('.etape input')];const b=pastilles.children[i];
+    b.classList.toggle('fini',cs.length>0&&cs.every(c=>c.checked));b.classList.toggle('actif',i===courant);});
+}
+function aller(i){courant=Math.max(0,Math.min(sections.length-1,i));
+  sections.forEach((s,j)=>s.classList.toggle('visible',j===courant));
+  document.getElementById('prec').style.visibility=courant?'visible':'hidden';
+  document.getElementById('suiv').style.visibility=courant<sections.length-1?'visible':'hidden';
+  window.scrollTo(0,0);sauver();progres();}
+document.getElementById('prec').onclick=()=>aller(courant-1);
+document.getElementById('suiv').onclick=()=>aller(courant+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
+  if(e.key==='ArrowRight')aller(courant+1);if(e.key==='ArrowLeft')aller(courant-1);});
+aller(courant);
+</script>
+</body>
+</html>
