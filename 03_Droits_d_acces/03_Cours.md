@@ -40,10 +40,10 @@ Au-dessus de ces trois rôles, il y a le **propriétaire** (voir le cours sur Mo
 
 ### Deux réglages à connaître
 
-Dans la fenêtre **Partager**, l'icône **Paramètres** (la roue dentée) permet de restreindre ce que les autres peuvent faire :
+Dans la fenêtre **Partager**, l'icône **Paramètres** (la roue dentée) donne accès à deux réglages. **Par défaut, les deux sont cochés.**
 
-- décocher **« Autoriser les éditeurs à modifier les autorisations et à partager »** : les éditeurs peuvent toujours modifier le contenu, mais plus partager le fichier à d'autres personnes ;
-- dans **« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »**, décocher **Commentateurs et lecteurs** : ils pourront consulter le fichier, mais pas le télécharger, l'imprimer ni le copier.
+- **« Autoriser les éditeurs à modifier les autorisations et à partager »** : coché, chaque éditeur peut inviter d'autres personnes et changer leurs rôles, sans demander au propriétaire. Pour rester seul à décider qui entre, on le décoche.
+- **« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »** : quand la case **Commentateurs et lecteurs** est cochée, ceux qui n'ont qu'un accès en lecture peuvent quand même télécharger le fichier, l'imprimer et copier son texte, donc en garder une copie hors de Drive. Pour qu'ils puissent seulement consulter, on la décoche.
 
 ### Le bon réflexe : le rôle le plus bas qui suffit
 
