@@ -98,7 +98,7 @@ Google garde automatiquement les **versions successives** d'un fichier : à chaq
 
 ### Consulter, restaurer, nommer
 
-- **Ouvrir l'historique :** en haut à droite, cliquer sur l'icône **Historique des versions** (« Dernière modification »), ou **Fichier** > **Historique des versions** > **Afficher l'historique des versions**. Les versions s'affichent à droite.
+- **Ouvrir l'historique :** en haut à droite, cliquer sur l'icône **Historique des versions** (« Dernière modification »). Les versions s'affichent à droite.
 - **Restaurer** une ancienne version : la sélectionner, puis **Restaurer cette version**. Les versions plus récentes ne sont pas perdues, elles restent dans l'historique.
 - **Nommer** une version importante : la sélectionner, puis **Plus** (les trois points) > **Nommer cette version**. Par exemple « Présentée au comité du 3 février ». L'option **Afficher uniquement les versions ayant un nom** permet de ne voir qu'elles. On peut nommer jusqu'à 40 versions dans un Docs et 15 dans un Sheets.
 - **Repartir d'une version** sans toucher au fichier : **Plus** > **Créer une copie**.

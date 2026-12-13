@@ -68,7 +68,7 @@ Le fichier « Tarifs 2026 » est rangé dans le projet Alpha. Il doit aussi appa
 ✅ **Résolution**
 
 1. Il y aura **deux fichiers indépendants** : une mise à jour des tarifs dans l'un ne sera pas faite dans l'autre.
-2. Créer un **raccourci** dans Beta : clic droit > **Organiser** > **Ajouter un raccourci**.
+2. Créer un **raccourci** dans Beta : clic droit > **Ajouter un raccourci à Drive**, choisir Beta, puis **Ajouter un raccourci**.
 3. **Pas forcément** : un raccourci ne donne aucun droit. Il faut leur partager le fichier d'origine.
 
 💡 **Explication**

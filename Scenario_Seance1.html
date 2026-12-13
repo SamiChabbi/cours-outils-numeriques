@@ -28,6 +28,8 @@
   .piege{border-left:6px solid var(--rouge);background:#fff5f5}
   .quiz{border-left:6px solid var(--orange)}
   .carte h2{font-size:1.1em;margin:0 0 .5em}
+  .theorie h3{font-size:1em;color:var(--bleu);margin:1.1em 0 .3em}
+  .pourvous{background:#eef2ff;border-radius:8px;padding:.6em .8em;margin-top:1em}
   .etape{display:flex;gap:.7em;align-items:flex-start;padding:.45em .3em;border-radius:8px;cursor:pointer}
   .etape:hover{background:#f0fdf4}
   .etape input{width:1.3em;height:1.3em;margin-top:.2em;flex:none;accent-color:var(--vert);cursor:pointer}
@@ -72,7 +74,7 @@
     <p>Deux comptes, deux écrans :</p>
     <p><span class="qui lui">VOUS</span> le chef de projet, sur votre compte Google.<br>
        <span class="qui moi">MOI</span> je joue le développeur, puis le client, sur mon compte.</p>
-    <p>Chaque mission : <b>30 secondes de théorie</b> → <b>vous cliquez</b> → <b>une question piège</b>. On coche au fur et à mesure.</p>
+    <p>Chaque mission : <b>la notion</b> (le problème, le vrai mot, comment ça marche) → <b>vous cliquez</b> → <b>une question piège</b>. On coche au fur et à mesure.</p>
   </div>
   <div class="carte mission">
     <h2>✅ Avant de commencer (2 min)</h2>
@@ -85,15 +87,32 @@
 
 <!-- ============ 1 ============ -->
 <section data-titre="1 Ranger">
-  <h1>🗂️ Mission 1 — Construire le classeur <span class="duree">15 min</span></h1>
+  <h1>🗂️ Mission 1 — Construire le classeur <span class="duree">20 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <p>Des dossiers dans des dossiers, ça s'appelle une <b>arborescence</b>. Le chemin pour arriver à un fichier, c'est son <b>chemin d'accès</b> : <code>Mon Drive › Projet Alpha › 02_Livrables</code>.</p>
-    <p>Drive trie les noms <b>par ordre alphabétique</b>. Donc :</p>
-    <ul>
-      <li>un <b>numéro devant</b> le dossier impose l'ordre : <code>01_</code>, <code>02_</code>…</li>
-      <li>une date écrite <b>AAAA-MM-JJ</b> (année d'abord) se trie toute seule dans l'ordre chronologique. <code>14-12-2026</code> ne se trie pas, <code>2026-12-14</code> si.</li>
-    </ul>
+<h2>📖 La notion : arborescence et convention de nommage</h2>
+<p><b>Le problème.</b> Dans un projet à plusieurs, chacun range à sa façon. Le même budget existe à trois endroits sous trois noms (« Budget », « Budget v2 », « Budget final »), personne ne sait lequel est le bon, et on finit par redemander le fichier par e-mail. Ranger n'est pas une question d'outil : c'est une <b>méthode</b>, qui repose sur deux notions.</p>
+<h3>1. L'arborescence</h3>
+<p>C'est l'organisation des dossiers les uns dans les autres. On l'appelle ainsi parce qu'elle a la forme d'un <b>arbre</b> :</p>
+<ul>
+<li>tout en haut, le dossier de départ : la <b>racine</b> (ici, le dossier du projet) ;</li>
+<li>chaque dossier peut contenir des fichiers et d'autres dossiers : ses <b>sous-dossiers</b> ;</li>
+<li>le <b>chemin</b> d'un fichier est la suite des dossiers à ouvrir pour l'atteindre. Drive l'affiche en haut de la page, et chaque étape est cliquable pour remonter.</li>
+</ul>
+<p>Trois principes pour la concevoir :</p>
+<ul>
+<li><b>La même structure pour tous les projets.</b> On sait où chercher sans réfléchir, et un nouveau venu s'y retrouve tout de suite.</li>
+<li><b>Peu de niveaux</b>, trois ou quatre au plus. Une arborescence large et peu profonde se parcourt plus vite qu'une arborescence étroite et profonde.</li>
+<li><b>Ranger selon qui doit avoir accès.</b> Les droits d'un dossier s'appliquent à tout ce qu'il contient (mission 2). Ce que le client ne doit pas voir va dans un dossier à part.</li>
+</ul>
+<h3>2. La convention de nommage</h3>
+<p>C'est une règle fixée à l'avance pour écrire le nom des fichiers, et appliquée par tous. Exemple : <code>AAAA-MM-JJ_Projet_Objet</code>, qui donne <code>2026-12-14_Alpha_Brief</code>.</p>
+<ul>
+<li><b>La date d'abord, année puis mois puis jour.</b> Drive classe les noms par ordre alphabétique, caractère par caractère : il ne comprend pas les dates. Quand l'année vient en premier, puis le mois, puis le jour, l'ordre alphabétique est aussi l'ordre chronologique. Avec <code>14-12-2026</code>, le tri se fait d'abord sur le jour : tous les « 14 » de tous les mois se retrouvent ensemble.</li>
+<li><b>Le nom du projet</b>, pour reconnaître le fichier même hors de son dossier : en pièce jointe, dans un résultat de recherche.</li>
+<li><b>Des numéros devant les dossiers</b> (<code>01_</code>, <code>02_</code>…). Les chiffres passent avant les lettres, ce qui impose l'ordre voulu au lieu de l'ordre alphabétique des mots. On écrit toujours deux chiffres (<code>01</code>, pas <code>1</code>) pour que tous les logiciels les rangent de la même façon.</li>
+<li><b>Jamais « final », « v2 », « définitif ».</b> Un Google Docs garde toutes ses versions dans son <b>historique</b> (mission 5) : un seul fichier suffit.</li>
+</ul>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> la structure et la convention se fixent <b>au démarrage</b>, par vous, et s'écrivent dans le brief. Sinon, chacun invente la sienne.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -105,8 +124,8 @@
   </div>
   <div class="carte quiz">
     <h2>🧠 Question piège</h2>
-    <p>Vous avez <code>Reunion 3 janvier</code>, <code>Reunion 12 decembre</code>, <code>Reunion 20 novembre</code>. Dans quel ordre Drive les affiche-t-il ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">12 décembre, 20 novembre, 3 janvier : Drive compare les caractères, « 1 » avant « 2 » avant « 3 ». Le mois n'est pas compris. Avec <code>2026-11-20</code>, <code>2026-12-12</code>, <code>2027-01-03</code> l'ordre est le bon.</div></details>
+    <p>Dans <code>03_Reunions</code>, vous avez 3 fichiers : <code>Reunion janvier</code>, <code>Reunion fevrier</code>, <code>Reunion mars</code>. Vous triez par nom. Dans quel ordre Drive les affiche-t-il ?</p>
+    <details><summary>Voir la réponse</summary><div class="rep"><code>Reunion fevrier</code>, <code>Reunion janvier</code>, <code>Reunion mars</code>. Drive range par ordre alphabétique : « f » avant « j » avant « m ». Il ne sait pas que janvier vient avant février.<br><br>La parade : écrire la date en chiffres, année d'abord. Les 3 mêmes fichiers deviennent <code>2027-01_Reunion</code>, <code>2027-02_Reunion</code>, <code>2027-03_Reunion</code>, et l'ordre alphabétique est alors l'ordre du calendrier.</div></details>
   </div>
 </section>
 
@@ -114,14 +133,37 @@
 <section data-titre="2 Partager">
   <h1>🔐 Mission 2 — Faire entrer le développeur <span class="duree">20 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <table>
-      <tr><th>Rôle</th><th>Il peut…</th></tr>
-      <tr><td><b>Lecteur</b></td><td>voir</td></tr>
-      <tr><td><b>Commentateur</b></td><td>voir + commenter + suggérer</td></tr>
-      <tr><td><b>Éditeur</b></td><td>tout modifier… <b>et, par défaut, repartager à qui il veut</b></td></tr>
-    </table>
-    <p><b>Héritage</b> : ce que vous donnez sur un dossier s'applique à tout ce qu'il contient, y compris les fichiers ajoutés plus tard.</p>
+<h2>📖 La notion : rôles, héritage, accès général</h2>
+<p><b>Le problème.</b> On partage « pour que ce soit plus simple » : tout le monde en Éditeur, ou un lien ouvert envoyé par e-mail. Quelques semaines plus tard, un paragraphe a disparu, le document circule chez des personnes extérieures au projet, et on ne sait plus qui peut faire quoi. Pour maîtriser ses partages, il faut comprendre trois notions.</p>
+<h3>1. Le rôle</h3>
+<p>Partager, c'est ajouter une personne (une adresse e-mail) à un fichier ou un dossier, en lui donnant un <b>rôle</b> : l'ensemble de ce qu'elle a le droit de faire. Chaque rôle contient le précédent.</p>
+<table>
+<tr><th>Rôle</th><th>Ce qu'il permet</th></tr>
+<tr><td><b>Lecteur</b></td><td>Ouvrir et lire. Dans un dossier : ouvrir les fichiers qu'il contient. Ni modifier, ni commenter, ni partager.</td></tr>
+<tr><td><b>Commentateur</b></td><td>En plus : ajouter des <b>commentaires</b> et des <b>suggestions</b> de modification. Il propose, il n'impose rien.</td></tr>
+<tr><td><b>Éditeur</b></td><td>En plus : <b>modifier</b>. Dans un dossier : ajouter, déplacer, supprimer des fichiers. <b>Par défaut, il peut aussi partager</b> et changer les autorisations des autres.</td></tr>
+</table>
+<p>Au-dessus, il y a le <b>propriétaire</b> (mission 3). La règle d'usage : on donne <b>le rôle le plus bas qui suffit</b>.</p>
+<p>Deux réglages, sous la roue dentée de la fenêtre de partage :</p>
+<ul>
+<li><b>« Autoriser les éditeurs à modifier les autorisations et à partager »</b> : décoché, les éditeurs modifient toujours le contenu mais ne peuvent plus inviter personne ;</li>
+<li><b>« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »</b> : en décochant <b>Commentateurs et lecteurs</b>, ils consultent sans pouvoir télécharger, imprimer ni copier.</li>
+</ul>
+<h3>2. L'héritage</h3>
+<p><b>Hériter</b>, c'est recevoir automatiquement les droits du dossier dans lequel on se trouve. L'aide Google : « Lorsque vous partagez un dossier, tous les fichiers et sous-dossiers qu'il contient héritent des mêmes autorisations de partage. » Trois conséquences :</p>
+<ul>
+<li><b>partager le dossier suffit</b>, y compris pour les fichiers qu'on y ajoutera plus tard ;</li>
+<li>on peut donner <b>plus</b> de droits sur un fichier (l'ouvrir à quelqu'un d'autre, ou monter un rôle) ;</li>
+<li>on ne peut <b>jamais</b> donner <b>moins</b> sur un fichier que sur son dossier. Un fichier plus confidentiel se range ailleurs.</li>
+</ul>
+<h3>3. L'accès général</h3>
+<p>En bas de la fenêtre de partage, il règle le sort de ceux qui n'ont <b>pas</b> été ajoutés nommément :</p>
+<ul>
+<li><b>Limité</b> : seules les personnes ajoutées entrent. Quelqu'un d'autre qui reçoit le lien doit demander l'accès. C'est le réglage sûr.</li>
+<li><b>Votre organisation</b> (comptes d'entreprise) : tous les membres de l'entreprise qui ont le lien.</li>
+<li><b>Tous les utilisateurs disposant du lien</b> : n'importe qui sur Internet qui a le lien, <b>même sans compte Google</b>. Un lien ne vérifie pas qui l'ouvre : s'il est transféré, il circule. Les visiteurs non connectés apparaissent sous des noms d'animaux anonymes.</li>
+</ul>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> le développeur en <b>Éditeur sans droit de repartager</b>, le client en <b>Commentateur</b> dans un dossier qui lui est réservé, et <b>Limité</b> partout. Le lien ouvert est réservé aux documents publics, en Lecteur.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -148,10 +190,35 @@
 <section data-titre="3 Propriété">
   <h1>👑 Mission 3 — À qui appartiennent les fichiers ? <span class="duree">15 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <p>Dans <b>Mon Drive</b>, chaque fichier a <b>un propriétaire</b> : celui qui l'a créé. Même dans <i>votre</i> dossier.</p>
-    <p>Si le développeur quitte le projet et supprime son compte, <b>ses</b> fichiers partent avec lui.</p>
-    <p>Deux parades : <b>transférer la propriété</b>, ou, en compte d'entreprise, un <b>Drive partagé</b>, où les fichiers appartiennent à l'équipe et plus à une personne.</p>
+<h2>📖 La notion : propriétaire, Mon Drive, Drive partagé</h2>
+<p><b>Le problème.</b> Le développeur crée le planning et la documentation technique, les partage, et tout le monde travaille dessus pendant des mois. Un jour, il quitte le projet. L'équipe peut-elle encore ouvrir ces fichiers ? Qui peut les supprimer ? Tout dépend d'une seule question : <b>à qui appartient le fichier ?</b></p>
+<h3>1. Mon Drive : les fichiers appartiennent à une personne</h3>
+<p><b>Mon Drive</b> est l'espace personnel de chaque compte Google, perso ou entreprise. La règle de Google : « Vous êtes propriétaire des fichiers que vous créez ou importez dans Google Drive. » Le <b>propriétaire</b> a tous les pouvoirs : partager, supprimer, décider des droits des autres.</p>
+<ul>
+<li><b>Partager ne change pas le propriétaire</b> : les autres ont un accès, pas le fichier.</li>
+<li>Un fichier que le développeur crée <b>dans votre dossier</b> lui appartient quand même, à lui.</li>
+<li>S'il le supprime, le fichier part dans <b>sa</b> corbeille. S'il s'en va, l'équipe dépend de lui.</li>
+</ul>
+<h3>2. Transférer la propriété</h3>
+<p>Pour qu'un fichier ne dépende plus d'une personne, on le transfère. Les règles :</p>
+<ul>
+<li>le fichier doit <b>déjà être partagé</b> avec le futur propriétaire ;</li>
+<li>entre deux comptes perso, le destinataire doit <b>accepter</b> ; tant qu'il n'a pas accepté, rien ne change. Dans une même entreprise, pas besoin d'accepter ;</li>
+<li>une fois le transfert accepté, l'ancien propriétaire devient <b>Éditeur</b> ;</li>
+<li><b>impossible</b> d'un compte perso vers un compte d'entreprise ou d'école ;</li>
+<li>transférer un <b>dossier</b> ne transfère <b>pas</b> les fichiers qu'il contient.</li>
+</ul>
+<h3>3. Le Drive partagé : les fichiers appartiennent à l'équipe</h3>
+<p>Un <b>Drive partagé</b> est un espace commun. L'aide Google : « Les fichiers d'un Drive partagé appartiennent à une équipe, et non à une personne. » Quand un membre part, <b>les fichiers restent</b>. Mais il faut un <b>compte d'entreprise ou d'école</b> (Google Workspace) : un Gmail perso ne peut pas en créer.</p>
+<table>
+<tr><th></th><th>Mon Drive</th><th>Drive partagé</th></tr>
+<tr><td>Propriétaire des fichiers</td><td>celui qui les crée</td><td>l'équipe</td></tr>
+<tr><td>Qui voit quoi</td><td>fichier par fichier, selon les partages</td><td>par défaut, tous les membres voient tout</td></tr>
+<tr><td>Si quelqu'un part</td><td>ses fichiers partent avec lui</td><td>les fichiers restent</td></tr>
+<tr><td>Corbeille</td><td>celle du propriétaire</td><td>une corbeille propre au Drive partagé</td></tr>
+<tr><td>Disponible</td><td>tout compte Google</td><td>compte d'entreprise ou d'école</td></tr>
+</table>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> avant de lancer un projet, la question est « à qui ces fichiers doivent-ils appartenir ? ». Avec un compte d'entreprise : un Drive partagé par projet. En Gmail perso : le dossier du projet dans <b>votre</b> Mon Drive, et vous récupérez la propriété des fichiers importants créés par les autres.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -177,9 +244,30 @@
 <section data-titre="4 Raccourcis">
   <h1>🔗 Mission 4 — Un fichier, deux endroits <span class="duree">10 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <p>Le brief doit apparaître dans <code>03_Reunions</code> <b>et</b> dans <code>02_Livrables</code>. Surtout pas de copie : deux copies divergent dès que l'une est modifiée.</p>
-    <p>Un <b>raccourci</b> est un lien qui renvoie vers le fichier. Il ne duplique rien, et <b>ne donne aucun accès</b> : celui qui n'a pas les droits sur le fichier ne pourra pas l'ouvrir.</p>
+<h2>📖 La notion : fichier unique, raccourci, recherche</h2>
+<p><b>Le problème.</b> Le brief sert à la fois aux réunions et aux livrables. Réflexe : en faire une <b>copie</b>. On a alors deux fichiers indépendants : on corrige l'un, l'autre devient faux, et personne ne sait lequel fait foi. C'est ainsi que naissent les doublons.</p>
+<h3>1. Un fichier, un seul emplacement</h3>
+<p>Dans Google Drive, un fichier n'a qu'<b>un seul emplacement</b> d'origine. Google a même supprimé l'ancienne possibilité de placer un fichier dans plusieurs dossiers à la fois : les emplacements en trop ont été remplacés par des raccourcis.</p>
+<h3>2. Le raccourci</h3>
+<p>Selon l'aide Google, un <b>raccourci</b> est « un lien qui renvoie vers un fichier ou un dossier ». Il apparaît dans un dossier comme un fichier, avec une petite flèche sur son icône.</p>
+<ul>
+<li>L'ouvrir ouvre le fichier d'origine : il n'existe qu'<b>une seule version</b>, toujours à jour.</li>
+<li>Supprimer le raccourci supprime le lien, <b>pas</b> le fichier.</li>
+<li><b>Un raccourci ne donne aucun droit.</b> Les autorisations restent celles du fichier d'origine : quelqu'un qui voit le raccourci sans avoir accès au fichier devra demander l'accès.</li>
+</ul>
+<p>Cas fréquent : les fichiers que d'autres vous partagent arrivent dans <b>Partagés avec moi</b>, rangés nulle part. Pour les retrouver dans votre arborescence, vous leur ajoutez un raccourci dans le bon dossier.</p>
+<h3>3. Retrouver sans ranger : les opérateurs de recherche</h3>
+<p>La barre de recherche de Drive comprend des <b>opérateurs</b>, des mots-clés suivis de deux-points qui précisent ce qu'on cherche :</p>
+<table>
+<tr><th>Opérateur</th><th>Ce qu'il cherche</th><th>Exemple</th></tr>
+<tr><td><code>title:</code></td><td>un mot dans le nom</td><td><code>title:Brief</code></td></tr>
+<tr><td><code>type:</code></td><td>un type de fichier</td><td><code>type:spreadsheet</code></td></tr>
+<tr><td><code>owner:</code></td><td>le propriétaire</td><td><code>owner:me</code></td></tr>
+<tr><td><code>after:</code> / <code>before:</code></td><td>la date de modification</td><td><code>after:2026-12-01</code></td></tr>
+<tr><td><code>-</code></td><td>exclure un mot</td><td><code>budget -archive</code></td></tr>
+</table>
+<p>Ils se combinent : <code>owner:me type:document after:2026-12-01</code>. Une convention de nommage les rend redoutables : si tous les comptes rendus contiennent « Compte-rendu », <code>title:Compte-rendu</code> les sort tous.</p>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un document de référence (brief, budget, planning) existe <b>une seule fois</b>. Partout ailleurs, c'est un raccourci. Vous savez ainsi que tout le monde lit le même chiffre.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -187,6 +275,7 @@
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Choisissez <code>02_Livrables</code> › <span class="clic">Ajouter un raccourci</span>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Version rapide : sélectionnez le fichier, <code>Ctrl+C</code>, allez dans le dossier, <code>Ctrl+Maj+V</code>. Dans Chrome uniquement ; sur Mac, essayez avec ⌘ à la place de Ctrl.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ajoutez un mot dans le brief, puis ouvrez-le par le raccourci.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la barre de recherche de Drive, tapez <code>title:Brief</code>, puis <code>owner:me type:document</code>. Regardez ce qui sort.</span></label>
     <div class="verif">👀 Vérif : le mot est là. C'est le même fichier. Le raccourci a une petite flèche sur son icône.</div>
   </div>
   <div class="carte quiz">
@@ -200,12 +289,34 @@
 <section data-titre="5 À plusieurs">
   <h1>✍️ Mission 5 — Relire le travail du dev sans rien casser <span class="duree">25 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <ul>
-      <li><b>Commentaire</b> : une remarque dans la marge, accrochée à un passage. On peut y <b>mentionner</b> quelqu'un avec <code>@</code> : il reçoit un e-mail.</li>
-      <li><b>Mode suggestion</b> (Docs) : les modifications apparaissent en couleur, en attente. L'auteur les <b>accepte</b> ou les <b>refuse</b>. C'est le « suivi des modifications » de Word.</li>
-      <li><b>Historique des versions</b> : Google enregistre tout, tout seul. On peut revenir en arrière, et <b>nommer</b> une version importante (« V1 envoyée au client »).</li>
-    </ul>
+<h2>📖 La notion : coédition, commentaires, suggestions, historique</h2>
+<p><b>Le problème.</b> La méthode classique : on envoie une présentation par e-mail, chacun la modifie de son côté, on reçoit trois versions différentes à fusionner à la main. Les remarques sont dispersées dans les e-mails, et on ne sait plus quelle version a été montrée au client. Google Docs, Sheets et Slides fonctionnent autrement, grâce à quatre outils.</p>
+<h3>1. La modification simultanée</h3>
+<p>Il n'existe qu'<b>un seul fichier, en ligne</b>, que tout le monde modifie <b>en même temps</b> (jusqu'à une centaine de personnes). Chacun voit les modifications des autres apparaître en direct, et les photos des personnes présentes s'affichent en haut à droite. Il n'y a plus jamais de versions à fusionner. Ce que chacun peut faire dépend de son rôle (mission 2).</p>
+<h3>2. Les commentaires et les tâches</h3>
+<ul>
+<li>Un <b>commentaire</b> est une remarque accrochée à un passage précis, dans la marge. Elle reste dans le document au lieu de se perdre dans les e-mails.</li>
+<li>Une <b>mention</b> : <code>@</code> + le nom ou l'adresse d'une personne. Elle reçoit un e-mail qui l'amène au bon endroit.</li>
+<li>Une <b>tâche</b> : en cochant <b>Attribuer à [nom]</b>, le commentaire devient un travail à faire, assigné à quelqu'un. C'est l'outil de délégation, mais il est réservé aux <b>comptes d'entreprise ou d'école</b>.</li>
+<li>Quand c'est réglé, on <b>ferme la discussion</b> : le commentaire quitte la marge mais reste consultable, et on peut le <b>rouvrir</b> si le travail ne convient pas.</li>
+</ul>
+<h3>3. Le mode suggestion (Google Docs uniquement)</h3>
+<p>Quand quelqu'un corrige directement le texte, l'auteur ne voit plus ce qui a changé et ne peut rien refuser. En <b>mode suggestion</b>, chaque modification apparaît <b>en couleur</b> (le texte supprimé est barré), avec le nom de son auteur, et reste <b>en attente</b> jusqu'à ce que quelqu'un l'<b>accepte</b> ou la <b>refuse</b>.</p>
+<ul>
+<li>Peuvent suggérer : les <b>Commentateurs</b> et les <b>Éditeurs</b>. C'est pourquoi Commentateur est le rôle idéal du relecteur : il peut tout proposer, rien imposer.</li>
+<li>C'est l'équivalent du <b>suivi des modifications</b> de Word : un fichier Word ouvert dans Docs transforme ses modifications suivies en suggestions, et inversement.</li>
+<li>Dans Sheets et Slides, pas de mode suggestion : on passe par les commentaires.</li>
+</ul>
+<h3>4. L'historique des versions</h3>
+<p>Google enregistre <b>automatiquement</b> les versions successives du fichier, avec la date et le nom de l'auteur de chaque modification. Ainsi :</p>
+<ul>
+<li>on peut <b>restaurer</b> une ancienne version, sans rien perdre : les versions plus récentes restent dans la liste ;</li>
+<li>on peut <b>nommer</b> une version importante (« V1 envoyée au client ») : jusqu'à 40 versions nommées dans un Docs, 15 dans un Sheets ;</li>
+<li>on peut <b>créer une copie</b> d'une ancienne version pour repartir de là sans toucher au fichier ;</li>
+<li>seules les personnes qui peuvent <b>modifier</b> le fichier voient l'historique.</li>
+</ul>
+<p>C'est l'historique qui rend inutiles les fichiers « v2 » ou « final » : <b>un seul fichier, des versions nommées</b>.</p>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> <b>déléguer</b> = un commentaire avec @ (et Attribuer en compte d'entreprise) ; <b>relire</b> = les autres travaillent en mode suggestion, vous tranchez ; <b>valider</b> = vous nommez la version envoyée.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous : commenter</h2>
@@ -239,12 +350,38 @@
 <section data-titre="6 Agenda">
   <h1>📅 Mission 6 — Convoquer la réunion de lancement <span class="duree">15 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <ul>
-      <li><b>Inviter</b> à un événement ≠ <b>partager</b> son agenda. Inviter, c'est pour une réunion. Partager, c'est montrer tout son agenda (par exemple à une assistante).</li>
-      <li>Les <b>autorisations des invités</b> décident si les invités peuvent modifier l'événement, inviter d'autres personnes, voir la liste des invités.</li>
-      <li>Un document Drive <b>joint</b> à l'invitation <b>n'est pas automatiquement partagé</b> : Agenda vous demande quoi faire.</li>
-    </ul>
+<h2>📖 La notion : agenda, événement, invitation, partage</h2>
+<p><b>Le problème.</b> Quand on mène plusieurs projets, les réunions arrivent de partout : sur plusieurs adresses, ajoutées à la main, modifiées par un invité sans prévenir. On rate un rendez-vous ou on en accepte deux en même temps. Google Agenda repose sur deux notions qu'il faut distinguer ; toutes les manipulations en découlent.</p>
+<h3>1. Événement et agenda</h3>
+<ul>
+<li>Un <b>événement</b> est un rendez-vous : une date, une heure, un titre, éventuellement un lieu, des invités, un lien de visioconférence.</li>
+<li>Un <b>agenda</b> est un <b>conteneur d'événements</b>. Chaque compte en a un, à son nom, et on peut en créer d'autres : un agenda par projet, chacun avec sa couleur, qu'on affiche ou masque d'un clic.</li>
+</ul>
+<p>D'où deux façons de faire voir quelque chose à quelqu'un :</p>
+<ul>
+<li><b>inviter</b> quelqu'un à un <b>événement</b> : il voit cet événement, et seulement lui ;</li>
+<li><b>partager</b> un <b>agenda</b> : il voit <b>tous</b> les événements de cet agenda, selon le niveau donné.</li>
+</ul>
+<h3>2. Les autorisations des invités</h3>
+<p>Chaque événement règle ce que ses invités ont le droit de faire :</p>
+<ul>
+<li><b>Modifier l'événement</b> (heure, lieu, description…). Si on la coche, les deux suivantes se cochent automatiquement ;</li>
+<li><b>Inviter d'autres personnes</b> ;</li>
+<li><b>Voir la liste des invités</b>.</li>
+</ul>
+<p>Un invité qui ne peut pas modifier peut toujours <b>proposer un autre horaire</b> : l'organisateur reçoit la proposition et décide.</p>
+<h3>3. Le document joint n'est pas partagé</h3>
+<p>Joindre un fichier Drive à une invitation <b>ne donne pas accès</b> au fichier. Si les invités n'y ont pas accès, Agenda propose : le partager avec <b>les invités de l'événement</b>, avec <b>tous les utilisateurs disposant du lien</b>, ou <b>enregistrer sans partager</b>. On choisit les invités, jamais le lien ouvert.</p>
+<h3>4. Partager son agenda : 5 niveaux</h3>
+<table>
+<tr><th>Niveau</th><th>La personne peut…</th></tr>
+<tr><td>Afficher uniquement les informations de disponibilité</td><td>voir les créneaux occupés, sans titre ni détail</td></tr>
+<tr><td>Voir les détails des événements</td><td>voir tous les événements, avec leurs détails</td></tr>
+<tr><td>Apporter des modifications</td><td>créer et modifier des événements</td></tr>
+<tr><td>… et voir les détails des événements</td><td>idem, en voyant aussi les événements privés</td></tr>
+<tr><td>… et gérer le partage</td><td>tout, y compris repartager l'agenda</td></tr>
+</table>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> vous convoquez avec <b>Modifier l'événement décoché</b>, seul vous déplacez la réunion. Votre équipe a le niveau « disponibilité » sur votre agenda ; une assistante qui pose vos rendez-vous a un niveau « modifications ».</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -267,12 +404,29 @@
 <section data-titre="7 Gmail">
   <h1>📬 Mission 7 — Que les e-mails du projet se rangent tout seuls <span class="duree">20 min</span></h1>
   <div class="carte theorie">
-    <h2>⚡ 30 secondes de théorie</h2>
-    <ul>
-      <li>Un <b>libellé</b> n'est pas un dossier : c'est une <b>étiquette</b>. Un même e-mail peut en avoir plusieurs (« Projet Alpha » et « Factures »).</li>
-      <li><b>Archiver</b> = retirer de la boîte de réception sans supprimer. L'e-mail reste dans son libellé et dans « Tous les messages ».</li>
-      <li>Un <b>filtre</b> est une règle automatique : <b>SI</b> l'e-mail correspond à des critères, <b>ALORS</b> Gmail fait des actions (libellé, archive…).</li>
-    </ul>
+<h2>📖 La notion : libellés, archivage, filtres</h2>
+<p><b>Le problème.</b> Les e-mails de tous les projets arrivent mélangés dans la même boîte de réception. On passe du temps à trier, un e-mail important se noie dans les autres, et on ne retrouve plus l'échange d'il y a trois mois. Gmail répond avec trois outils.</p>
+<h3>1. Le libellé : une étiquette, pas un dossier</h3>
+<p>Dans Outlook ou Mail sur Mac, on range un e-mail dans <b>un</b> dossier. Gmail le dit lui-même : « Les libellés sont différents des dossiers. » Un <b>libellé</b> est une <b>étiquette</b> collée sur l'e-mail, et <b>un même e-mail peut en porter plusieurs</b> : la facture du projet Alpha porte « Projet Alpha » et « Factures », et on la retrouve dans les deux sans l'avoir dupliquée.</p>
+<ul>
+<li>Les libellés peuvent s'<b>imbriquer</b> (« Projet Alpha › Clients », « Projet Alpha › Prestataires ») et avoir une <b>couleur</b>.</li>
+<li>Les onglets automatiques (<b>Principale</b>, <b>Promotions</b>, <b>Réseaux sociaux</b>…) sont des <b>catégories</b> : on ne peut pas en créer. Pour ranger par projet, ce sont les libellés.</li>
+</ul>
+<h3>2. Archiver n'est pas supprimer</h3>
+<ul>
+<li><b>Archiver</b> retire l'e-mail de la <b>boîte de réception</b> sans le supprimer. Il reste dans ses libellés et dans <b>Tous les messages</b>.</li>
+<li><b>Supprimer</b> le retire de tous ses libellés et l'envoie à la corbeille.</li>
+</ul>
+<p>La boîte de réception devient ainsi une <b>liste de choses à traiter</b>, pas un lieu de stockage.</p>
+<h3>3. Le filtre : une règle « si… alors… »</h3>
+<p>Un <b>filtre</b> est une règle que Gmail applique automatiquement à chaque e-mail qui arrive. Il a deux parties :</p>
+<ul>
+<li>une <b>condition</b> : par exemple « l'expéditeur a une adresse en @client.fr » ou « l'objet contient [Alpha] » ;</li>
+<li>une ou plusieurs <b>actions</b> : appliquer un libellé, archiver, marquer comme lu, activer le suivi (étoile), marquer comme important, transférer, supprimer…</li>
+</ul>
+<p><b>Si</b> l'e-mail remplit la condition, <b>alors</b> Gmail applique les actions. Sinon, il arrive normalement.</p>
+<p>La condition s'écrit exactement comme une <b>recherche</b> Gmail : <code>from:</code> (expéditeur), <code>to:</code>, <code>subject:</code> (objet), <code>has:attachment</code> (pièce jointe), <code>OR</code>, <code>-</code> (exclure). Par exemple <code>from:client.fr OR subject:Alpha</code>. Tout ce qu'on sait chercher, on sait le filtrer.</p>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un libellé par projet, un filtre par client (son nom de domaine), et dans la boîte de réception, seulement ce qui demande votre décision.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
