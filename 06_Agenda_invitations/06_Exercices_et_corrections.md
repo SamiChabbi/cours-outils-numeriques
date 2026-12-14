@@ -51,7 +51,7 @@ Vous joignez l'ordre du jour (un Google Docs de votre Drive) à l'invitation du 
 
 ✅ **Résolution**
 
-**Pas automatiquement** : joindre un document ne le partage pas. Dans la fenêtre proposée, choisir que **les invités de cet événement** peuvent afficher le fichier, plutôt que tous les utilisateurs disposant du lien.
+**Pas automatiquement** : joindre un document ne le partage pas. Si un invité n'y a pas accès, Agenda ouvre une fenêtre : choisir **Partager avec des contacts**, plutôt que **Autoriser l'accès à toute personne disposant du lien**.
 
 💡 **Explication**
 

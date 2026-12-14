@@ -58,7 +58,7 @@ Pour une réunion avec des personnes extérieures, on laisse généralement **Mo
 ### Visioconférence et documents
 
 - **Google Meet :** dans l'événement, **Ajouter une visioconférence Google Meet**. Un réglage permet de l'ajouter automatiquement : **Paramètres** > **Paramètres des événements** > **Ajouter automatiquement une visioconférence Google Meet aux événements que je crée**.
-- **Joindre un document Drive** (l'ordre du jour, la présentation) : dans la description, **Ajouter une pièce jointe Google Drive**. **Attention : joindre un document ne donne pas accès au document.** Si les invités n'y ont pas accès, Agenda propose de le partager : avec **les invités de cet événement**, ou avec **tous les utilisateurs disposant du lien**, ou d'**enregistrer sans partager**. On choisit les invités, pas le lien ouvert (voir le cours sur les droits d'accès).
+- **Joindre un document Drive** (l'ordre du jour, la présentation) : dans la description, **Ajouter une pièce jointe Google Drive**. **Attention : joindre un document ne donne pas accès au document.** Si un invité n'y a pas accès, Agenda ouvre une fenêtre « Quelqu'un a besoin d'accéder à… » avec trois choix : **Partager avec des contacts** (les invités sont ajoutés à la liste de partage du fichier), **Autoriser l'accès à toute personne disposant du lien** (l'accès général du fichier devient ouvert), ou **Enregistrer sans mettre à jour l'accès**. Cette fenêtre modifie donc les droits du fichier lui-même. On choisit **Partager avec des contacts**, pas le lien ouvert (voir le cours sur les droits d'accès). Si les invités ont déjà accès au fichier, Agenda ne demande rien.
 
 ---
 
