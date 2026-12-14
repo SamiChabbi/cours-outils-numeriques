@@ -41,11 +41,11 @@ Le dossier « Projet Alpha » est partagé à Léa en Éditeur. Il contient un s
 
 1. **Éditeur** : le droit est hérité du dossier « Projet Alpha », à travers « Livrables ».
 2. **Non** : on ne peut pas donner moins de droits sur un fichier que sur son dossier.
-3. Ranger « Rapport.docx » **dans un autre dossier**, que Léa n'a pas en Éditeur, ou baisser le rôle de Léa **sur le dossier**.
+3. Trois solutions : mettre « Rapport.docx » dans un **sous-dossier** dont on **limite l'accès** (Partager > Paramètres > « Limiter l'accès à… »), puis y ajouter Léa en Lecteur ; ou le ranger **dans un autre dossier**, que Léa n'a pas en Éditeur ; ou baisser le rôle de Léa **sur le dossier**.
 
 💡 **Explication**
 
-Les droits descendent du dossier vers tout son contenu. Un fichier qui doit être plus protégé que le reste n'a pas sa place dans ce dossier.
+Les droits descendent du dossier vers tout son contenu. On ne peut pas restreindre un fichier seul, mais on peut sortir un **dossier** de l'héritage : c'est le rôle de « Limiter l'accès ».
 
 ---
 
@@ -61,7 +61,7 @@ Marc n'a aucun accès au dossier « Projet Alpha ». On veut lui faire relire un
 
 💡 **Explication**
 
-L'héritage empêche de **restreindre** un fichier par rapport à son dossier. Il n'empêche pas d'**ouvrir** un fichier à quelqu'un de plus.
+Sur un fichier, l'héritage empêche de **restreindre** par rapport au dossier. Il n'empêche pas d'**ouvrir** un fichier à quelqu'un de plus.
 
 ---
 

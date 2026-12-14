@@ -144,17 +144,19 @@
 <tr><td><b>Éditeur</b></td><td>En plus : <b>modifier</b>. Dans un dossier : ajouter, déplacer, supprimer des fichiers. <b>Par défaut, il peut aussi partager</b> et changer les autorisations des autres.</td></tr>
 </table>
 <p>Au-dessus, il y a le <b>propriétaire</b> (mission 3). La règle d'usage : on donne <b>le rôle le plus bas qui suffit</b>.</p>
-<p>Deux réglages, sous la roue dentée de la fenêtre de partage. <b>Par défaut, les deux sont cochés.</b></p>
+<p>Sous la roue dentée de la fenêtre de partage, on ne trouve pas les mêmes réglages sur un <b>fichier</b> et sur un <b>dossier</b> :</p>
 <ul>
-<li><b>« Autoriser les éditeurs à modifier les autorisations et à partager »</b> : coché, chaque éditeur peut inviter d'autres personnes et changer leurs rôles, sans vous demander. Si vous voulez rester seul à décider qui entre, décochez-le.</li>
-<li><b>« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »</b> : quand la case <b>Commentateurs et lecteurs</b> est cochée, ceux qui n'ont qu'un accès en lecture peuvent quand même télécharger le fichier, l'imprimer et copier son texte, donc en garder une copie hors de Drive. Si vous voulez qu'ils puissent seulement consulter, décochez-la.</li>
+<li><i>(fichier et dossier)</i> <b>« Autoriser les éditeurs à modifier les autorisations et à partager »</b>, coché par défaut : coché, chaque éditeur peut inviter d'autres personnes et changer leurs rôles, sans vous demander. Si vous voulez rester seul à décider qui entre, décochez-le.</li>
+<li><i>(fichier seulement)</i> <b>« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »</b> : par défaut, quand la case <b>Commentateurs et lecteurs</b> est cochée, ceux qui n'ont qu'un accès en lecture peuvent quand même télécharger le fichier, l'imprimer et copier son texte, donc en garder une copie hors de Drive. Si vous voulez qu'ils puissent seulement consulter, décochez-la.</li>
+<li><i>(dossier seulement)</i> <b>« Limiter l'accès à [nom du dossier] »</b>, décoché par défaut : il sert à sortir le dossier de l'héritage. On le voit juste après.</li>
 </ul>
 <h3>2. L'héritage</h3>
-<p><b>Hériter</b>, c'est recevoir automatiquement les droits du dossier dans lequel on se trouve. L'aide Google : « Lorsque vous partagez un dossier, tous les fichiers et sous-dossiers qu'il contient héritent des mêmes autorisations de partage. » Trois conséquences :</p>
+<p><b>Hériter</b>, c'est recevoir automatiquement les droits du dossier dans lequel on se trouve. L'aide Google : « Lorsque vous partagez un dossier, tous les fichiers et sous-dossiers qu'il contient héritent des mêmes autorisations de partage. » Si vous partagez <code>Projet Alpha</code> au client, il peut ouvrir <code>02_Livrables</code> sans que vous l'ayez partagé à cet endroit précis : l'accès « descend ». Conséquences :</p>
 <ul>
 <li><b>partager le dossier suffit</b>, y compris pour les fichiers qu'on y ajoutera plus tard ;</li>
 <li>on peut donner <b>plus</b> de droits sur un fichier (l'ouvrir à quelqu'un d'autre, ou monter un rôle) ;</li>
-<li>on ne peut <b>jamais</b> donner <b>moins</b> sur un fichier que sur son dossier. Un fichier plus confidentiel se range ailleurs.</li>
+<li>sur un <b>fichier</b>, on ne peut pas donner <b>moins</b> que sur son dossier ;</li>
+<li>sur un <b>dossier</b>, on peut <b>couper l'héritage</b> : en cochant <b>« Limiter l'accès à… »</b>, seuls le propriétaire et les personnes ajoutées <b>directement sur ce dossier</b> peuvent l'ouvrir. Ceux qui avaient l'accès par le dossier du dessus le voient <b>grisé</b> : ils savent qu'il existe, mais ne peuvent pas l'ouvrir. Pour protéger un fichier seul, on le met dans un sous-dossier à accès limité.</li>
 </ul>
 <h3>3. L'accès général</h3>
 <p>En bas de la fenêtre de partage, il règle le sort de ceux qui n'ont <b>pas</b> été ajoutés nommément :</p>
@@ -163,7 +165,7 @@
 <li><b>Votre organisation</b> (comptes d'entreprise) : tous les membres de l'entreprise qui ont le lien.</li>
 <li><b>Tous les utilisateurs disposant du lien</b> : n'importe qui sur Internet qui a le lien, <b>même sans compte Google</b>. Un lien ne vérifie pas qui l'ouvre : s'il est transféré, il circule. Les visiteurs non connectés apparaissent sous des noms d'animaux anonymes.</li>
 </ul>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> le développeur en <b>Éditeur sans droit de repartager</b>, le client en <b>Commentateur</b> dans un dossier qui lui est réservé, et <b>Limité</b> partout. Le lien ouvert est réservé aux documents publics, en Lecteur.</p>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> le développeur en <b>Éditeur sans droit de repartager</b>, le client en <b>Commentateur</b>, les devis et les marges dans un dossier à <b>accès limité</b>, et l'accès général <b>Limité</b> partout. Le lien ouvert est réservé aux documents publics, en Lecteur.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
@@ -173,7 +175,11 @@
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la fenêtre de partage, cliquez sur la roue <span class="clic">⚙ Paramètres</span> et décochez <span class="clic">Autoriser les éditeurs à modifier les autorisations et à partager</span>. Maintenant, je ne peux plus inviter mon cousin.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Regardez la zone <b>Accès général</b> en bas : laissez <span class="clic">Limité</span>. L'autre choix, <span class="clic">Tous les utilisateurs disposant du lien</span>, ouvre le fichier à quiconque reçoit le lien, sans connexion.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Testez l'héritage : ouvrez le partage d'un fichier dans <code>02_Livrables</code>. Mon nom y est déjà : je l'ai reçu par le dossier. Essayez de me mettre en Lecteur sur ce seul fichier.</span></label>
-    <div class="verif">👀 Vérif : vous ne pouvez pas me donner <b>moins</b> sur le fichier que sur le dossier. Pour restreindre, il faut restreindre le dossier, ou sortir le fichier du dossier.</div>
+    <div class="verif">👀 Vérif : vous ne pouvez pas me donner <b>moins</b> sur ce fichier que sur son dossier.</div>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Partagez maintenant tout le dossier <code>Projet Alpha</code> à mon adresse, en <span class="clic">Lecteur</span>. J'ai donc accès à <code>01_Admin</code> par héritage.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>01_Admin</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span> › <span class="clic">⚙ Paramètres</span> › cochez <span class="clic">Limiter l'accès à "01_Admin"</span> › <span class="clic">Retour</span>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre <code>Projet Alpha</code> : j'entre dans <code>02_Livrables</code> et <code>03_Reunions</code>, mais <code>01_Admin</code> est grisé.</span></label>
+    <div class="verif">👀 Vérif : <code>01_Admin</code> est sorti de l'héritage. Dans sa fenêtre de partage, mon nom est passé dans la rubrique <b>Accès supprimé</b>, d'où vous pouvez me rajouter si besoin.</div>
   </div>
   <div class="carte piege">
     <h2>🔥 Le piège classique</h2>

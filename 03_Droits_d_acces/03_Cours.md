@@ -65,18 +65,23 @@ On donne à chaque personne **le rôle minimal dont elle a besoin** :
 ### Ce que ça implique
 
 - **Partager un dossier suffit** : tout ce qu'on y range ensuite, y compris dans les sous-dossiers, est partagé avec les mêmes personnes, avec les mêmes rôles. On n'a pas à partager chaque fichier.
-- **On ne peut pas donner moins de droits sur un fichier que sur son dossier.** Si Léa est Éditeur du dossier, on ne peut pas la mettre Lecteur d'un fichier de ce dossier. Drive propose alors de modifier les droits au niveau du dossier.
+- **On ne peut pas donner moins de droits sur un fichier que sur son dossier.** Si Léa est Éditeur du dossier, on ne peut pas la mettre Lecteur d'un fichier de ce dossier.
 - **On peut en donner plus** : on peut partager un fichier du dossier à une personne qui n'a pas accès au dossier, ou donner à quelqu'un un rôle plus élevé sur un seul fichier.
 
-### Et si un fichier doit être plus confidentiel ?
+### Couper l'héritage d'un dossier : « Limiter l'accès »
 
-Comme on ne peut pas restreindre un fichier à l'intérieur d'un dossier partagé, on le range **ailleurs** : dans un autre dossier, partagé à moins de monde.
+Pour un **dossier**, on peut couper l'héritage. Dans **Partager** > **Paramètres** (la roue dentée), on active **« Limiter l'accès à [nom du dossier] »**, puis **Retour**.
+
+- Seuls le **propriétaire** et les personnes **ajoutées directement sur ce dossier** peuvent alors l'ouvrir.
+- Les personnes qui y avaient accès **par le dossier du dessus** passent dans une rubrique **Accès supprimé** de la fenêtre de partage. Elles voient le dossier **grisé** et ne peuvent pas l'ouvrir. On peut en rajouter une avec **Ajouter**, en choisissant son rôle.
+- Ce réglage n'existe **que pour les dossiers**. Pour protéger un fichier seul, on le met dans un sous-dossier à accès limité, ou on le range dans un autre dossier, partagé à moins de monde.
+- Dans Mon Drive, il peut être activé par le propriétaire, et par les éditeurs si « Autoriser les éditeurs à modifier les autorisations et à partager » est coché.
 
 C'est pour ça que l'arborescence (voir le cours suivant) et les droits vont ensemble : **on range les fichiers selon qui doit y avoir accès**.
 
 ### Dans un Drive partagé
 
-Le principe est le même, un cran au-dessus : **on ne peut pas rendre un dossier plus restrictif que le Drive partagé lui-même**. Un Commentateur du Drive partagé est au moins Commentateur de tous ses dossiers.
+Le principe est le même, un cran au-dessus : les membres du Drive partagé ont accès à tous ses dossiers. Seuls les **administrateurs** du Drive partagé peuvent activer « Limiter l'accès » sur un de ses dossiers.
 
 ---
 
@@ -139,7 +144,7 @@ Quand on ajoute un membre, son rôle par défaut est **Gestionnaire de contenu**
 
 - Trois rôles : **Lecteur** (voir), **Commentateur** (voir et commenter), **Éditeur** (modifier et, par défaut, partager).
 - On donne le **rôle le plus bas qui suffit**, et on peut empêcher les éditeurs de partager.
-- Les droits d'un dossier sont **hérités** par tout son contenu. On ne peut pas restreindre un fichier à l'intérieur d'un dossier : on le range ailleurs.
+- Les droits d'un dossier sont **hérités** par tout son contenu. Sur un fichier, on ne peut pas donner moins que sur son dossier ; un dossier peut être sorti de l'héritage avec **« Limiter l'accès »**.
 - L'accès général **Limité** est le réglage sûr. Un lien « Tous les utilisateurs disposant du lien » ouvre le fichier à quiconque reçoit le lien.
 
 ---
