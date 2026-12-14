@@ -329,6 +329,16 @@
 <li>Limite : certaines modifications n'y apparaissent pas, par exemple un changement de mise en forme, une ligne ajoutée ou supprimée, ou une valeur changée par une formule.</li>
 <li>Dans Docs et Slides, il n'existe pas : on passe par l'historique des versions du fichier.</li>
 </ul>
+<h3>6. Les plages protégées (Google Sheets uniquement)</h3>
+<p>Une <b>plage</b> est un groupe de cellules (une colonne, un bloc, une feuille entière). La <b>protéger</b>, c'est la verrouiller : les autres ne peuvent plus la modifier, <b>même s'ils sont Éditeurs du fichier</b>. Le reste du tableau reste modifiable.</p>
+<p>Exemple : dans le budget, l'équipe remplit ses lignes de dépenses, mais personne ne peut toucher aux totaux ni aux formules.</p>
+<p>Deux modes, au choix :</p>
+<ul>
+<li><b>Afficher un avertissement lorsque cette plage est modifiée</b> : on peut quand même modifier, mais Sheets demande de confirmer. C'est un garde-fou contre les erreurs d'inattention.</li>
+<li><b>Restreindre les utilisateurs autorisés à modifier cette plage</b> : seules les personnes choisies peuvent modifier. Les autres sont bloqués.</li>
+</ul>
+<p>On peut aussi protéger une feuille entière en <b>excluant certaines cellules</b> : tout est verrouillé, sauf les cases que l'équipe doit remplir.</p>
+<p>Limite : <b>ce n'est pas une mesure de sécurité</b>. Les cellules protégées restent visibles, copiables et imprimables. Pour cacher des données, il faut un autre fichier, ou un dossier à accès limité (mission 2).</p>
 <p class="pourvous">👔 <b>Pour vous qui dirigez :</b> <b>déléguer</b> = un commentaire avec @ et <b>Attribuer</b> ; <b>relire</b> = les autres travaillent en mode suggestion, vous tranchez ; <b>valider</b> = vous nommez la version envoyée.</p>
   </div>
   <div class="carte mission">
@@ -355,11 +365,15 @@
     <div class="verif">👀 Vérif : la version « V1 envoyée au client » est en tête de la liste filtrée.</div>
   </div>
   <div class="carte mission">
-    <h2>⭐ Bonus Sheets : qui a changé ce chiffre ?</h2>
-    <p class="aide">La notion est expliquée dans la théorie de la mission, partie 5.</p>
+    <h2>⭐ Sheets : qui a changé ce chiffre, et verrouiller des cellules</h2>
+    <p class="aide">Les notions sont expliquées dans la théorie de la mission, parties 5 et 6.</p>
     <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre le Sheets <code>Planning_Dev</code> (mission 3) et je change un chiffre dans une cellule.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur cette cellule › <span class="clic">Afficher l'historique des modifications</span>. Avec les flèches de la petite fenêtre, remontez les modifications.</span></label>
     <div class="verif">👀 Vérif : vous voyez mon nom, l'heure, l'ancienne et la nouvelle valeur.</div>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Toujours dans <code>Planning_Dev</code>, sélectionnez une colonne (cliquez sur sa lettre en haut) › <span class="clic">Données</span> › <span class="clic">Protéger des feuilles et des plages</span>. Donnez une description, par exemple « Totaux ».</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> <span class="clic">Définir les autorisations</span> › choisissez <span class="clic">Restreindre les utilisateurs autorisés à modifier cette plage</span>, ne laissez que vous, puis validez.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'essaie de modifier une cellule de cette colonne depuis mon compte : je suis bloqué. Une cellule d'une autre colonne, je peux.</span></label>
+    <div class="verif">👀 Vérif : je suis Éditeur du fichier, et pourtant je ne peux pas toucher à la colonne protégée.</div>
   </div>
   <div class="carte quiz">
     <h2>🧠 Question piège</h2>
