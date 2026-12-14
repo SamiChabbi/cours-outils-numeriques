@@ -295,7 +295,7 @@
 <section data-titre="5 À plusieurs">
   <h1>✍️ Mission 5 — Relire le travail du dev sans rien casser <span class="duree">25 min</span></h1>
   <div class="carte theorie">
-<h2>📖 La notion : coédition, commentaires, suggestions, historique</h2>
+<h2>📖 La notion : coédition, commentaires, suggestions, historiques</h2>
 <p><b>Le problème.</b> La méthode classique : on envoie une présentation par e-mail, chacun la modifie de son côté, on reçoit trois versions différentes à fusionner à la main. Les remarques sont dispersées dans les e-mails, et on ne sait plus quelle version a été montrée au client. Google Docs, Sheets et Slides fonctionnent autrement, grâce à quatre outils.</p>
 <h3>1. La modification simultanée</h3>
 <p>Il n'existe qu'<b>un seul fichier, en ligne</b>, que tout le monde modifie <b>en même temps</b> (jusqu'à une centaine de personnes). Chacun voit les modifications des autres apparaître en direct, et les photos des personnes présentes s'affichent en haut à droite. Il n'y a plus jamais de versions à fusionner. Ce que chacun peut faire dépend de son rôle (mission 2).</p>
@@ -322,6 +322,13 @@
 <li>seules les personnes qui peuvent <b>modifier</b> le fichier voient l'historique.</li>
 </ul>
 <p>C'est l'historique qui rend inutiles les fichiers « v2 » ou « final » : <b>un seul fichier, des versions nommées</b>.</p>
+<h3>5. L'historique d'une cellule (Google Sheets uniquement)</h3>
+<p>L'historique des versions montre les états successifs de <b>tout le fichier</b>. Dans Sheets, on peut descendre plus fin : l'<b>historique d'une cellule</b> montre ce qui est arrivé à <b>une seule case</b> du tableau, c'est-à-dire ses valeurs successives, qui les a changées, et quand.</p>
+<ul>
+<li>Exemple : le budget affichait 50 000 € hier et 35 000 € aujourd'hui. Au lieu de fouiller tout l'historique du fichier, on interroge la cellule, et on lit « Marc, hier 16:42 : 50 000 → 35 000 ».</li>
+<li>Limite : certaines modifications n'y apparaissent pas, par exemple un changement de mise en forme, une ligne ajoutée ou supprimée, ou une valeur changée par une formule.</li>
+<li>Dans Docs et Slides, il n'existe pas : on passe par l'historique des versions du fichier.</li>
+</ul>
 <p class="pourvous">👔 <b>Pour vous qui dirigez :</b> <b>déléguer</b> = un commentaire avec @ et <b>Attribuer</b> ; <b>relire</b> = les autres travaillent en mode suggestion, vous tranchez ; <b>valider</b> = vous nommez la version envoyée.</p>
   </div>
   <div class="carte mission">
@@ -349,9 +356,7 @@
   </div>
   <div class="carte mission">
     <h2>⭐ Bonus Sheets : qui a changé ce chiffre ?</h2>
-    <p><b>La notion.</b> L'historique des versions montre les états successifs de <b>tout le fichier</b>. Dans Sheets, on peut descendre plus fin : l'<b>historique d'une cellule</b> montre ce qui est arrivé à <b>une seule case</b> du tableau, c'est-à-dire ses valeurs successives, qui les a changées, et quand.</p>
-    <p>Exemple : le budget affichait 50 000 € hier et 35 000 € aujourd'hui. Au lieu de fouiller tout l'historique du fichier, on interroge la cellule, et on lit « Marc, hier 16:42 : 50 000 → 35 000 ».</p>
-    <p class="aide">Limite : certaines modifications n'y apparaissent pas, par exemple un changement de mise en forme, une ligne ajoutée ou supprimée, ou une valeur changée par une formule.</p>
+    <p class="aide">La notion est expliquée dans la théorie de la mission, partie 5.</p>
     <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre le Sheets <code>Planning_Dev</code> (mission 3) et je change un chiffre dans une cellule.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur cette cellule › <span class="clic">Afficher l'historique des modifications</span>. Avec les flèches de la petite fenêtre, remontez les modifications.</span></label>
     <div class="verif">👀 Vérif : vous voyez mon nom, l'heure, l'ancienne et la nouvelle valeur.</div>
