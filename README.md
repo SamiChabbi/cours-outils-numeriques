@@ -10,6 +10,13 @@ Chaque document existe en **PDF** (à télécharger ou imprimer) et en **Markdow
 
 ## Séance 1 — Google Workspace
 
+**Supports de la séance :**
+- 📖 [**Théorie de la séance 1 (PDF)**](Seance1_Theorie.pdf) : une page par partie, les notions et leur fonctionnement ;
+- 📎 [**Annexe : arborescence et nommage (PDF)**](Seance1_Annexe_Arborescence_et_nommage.pdf) : à lire si le sujet est abordé ;
+- 🛠️ [**Pratique, support formateur**](https://samichabbi.github.io/cours-outils-numeriques/Scenario_Seance1.html) : le scénario « Projet Alpha », étape par étape, avec les questions pièges.
+
+**Pour approfondir**, chaque thème a son cours détaillé et ses exercices corrigés :
+
 | # | Thème | Cours | Exercices corrigés |
 |:--|:--|:--|:--|
 | 2 | Mon Drive et Drive partagés : à qui appartiennent les fichiers | [PDF](02_Mon_Drive_et_Drive_partages/02_Cours.pdf) · [en ligne](02_Mon_Drive_et_Drive_partages/02_Cours.md) | [PDF](02_Mon_Drive_et_Drive_partages/02_Exercices_et_corrections.pdf) · [en ligne](02_Mon_Drive_et_Drive_partages/02_Exercices_et_corrections.md) |

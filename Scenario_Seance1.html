@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Séance 1 — Projet Alpha : le scénario</title>
+<title>Séance 1 — Projet Alpha : pratique</title>
 <style>
   :root{--bleu:#1a56db;--vert:#0e9f6e;--orange:#e3a008;--rouge:#e02424;--gris:#6b7280;--fond:#f5f7fb}
   *{box-sizing:border-box}
@@ -57,461 +57,178 @@
 <body>
 <header>
   <div class="haut">
-    <strong>🚀 Projet Alpha — séance 1</strong>
+    <strong>🚀 Projet Alpha — séance 1 · support formateur</strong>
     <div class="pastilles" id="pastilles"></div>
   </div>
   <div class="barre"><div id="barre"></div></div>
 </header>
 
 <main>
-
-<!-- ============ 0 ============ -->
-<section data-titre="Départ">
-  <h1>🎬 Le scénario</h1>
-  <div class="carte">
-    <p>Vous lancez <b>Projet Alpha</b> : une application, avec <b>un développeur</b> et <b>un client</b>.
-    Pendant 2 heures, on le monte pour de vrai dans Google, et à chaque étape vous apprenez la notion qui va avec.</p>
-    <p>Deux comptes, deux écrans :</p>
-    <p><span class="qui lui">VOUS</span> le chef de projet, sur votre compte Google.<br>
-       <span class="qui moi">MOI</span> je joue le développeur, puis le client, sur mon compte.</p>
-    <p>Chaque mission : <b>la notion</b> (le problème, le vrai mot, comment ça marche) → <b>vous cliquez</b> → <b>une question piège</b>. On coche au fur et à mesure.</p>
-  </div>
+<section data-titre="Mise en place">
+  <h1>🗂️ Mise en place du projet</h1>
   <div class="carte mission">
-    <h2>✅ Avant de commencer (2 min)</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ouvrez <b>Google Chrome</b> et allez sur <code>drive.google.com</code>, connecté à votre compte.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dites-moi si votre compte est un Gmail perso (…@gmail.com) ou un compte d'entreprise. Le Drive partagé (mission 3) n'existe qu'en compte d'entreprise ou d'école.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je vous donne mon adresse : c'est celle du « développeur ».</span></label>
-  </div>
-  <p class="aide">Les intitulés de menus ont été vérifiés le 13/12/2026 sur l'aide officielle Google (support.google.com, en français). Google renomme parfois un bouton : s'il n'est pas là, cherchez un mot proche.</p>
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> En haut à gauche : <span class="clic">+ Nouveau</span> › <span class="clic">Nouveau dossier</span>. Nom : <code>Projet Alpha</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Double-cliquez dessus pour entrer, puis créez 3 sous-dossiers : <code>01_Admin</code>, <code>02_Livrables</code>, <code>03_Reunions</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>03_Reunions</code> : <span class="clic">+ Nouveau</span> › <span class="clic">Google Docs</span>. Renommez-le (cliquez sur « Document sans titre » en haut à gauche) : <code>2026-12-14_Brief_Projet-Alpha</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Écrivez 3 lignes dedans (objectif de l'appli, date de livraison, budget). On s'en sert juste après.</span></label>
+<div class="verif">👀 Vérif : en haut du Drive, le chemin affiché est <b>Mon Drive › Projet Alpha › 03_Reunions</b>.</div>
+</div>
 </section>
-
-<!-- ============ 1 ============ -->
-<section data-titre="1 Ranger">
-  <h1>🗂️ Mission 1 — Construire le classeur <span class="duree">20 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : arborescence et convention de nommage</h2>
-<p><b>Le problème.</b> Dans un projet à plusieurs, chacun range à sa façon. Le même budget existe à trois endroits sous trois noms (« Budget », « Budget v2 », « Budget final »), personne ne sait lequel est le bon, et on finit par redemander le fichier par e-mail. Ranger n'est pas une question d'outil : c'est une <b>méthode</b>, qui repose sur deux notions.</p>
-<h3>1. L'arborescence</h3>
-<p>C'est l'organisation des dossiers les uns dans les autres. On l'appelle ainsi parce qu'elle a la forme d'un <b>arbre</b> :</p>
-<ul>
-<li>tout en haut, le dossier de départ : la <b>racine</b> (ici, le dossier du projet) ;</li>
-<li>chaque dossier peut contenir des fichiers et d'autres dossiers : ses <b>sous-dossiers</b> ;</li>
-<li>le <b>chemin</b> d'un fichier est la suite des dossiers à ouvrir pour l'atteindre. Drive l'affiche en haut de la page, et chaque étape est cliquable pour remonter.</li>
-</ul>
-<p>Trois principes pour la concevoir :</p>
-<ul>
-<li><b>La même structure pour tous les projets.</b> On sait où chercher sans réfléchir, et un nouveau venu s'y retrouve tout de suite.</li>
-<li><b>Peu de niveaux</b>, trois ou quatre au plus. Une arborescence large et peu profonde se parcourt plus vite qu'une arborescence étroite et profonde.</li>
-<li><b>Ranger selon qui doit avoir accès.</b> Les droits d'un dossier s'appliquent à tout ce qu'il contient (mission 2). Ce que le client ne doit pas voir va dans un dossier à part.</li>
-</ul>
-<h3>2. La convention de nommage</h3>
-<p>C'est une règle fixée à l'avance pour écrire le nom des fichiers, et appliquée par tous. Exemple : <code>AAAA-MM-JJ_Projet_Objet</code>, qui donne <code>2026-12-14_Alpha_Brief</code>.</p>
-<ul>
-<li><b>La date d'abord, année puis mois puis jour.</b> Drive classe les noms par ordre alphabétique, caractère par caractère : il ne comprend pas les dates. Quand l'année vient en premier, puis le mois, puis le jour, l'ordre alphabétique est aussi l'ordre chronologique. Avec <code>14-12-2026</code>, le tri se fait d'abord sur le jour : tous les « 14 » de tous les mois se retrouvent ensemble.</li>
-<li><b>Le nom du projet</b>, pour reconnaître le fichier même hors de son dossier : en pièce jointe, dans un résultat de recherche.</li>
-<li><b>Des numéros devant les dossiers</b> (<code>01_</code>, <code>02_</code>…). Les chiffres passent avant les lettres, ce qui impose l'ordre voulu au lieu de l'ordre alphabétique des mots. On écrit toujours deux chiffres (<code>01</code>, pas <code>1</code>) pour que tous les logiciels les rangent de la même façon.</li>
-<li><b>Jamais « final », « v2 », « définitif ».</b> Un Google Docs garde toutes ses versions dans son <b>historique</b> (mission 5) : un seul fichier suffit.</li>
-</ul>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> la structure et la convention se fixent <b>au démarrage</b>, par vous, et s'écrivent dans le brief. Sinon, chacun invente la sienne.</p>
-  </div>
+<section data-titre="Droits">
+  <h1>🔐 Droits d'accès</h1>
   <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> En haut à gauche : <span class="clic">+ Nouveau</span> › <span class="clic">Nouveau dossier</span>. Nom : <code>Projet Alpha</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Double-cliquez dessus pour entrer, puis créez 3 sous-dossiers : <code>01_Admin</code>, <code>02_Livrables</code>, <code>03_Reunions</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans <code>03_Reunions</code> : <span class="clic">+ Nouveau</span> › <span class="clic">Google Docs</span>. Renommez-le (cliquez sur « Document sans titre » en haut à gauche) : <code>2026-12-14_Brief_Projet-Alpha</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Écrivez 3 lignes dedans (objectif de l'appli, date de livraison, budget). On s'en sert juste après.</span></label>
-    <div class="verif">👀 Vérif : en haut du Drive, le chemin affiché est <b>Mon Drive › Projet Alpha › 03_Reunions</b>.</div>
-  </div>
-  <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Dans <code>03_Reunions</code>, vous avez 3 fichiers : <code>Reunion janvier</code>, <code>Reunion fevrier</code>, <code>Reunion mars</code>. Vous triez par nom. Dans quel ordre Drive les affiche-t-il ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep"><code>Reunion fevrier</code>, <code>Reunion janvier</code>, <code>Reunion mars</code>. Drive range par ordre alphabétique : « f » avant « j » avant « m ». Il ne sait pas que janvier vient avant février.<br><br>La parade : écrire la date en chiffres, année d'abord. Les 3 mêmes fichiers deviennent <code>2027-01_Reunion</code>, <code>2027-02_Reunion</code>, <code>2027-03_Reunion</code>, et l'ordre alphabétique est alors l'ordre du calendrier.</div></details>
-  </div>
-</section>
-
-<!-- ============ 2 ============ -->
-<section data-titre="2 Partager">
-  <h1>🔐 Mission 2 — Faire entrer le développeur <span class="duree">20 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : rôles, héritage, accès général</h2>
-<p><b>Le problème.</b> On partage « pour que ce soit plus simple » : tout le monde en Éditeur, ou un lien ouvert envoyé par e-mail. Quelques semaines plus tard, un paragraphe a disparu, le document circule chez des personnes extérieures au projet, et on ne sait plus qui peut faire quoi. Pour maîtriser ses partages, il faut comprendre trois notions.</p>
-<h3>1. Le rôle</h3>
-<p>Partager, c'est ajouter une personne (une adresse e-mail) à un fichier ou un dossier, en lui donnant un <b>rôle</b> : l'ensemble de ce qu'elle a le droit de faire. Chaque rôle contient le précédent.</p>
-<table>
-<tr><th>Rôle</th><th>Ce qu'il permet</th></tr>
-<tr><td><b>Lecteur</b></td><td>Ouvrir et lire. Dans un dossier : ouvrir les fichiers qu'il contient. Ni modifier, ni commenter, ni partager.</td></tr>
-<tr><td><b>Commentateur</b></td><td>En plus : ajouter des <b>commentaires</b> et des <b>suggestions</b> de modification. Il propose, il n'impose rien.</td></tr>
-<tr><td><b>Éditeur</b></td><td>En plus : <b>modifier</b>. Dans un dossier : ajouter, déplacer, supprimer des fichiers. <b>Par défaut, il peut aussi partager</b> et changer les autorisations des autres.</td></tr>
-</table>
-<p>Au-dessus, il y a le <b>propriétaire</b> (mission 3). La règle d'usage : on donne <b>le rôle le plus bas qui suffit</b>.</p>
-<p>Sous la roue dentée de la fenêtre de partage, on ne trouve pas les mêmes réglages sur un <b>fichier</b> et sur un <b>dossier</b> :</p>
-<ul>
-<li><i>(fichier et dossier)</i> <b>« Autoriser les éditeurs à modifier les autorisations et à partager »</b>, coché par défaut : coché, chaque éditeur peut inviter d'autres personnes et changer leurs rôles, sans vous demander. Si vous voulez rester seul à décider qui entre, décochez-le.</li>
-<li><i>(fichier seulement)</i> <b>« Personnes autorisées à accéder à des contenus, les télécharger, les copier et les imprimer »</b> : par défaut, quand la case <b>Commentateurs et lecteurs</b> est cochée, ceux qui n'ont qu'un accès en lecture peuvent quand même télécharger le fichier, l'imprimer et copier son texte, donc en garder une copie hors de Drive. Si vous voulez qu'ils puissent seulement consulter, décochez-la.</li>
-<li><i>(dossier seulement)</i> <b>« Limiter l'accès à [nom du dossier] »</b>, décoché par défaut : il sert à sortir le dossier de l'héritage. On le voit juste après.</li>
-</ul>
-<h3>2. L'héritage</h3>
-<p><b>Hériter</b>, c'est recevoir automatiquement les droits du dossier dans lequel on se trouve. L'aide Google : « Lorsque vous partagez un dossier, tous les fichiers et sous-dossiers qu'il contient héritent des mêmes autorisations de partage. » Si vous partagez <code>Projet Alpha</code> au client, il peut ouvrir <code>02_Livrables</code> sans que vous l'ayez partagé à cet endroit précis : l'accès « descend ». Conséquences :</p>
-<ul>
-<li><b>partager le dossier suffit</b>, y compris pour les fichiers qu'on y ajoutera plus tard ;</li>
-<li>on peut donner <b>plus</b> de droits sur un fichier (l'ouvrir à quelqu'un d'autre, ou monter un rôle) ;</li>
-<li>sur un <b>fichier</b>, on ne peut pas donner <b>moins</b> que sur son dossier ;</li>
-<li>sur un <b>dossier</b>, on peut <b>couper l'héritage</b> : en cochant <b>« Limiter l'accès à… »</b>, seuls le propriétaire et les personnes ajoutées <b>directement sur ce dossier</b> peuvent l'ouvrir. Ceux qui avaient l'accès par le dossier du dessus le voient <b>grisé</b> : ils savent qu'il existe, mais ne peuvent pas l'ouvrir. Pour protéger un fichier seul, on le met dans un sous-dossier à accès limité.</li>
-</ul>
-<h3>3. L'accès général</h3>
-<p>En bas de la fenêtre de partage, il règle le sort de ceux qui n'ont <b>pas</b> été ajoutés nommément :</p>
-<ul>
-<li><b>Limité</b> : seules les personnes ajoutées entrent. Quelqu'un d'autre qui reçoit le lien doit demander l'accès. C'est le réglage sûr.</li>
-<li><b>Votre organisation</b> (comptes d'entreprise) : tous les membres de l'entreprise qui ont le lien.</li>
-<li><b>Tous les utilisateurs disposant du lien</b> : n'importe qui sur Internet qui a le lien, <b>même sans compte Google</b>. Un lien ne vérifie pas qui l'ouvre : s'il est transféré, il circule. Les visiteurs non connectés apparaissent sous des noms d'animaux anonymes.</li>
-</ul>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> le développeur en <b>Éditeur sans droit de repartager</b>, le client en <b>Commentateur</b>, les devis et les marges dans un dossier à <b>accès limité</b>, et l'accès général <b>Limité</b> partout. Le lien ouvert est réservé aux documents publics, en Lecteur.</p>
-  </div>
-  <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>02_Livrables</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span>. Tapez mon adresse, rôle <span class="clic">Commentateur</span>, <span class="clic">Envoyer</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre le dossier et j'essaie d'y créer un fichier → impossible. Je vous montre mon écran.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Repartagez et passez-moi en <span class="clic">Éditeur</span>. Je réessaie → ça marche.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la fenêtre de partage, cliquez sur la roue <span class="clic">⚙ Paramètres</span> et décochez <span class="clic">Autoriser les éditeurs à modifier les autorisations et à partager</span>. Maintenant, je ne peux plus inviter mon cousin.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Regardez la zone <b>Accès général</b> en bas : laissez <span class="clic">Limité</span>. L'autre choix, <span class="clic">Tous les utilisateurs disposant du lien</span>, ouvre le fichier à quiconque reçoit le lien, sans connexion.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Testez l'héritage : ouvrez le partage d'un fichier dans <code>02_Livrables</code>. Mon nom y est déjà : je l'ai reçu par le dossier. Essayez de me mettre en Lecteur sur ce seul fichier.</span></label>
-    <div class="verif">👀 Vérif : vous ne pouvez pas me donner <b>moins</b> sur ce fichier que sur son dossier.</div>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Partagez maintenant tout le dossier <code>Projet Alpha</code> à mon adresse, en <span class="clic">Lecteur</span>. J'ai donc accès à <code>01_Admin</code> par héritage.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>01_Admin</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span> › <span class="clic">⚙ Paramètres</span> › cochez <span class="clic">Limiter l'accès à "01_Admin"</span> › <span class="clic">Retour</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre <code>Projet Alpha</code> : j'entre dans <code>02_Livrables</code> et <code>03_Reunions</code>, mais <code>01_Admin</code> est grisé.</span></label>
-    <div class="verif">👀 Vérif : <code>01_Admin</code> est sorti de l'héritage. Dans sa fenêtre de partage, mon nom est passé dans la rubrique <b>Accès supprimé</b>, d'où vous pouvez me rajouter si besoin.</div>
-  </div>
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Clic droit sur <code>02_Livrables</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span>. Tapez mon adresse, rôle <span class="clic">Commentateur</span>, <span class="clic">Envoyer</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ouvre le dossier et j'essaie d'y créer un fichier → impossible. Je vous montre mon écran.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Repartagez et passez-moi en <span class="clic">Éditeur</span>. Je réessaie → ça marche.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la fenêtre de partage, cliquez sur la roue <span class="clic">⚙ Paramètres</span> et décochez <span class="clic">Autoriser les éditeurs à modifier les autorisations et à partager</span>. Maintenant, je ne peux plus inviter mon cousin.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Regardez la zone <b>Accès général</b> en bas : laissez <span class="clic">Limité</span>. L'autre choix, <span class="clic">Tous les utilisateurs disposant du lien</span>, ouvre le fichier à quiconque reçoit le lien, sans connexion.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Testez l'héritage : ouvrez le partage d'un fichier dans <code>02_Livrables</code>. Mon nom y est déjà : je l'ai reçu par le dossier. Essayez de me mettre en Lecteur sur ce seul fichier.</span></label>
+<div class="verif">👀 Vérif : vous ne pouvez pas me donner <b>moins</b> sur ce fichier que sur son dossier.</div>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Partagez maintenant tout le dossier <code>Projet Alpha</code> à mon adresse, en <span class="clic">Lecteur</span>. J'ai donc accès à <code>01_Admin</code> par héritage.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Clic droit sur <code>01_Admin</code> › <span class="clic">Partager</span> › <span class="clic">Partager</span> › <span class="clic">⚙ Paramètres</span> › cochez <span class="clic">Limiter l'accès à "01_Admin"</span> › <span class="clic">Retour</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ouvre <code>Projet Alpha</code> : j'entre dans <code>02_Livrables</code> et <code>03_Reunions</code>, mais <code>01_Admin</code> est grisé.</span></label>
+<div class="verif">👀 Vérif : <code>01_Admin</code> est sorti de l'héritage. Dans sa fenêtre de partage, mon nom est passé dans la rubrique <b>Accès supprimé</b>, d'où vous pouvez me rajouter si besoin.</div>
+</div>
   <div class="carte piege">
-    <h2>🔥 Le piège classique</h2>
-    <p>Vous mettez le client en Éditeur « pour qu'il corrige une faute ». Il partage le dossier à son stagiaire, qui le partage à… Avec le réglage de l'étape 4 décoché, ça ne peut plus arriver.</p>
-  </div>
+<h2>🔥 Le piège classique</h2>
+<p>Vous mettez le client en Éditeur « pour qu'il corrige une faute ». Il partage le dossier à son stagiaire, qui le partage à… Avec le réglage de l'étape 4 décoché, ça ne peut plus arriver.</p>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Le client doit pouvoir lire <b>et annoter</b> la maquette, sans rien casser. Quel rôle ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep"><b>Commentateur</b>. Il commente, il peut même proposer des modifications en mode suggestion, et c'est vous qui acceptez.</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Le client doit pouvoir lire <b>et annoter</b> la maquette, sans rien casser. Quel rôle ?</p>
+<details><summary>Voir la réponse</summary><div class="rep"><b>Commentateur</b>. Il commente, il peut même proposer des modifications en mode suggestion, et c'est vous qui acceptez.</div></details>
+</div>
 </section>
-
-<!-- ============ 3 ============ -->
-<section data-titre="3 Propriété">
-  <h1>👑 Mission 3 — À qui appartiennent les fichiers ? <span class="duree">15 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : propriétaire, Mon Drive, Drive partagé</h2>
-<p><b>Le problème.</b> Le développeur crée le planning et la documentation technique, les partage, et tout le monde travaille dessus pendant des mois. Un jour, il quitte le projet. L'équipe peut-elle encore ouvrir ces fichiers ? Qui peut les supprimer ? Tout dépend d'une seule question : <b>à qui appartient le fichier ?</b></p>
-<h3>1. Mon Drive : les fichiers appartiennent à une personne</h3>
-<p><b>Mon Drive</b> est l'espace personnel de chaque compte Google, perso ou entreprise. La règle de Google : « Vous êtes propriétaire des fichiers que vous créez ou importez dans Google Drive. » Le <b>propriétaire</b> a tous les pouvoirs : partager, supprimer, décider des droits des autres.</p>
-<ul>
-<li><b>Partager ne change pas le propriétaire</b> : les autres ont un accès, pas le fichier.</li>
-<li>Un fichier que le développeur crée <b>dans votre dossier</b> lui appartient quand même, à lui.</li>
-<li>S'il le supprime, le fichier part dans <b>sa</b> corbeille. S'il s'en va, l'équipe dépend de lui.</li>
-</ul>
-<h3>2. Transférer la propriété</h3>
-<p>Pour qu'un fichier ne dépende plus d'une personne, on le transfère. Les règles :</p>
-<ul>
-<li>le fichier doit <b>déjà être partagé</b> avec le futur propriétaire ;</li>
-<li>entre deux comptes perso, le destinataire doit <b>accepter</b> ; tant qu'il n'a pas accepté, rien ne change. Dans une même entreprise, pas besoin d'accepter ;</li>
-<li>une fois le transfert accepté, l'ancien propriétaire devient <b>Éditeur</b> ;</li>
-<li><b>impossible</b> d'un compte perso vers un compte d'entreprise ou d'école ;</li>
-<li>transférer un <b>dossier</b> ne transfère <b>pas</b> les fichiers qu'il contient.</li>
-</ul>
-<h3>3. Le Drive partagé : les fichiers appartiennent à l'équipe</h3>
-<p>Un <b>Drive partagé</b> est un espace commun. L'aide Google : « Les fichiers d'un Drive partagé appartiennent à une équipe, et non à une personne. » Quand un membre part, <b>les fichiers restent</b>. Mais il faut un <b>compte d'entreprise ou d'école</b> (Google Workspace) : un Gmail perso ne peut pas en créer.</p>
-<table>
-<tr><th></th><th>Mon Drive</th><th>Drive partagé</th></tr>
-<tr><td>Propriétaire des fichiers</td><td>celui qui les crée</td><td>l'équipe</td></tr>
-<tr><td>Qui voit quoi</td><td>fichier par fichier, selon les partages</td><td>par défaut, tous les membres voient tout</td></tr>
-<tr><td>Si quelqu'un part</td><td>ses fichiers partent avec lui</td><td>les fichiers restent</td></tr>
-<tr><td>Corbeille</td><td>celle du propriétaire</td><td>une corbeille propre au Drive partagé</td></tr>
-<tr><td>Disponible</td><td>tout compte Google</td><td>compte d'entreprise ou d'école</td></tr>
-</table>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> avant de lancer un projet, la question est « à qui ces fichiers doivent-ils appartenir ? ». Avec un compte d'entreprise : un Drive partagé par projet. En Gmail perso : le dossier du projet dans <b>votre</b> Mon Drive, et vous récupérez la propriété des fichiers importants créés par les autres.</p>
-  </div>
+<section data-titre="Propriété">
+  <h1>👑 Mon Drive et Drive partagés</h1>
   <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je crée un Google Sheets <code>Planning_Dev</code> dans <code>02_Livrables</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Regardez la colonne <b>Propriétaire</b> : c'est moi, pas vous. Pourtant c'est votre dossier.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je fais : clic droit › <span class="clic">Partager</span> › <span class="clic">Partager</span>, flèche à côté de votre nom › <span class="clic">Transférer la propriété</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Vous recevez un e-mail. Dans la barre de recherche de Drive, tapez <code>pendingowner:me</code>, clic droit sur le fichier › <span class="clic">Partager</span> › <span class="clic">Accepter</span>.</span></label>
-    <div class="verif">👀 Vérif : vous êtes propriétaire, et moi je suis redevenu <b>Éditeur</b>.</div>
-    <p class="aide">Limites : on ne peut transférer qu'à quelqu'un avec qui le fichier est déjà partagé, et pas d'un compte perso vers un compte d'entreprise ou d'école. Transférer un dossier ne transfère pas les fichiers qu'il contient.</p>
-  </div>
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je crée un Google Sheets <code>Planning_Dev</code> dans <code>02_Livrables</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Regardez la colonne <b>Propriétaire</b> : c'est moi, pas vous. Pourtant c'est votre dossier.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je fais : clic droit › <span class="clic">Partager</span> › <span class="clic">Partager</span>, flèche à côté de votre nom › <span class="clic">Transférer la propriété</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Vous recevez un e-mail. Dans la barre de recherche de Drive, tapez <code>pendingowner:me</code>, clic droit sur le fichier › <span class="clic">Partager</span> › <span class="clic">Accepter</span>.</span></label>
+<div class="verif">👀 Vérif : vous êtes propriétaire, et moi je suis redevenu <b>Éditeur</b>.</div>
+<p class="aide">Limites : on ne peut transférer qu'à quelqu'un avec qui le fichier est déjà partagé, et pas d'un compte perso vers un compte d'entreprise ou d'école. Transférer un dossier ne transfère pas les fichiers qu'il contient.</p>
+</div>
   <div class="carte">
-    <h2>🏢 Si vous avez un compte d'entreprise : le Drive partagé</h2>
-    <p>Menu de gauche › <span class="clic">Drive partagés</span> › <span class="clic">+ Nouveau</span>. On y met des <b>membres</b> (5 rôles, jusqu'à Gestionnaire de contenu et Administrateur). Un fichier créé dedans appartient à l'équipe : le départ d'un membre ne change rien.</p>
-  </div>
+<h2>🏢 Si vous avez un compte d'entreprise : le Drive partagé</h2>
+<p>Menu de gauche › <span class="clic">Drive partagés</span> › <span class="clic">+ Nouveau</span>. On y met des <b>membres</b> (5 rôles, jusqu'à Gestionnaire de contenu et Administrateur). Un fichier créé dedans appartient à l'équipe : le départ d'un membre ne change rien.</p>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Vous transférez la propriété du <b>dossier</b> <code>02_Livrables</code>. Le <code>Planning_Dev</code> créé par le dev est-il à vous ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">Non. Transférer un dossier ne transfère pas les fichiers qu'il contient : il faut le faire fichier par fichier.</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Vous transférez la propriété du <b>dossier</b> <code>02_Livrables</code>. Le <code>Planning_Dev</code> créé par le dev est-il à vous ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. Transférer un dossier ne transfère pas les fichiers qu'il contient : il faut le faire fichier par fichier.</div></details>
+</div>
 </section>
-
-<!-- ============ 4 ============ -->
-<section data-titre="4 Raccourcis">
-  <h1>🔗 Mission 4 — Un fichier, deux endroits <span class="duree">10 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : fichier unique, raccourci, recherche</h2>
-<p><b>Le problème.</b> Le brief sert à la fois aux réunions et aux livrables. Réflexe : en faire une <b>copie</b>. On a alors deux fichiers indépendants : on corrige l'un, l'autre devient faux, et personne ne sait lequel fait foi. C'est ainsi que naissent les doublons.</p>
-<h3>1. Un fichier, un seul emplacement</h3>
-<p>Dans Google Drive, un fichier n'a qu'<b>un seul emplacement</b> d'origine. Google a même supprimé l'ancienne possibilité de placer un fichier dans plusieurs dossiers à la fois : les emplacements en trop ont été remplacés par des raccourcis.</p>
-<h3>2. Le raccourci</h3>
-<p>Selon l'aide Google, un <b>raccourci</b> est « un lien qui renvoie vers un fichier ou un dossier ». Il apparaît dans un dossier comme un fichier, avec une petite flèche sur son icône.</p>
-<ul>
-<li>L'ouvrir ouvre le fichier d'origine : il n'existe qu'<b>une seule version</b>, toujours à jour.</li>
-<li>Supprimer le raccourci supprime le lien, <b>pas</b> le fichier.</li>
-<li><b>Un raccourci ne donne aucun droit.</b> Les autorisations restent celles du fichier d'origine : quelqu'un qui voit le raccourci sans avoir accès au fichier devra demander l'accès.</li>
-</ul>
-<p>Cas fréquent : les fichiers que d'autres vous partagent arrivent dans <b>Partagés avec moi</b>, rangés nulle part. Pour les retrouver dans votre arborescence, vous leur ajoutez un raccourci dans le bon dossier.</p>
-<h3>3. Retrouver sans ranger : les opérateurs de recherche</h3>
-<p>La barre de recherche de Drive comprend des <b>opérateurs</b>, des mots-clés suivis de deux-points qui précisent ce qu'on cherche :</p>
-<table>
-<tr><th>Opérateur</th><th>Ce qu'il cherche</th><th>Exemple</th></tr>
-<tr><td><code>title:</code></td><td>un mot dans le nom</td><td><code>title:Brief</code></td></tr>
-<tr><td><code>type:</code></td><td>un type de fichier</td><td><code>type:spreadsheet</code></td></tr>
-<tr><td><code>owner:</code></td><td>le propriétaire</td><td><code>owner:me</code></td></tr>
-<tr><td><code>after:</code> / <code>before:</code></td><td>la date de modification</td><td><code>after:2026-12-01</code></td></tr>
-<tr><td><code>-</code></td><td>exclure un mot</td><td><code>budget -archive</code></td></tr>
-</table>
-<p>Ils se combinent : <code>owner:me type:document after:2026-12-01</code>. Une convention de nommage les rend redoutables : si tous les comptes rendus contiennent « Compte-rendu », <code>title:Compte-rendu</code> les sort tous.</p>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un document de référence (brief, budget, planning) existe <b>une seule fois</b>. Partout ailleurs, c'est un raccourci. Vous savez ainsi que tout le monde lit le même chiffre.</p>
-  </div>
+<section data-titre="Raccourcis">
+  <h1>🔗 Raccourcis et recherche</h1>
   <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur <code>2026-12-14_Brief_Projet-Alpha</code> › <span class="clic">Organiser</span> › <span class="clic">Ajouter un raccourci</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Une fenêtre s'ouvre avec trois onglets : <b>Suggestions</b>, <b>Suivis</b>, <b>Tous les emplacements</b>. Cliquez sur <span class="clic">Tous les emplacements</span>, descendez dans <code>Projet Alpha</code> › <code>02_Livrables</code>, puis validez.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Version rapide : sélectionnez le fichier, <code>Ctrl+C</code>, allez dans le dossier, <code>Ctrl+Maj+V</code>. Dans Chrome uniquement ; sur Mac, essayez avec ⌘ à la place de Ctrl.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ajoutez un mot dans le brief, puis ouvrez-le par le raccourci.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la barre de recherche de Drive, tapez <code>title:Brief</code>, puis <code>owner:me type:document</code>. Regardez ce qui sort.</span></label>
-    <div class="verif">👀 Vérif : le mot est là. C'est le même fichier. Le raccourci a une petite flèche sur son icône.</div>
-  </div>
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Clic droit sur <code>2026-12-14_Brief_Projet-Alpha</code> › <span class="clic">Organiser</span> › <span class="clic">Ajouter un raccourci</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Une fenêtre s'ouvre avec trois onglets : <b>Suggestions</b>, <b>Suivis</b>, <b>Tous les emplacements</b>. Cliquez sur <span class="clic">Tous les emplacements</span>, descendez dans <code>Projet Alpha</code> › <code>02_Livrables</code>, puis validez.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Version rapide : sélectionnez le fichier, <code>Ctrl+C</code>, allez dans le dossier, <code>Ctrl+Maj+V</code>. Dans Chrome uniquement ; sur Mac, essayez avec ⌘ à la place de Ctrl.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ajoutez un mot dans le brief, puis ouvrez-le par le raccourci.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la barre de recherche de Drive, tapez <code>title:Brief</code>, puis <code>owner:me type:document</code>. Regardez ce qui sort.</span></label>
+<div class="verif">👀 Vérif : le mot est là. C'est le même fichier. Le raccourci a une petite flèche sur son icône.</div>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Vous supprimez le raccourci. Le brief est-il supprimé ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">Non. On supprime seulement le lien ; le fichier reste à sa place dans <code>03_Reunions</code>.</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Vous supprimez le raccourci. Le brief est-il supprimé ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. On supprime seulement le lien ; le fichier reste à sa place dans <code>03_Reunions</code>.</div></details>
+</div>
 </section>
-
-<!-- ============ 5 ============ -->
-<section data-titre="5 À plusieurs">
-  <h1>✍️ Mission 5 — Relire le travail du dev sans rien casser <span class="duree">25 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : coédition, commentaires, suggestions, historiques</h2>
-<p><b>Le problème.</b> La méthode classique : on envoie une présentation par e-mail, chacun la modifie de son côté, on reçoit trois versions différentes à fusionner à la main. Les remarques sont dispersées dans les e-mails, et on ne sait plus quelle version a été montrée au client. Google Docs, Sheets et Slides fonctionnent autrement, grâce à quatre outils.</p>
-<h3>1. La modification simultanée</h3>
-<p>Il n'existe qu'<b>un seul fichier, en ligne</b>, que tout le monde modifie <b>en même temps</b> (jusqu'à une centaine de personnes). Chacun voit les modifications des autres apparaître en direct, et les photos des personnes présentes s'affichent en haut à droite. Il n'y a plus jamais de versions à fusionner. Ce que chacun peut faire dépend de son rôle (mission 2).</p>
-<h3>2. Les commentaires et les tâches</h3>
-<ul>
-<li>Un <b>commentaire</b> est une remarque accrochée à un passage précis, dans la marge. Elle reste dans le document au lieu de se perdre dans les e-mails.</li>
-<li>Une <b>mention</b> : <code>@</code> + le nom ou l'adresse d'une personne. Elle reçoit un e-mail qui l'amène au bon endroit.</li>
-<li>Une <b>tâche</b> : en cochant <b>Attribuer à [nom]</b>, le commentaire devient un travail à faire, assigné à quelqu'un. C'est l'outil de délégation. <i>Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, j'ai vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.</i></li>
-<li>Quand c'est réglé, on <b>ferme la discussion</b> : le commentaire quitte la marge mais reste consultable, et on peut le <b>rouvrir</b> si le travail ne convient pas.</li>
-</ul>
-<h3>3. Le mode suggestion (Google Docs uniquement)</h3>
-<p>Quand quelqu'un corrige directement le texte, l'auteur ne voit plus ce qui a changé et ne peut rien refuser. En <b>mode suggestion</b>, chaque modification apparaît <b>en couleur</b> (le texte supprimé est barré), avec le nom de son auteur, et reste <b>en attente</b> jusqu'à ce que quelqu'un l'<b>accepte</b> ou la <b>refuse</b>.</p>
-<ul>
-<li>Peuvent suggérer : les <b>Commentateurs</b> et les <b>Éditeurs</b>. C'est pourquoi Commentateur est le rôle idéal du relecteur : il peut tout proposer, rien imposer.</li>
-<li>C'est l'équivalent du <b>suivi des modifications</b> de Word : un fichier Word ouvert dans Docs transforme ses modifications suivies en suggestions, et inversement.</li>
-<li>Dans Sheets et Slides, pas de mode suggestion : on passe par les commentaires.</li>
-</ul>
-<h3>4. L'historique des versions</h3>
-<p>Google enregistre <b>automatiquement</b> les versions successives du fichier, avec la date et le nom de l'auteur de chaque modification. Ainsi :</p>
-<ul>
-<li>on peut <b>restaurer</b> une ancienne version, sans rien perdre : les versions plus récentes restent dans la liste ;</li>
-<li>on peut <b>nommer</b> une version importante (« V1 envoyée au client ») : jusqu'à 40 versions nommées dans un Docs, 15 dans un Sheets ;</li>
-<li>on peut <b>créer une copie</b> d'une ancienne version pour repartir de là sans toucher au fichier ;</li>
-<li>seules les personnes qui peuvent <b>modifier</b> le fichier voient l'historique.</li>
-</ul>
-<p>C'est l'historique qui rend inutiles les fichiers « v2 » ou « final » : <b>un seul fichier, des versions nommées</b>.</p>
-<h3>5. L'historique d'une cellule (Google Sheets uniquement)</h3>
-<p>L'historique des versions montre les états successifs de <b>tout le fichier</b>. Dans Sheets, on peut descendre plus fin : l'<b>historique d'une cellule</b> montre ce qui est arrivé à <b>une seule case</b> du tableau, c'est-à-dire ses valeurs successives, qui les a changées, et quand.</p>
-<ul>
-<li>Exemple : le budget affichait 50 000 € hier et 35 000 € aujourd'hui. Au lieu de fouiller tout l'historique du fichier, on interroge la cellule, et on lit « Marc, hier 16:42 : 50 000 → 35 000 ».</li>
-<li>Limite : certaines modifications n'y apparaissent pas, par exemple un changement de mise en forme, une ligne ajoutée ou supprimée, ou une valeur changée par une formule.</li>
-<li>Dans Docs et Slides, il n'existe pas : on passe par l'historique des versions du fichier.</li>
-</ul>
-<h3>6. Les plages protégées (Google Sheets uniquement)</h3>
-<p>Une <b>plage</b> est un groupe de cellules (une colonne, un bloc, une feuille entière). La <b>protéger</b>, c'est la verrouiller : les autres ne peuvent plus la modifier, <b>même s'ils sont Éditeurs du fichier</b>. Le reste du tableau reste modifiable.</p>
-<p>Exemple : dans le budget, l'équipe remplit ses lignes de dépenses, mais personne ne peut toucher aux totaux ni aux formules.</p>
-<p>Deux modes, au choix :</p>
-<ul>
-<li><b>Afficher un avertissement lorsque cette plage est modifiée</b> : on peut quand même modifier, mais Sheets demande de confirmer. C'est un garde-fou contre les erreurs d'inattention.</li>
-<li><b>Restreindre les utilisateurs autorisés à modifier cette plage</b> : seules les personnes choisies peuvent modifier. Les autres sont bloqués.</li>
-</ul>
-<p>On peut aussi protéger une feuille entière en <b>excluant certaines cellules</b> : tout est verrouillé, sauf les cases que l'équipe doit remplir.</p>
-<p>Limite : la protection empêche de <b>modifier</b>, pas de <b>voir</b>. Les cellules protégées restent visibles, et on peut toujours les copier ou les imprimer. Pour que des chiffres ne soient pas vus, il faut les mettre dans un autre fichier, ou dans un dossier à accès limité (mission 2).</p>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> <b>déléguer</b> = un commentaire avec @ et <b>Attribuer</b> ; <b>relire</b> = les autres travaillent en mode suggestion, vous tranchez ; <b>valider</b> = vous nommez la version envoyée.</p>
-  </div>
+<section data-titre="À plusieurs">
+  <h1>✍️ Docs, Sheets, Slides : travailler à plusieurs</h1>
   <div class="carte mission">
-    <h2>🎯 À vous : commenter</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans le brief, sélectionnez « date de livraison » › icône <span class="clic">Ajouter un commentaire</span> › écrivez <code>@</code> + mon adresse, puis « tu confirmes ? » › <span class="clic">Commenter</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois l'e-mail, je réponds dans le fil.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sujet réglé : cliquez sur la coche, <span class="clic">Fermer la discussion</span>. Le commentaire disparaît de la marge mais reste dans l'historique des commentaires (icône en haut à droite), d'où on peut le <span class="clic">Rouvrir</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Nouveau commentaire sur « budget » : <code>@</code> + mon adresse, « chiffre à vérifier ». Sous le texte, cochez <span class="clic">Attribuer à</span> : le bouton <span class="clic">Commenter</span> devient <span class="clic">Attribuer</span>. Cliquez dessus.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois un e-mail m'indiquant qu'une tâche m'est attribuée (il peut arriver avec quelques minutes de retard). Quand c'est fait, je ferme la discussion.</span></label>
-    <p class="aide">Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, j'ai vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.</p>
-  </div>
+<h2>🎯 À vous : commenter</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans le brief, sélectionnez « date de livraison » › icône <span class="clic">Ajouter un commentaire</span> › écrivez <code>@</code> + mon adresse, puis « tu confirmes ? » › <span class="clic">Commenter</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je reçois l'e-mail, je réponds dans le fil.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sujet réglé : cliquez sur la coche, <span class="clic">Fermer la discussion</span>. Le commentaire disparaît de la marge mais reste dans l'historique des commentaires (icône en haut à droite), d'où on peut le <span class="clic">Rouvrir</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Nouveau commentaire sur « budget » : <code>@</code> + mon adresse, « chiffre à vérifier ». Sous le texte, cochez <span class="clic">Attribuer à</span> : le bouton <span class="clic">Commenter</span> devient <span class="clic">Attribuer</span>. Cliquez dessus.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je reçois un e-mail m'indiquant qu'une tâche m'est attribuée (il peut arriver avec quelques minutes de retard). Quand c'est fait, je ferme la discussion.</span></label>
+<p class="aide">Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, j'ai vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.</p>
+</div>
   <div class="carte mission">
-    <h2>🎯 À vous : le mode suggestion</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> En haut à droite, je passe de <span class="clic">Édition</span> à <span class="clic">Suggestion</span>, et je modifie le budget.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Ma modification apparaît en couleur. Dans la marge, cliquez sur <span class="clic">✓</span> pour accepter ou <span class="clic">✗</span> pour refuser.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Pour tout traiter d'un coup : <span class="clic">Outils</span> › <span class="clic">Examiner les modifications suggérées</span> › <span class="clic">Tout accepter</span> ou <span class="clic">Tout refuser</span>.</span></label>
-  </div>
+<h2>🎯 À vous : le mode suggestion</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> En haut à droite, je passe de <span class="clic">Édition</span> à <span class="clic">Suggestion</span>, et je modifie le budget.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ma modification apparaît en couleur. Dans la marge, cliquez sur <span class="clic">✓</span> pour accepter ou <span class="clic">✗</span> pour refuser.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Pour tout traiter d'un coup : <span class="clic">Outils</span> › <span class="clic">Examiner les modifications suggérées</span> › <span class="clic">Tout accepter</span> ou <span class="clic">Tout refuser</span>.</span></label>
+</div>
   <div class="carte mission">
-    <h2>🎯 À vous : l'historique</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> En haut à droite, cliquez sur l'icône <span class="clic">Dernière modification</span> (l'horloge). À droite, la liste des versions, avec qui a modifié quoi, en couleur.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sélectionnez une version › <span class="clic">⋮ Plus</span> › <span class="clic">Nommer cette version</span> › <code>V1 envoyée au client</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Cochez <span class="clic">Afficher uniquement les versions ayant un nom</span> : seules les étapes importantes restent.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sur une version plus ancienne : <span class="clic">Restaurer cette version</span>. Rien n'est perdu : la version actuelle reste dans la liste.</span></label>
-    <div class="verif">👀 Vérif : la version « V1 envoyée au client » est en tête de la liste filtrée.</div>
-  </div>
-  <div class="carte mission">
-    <h2>⭐ Sheets : qui a changé ce chiffre, et verrouiller des cellules</h2>
-    <p class="aide">Les notions sont expliquées dans la théorie de la mission, parties 5 et 6.</p>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre le Sheets <code>Planning_Dev</code> (mission 3) et je change un chiffre dans une cellule.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Clic droit sur cette cellule › <span class="clic">Afficher l'historique des modifications</span>. Avec les flèches de la petite fenêtre, remontez les modifications.</span></label>
-    <div class="verif">👀 Vérif : vous voyez mon nom, l'heure, l'ancienne et la nouvelle valeur.</div>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Toujours dans <code>Planning_Dev</code>, sélectionnez une colonne (cliquez sur sa lettre en haut) › <span class="clic">Données</span> › <span class="clic">Protéger des feuilles et des plages</span>. Donnez une description, par exemple « Totaux ».</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> <span class="clic">Définir les autorisations</span> › choisissez <span class="clic">Restreindre les utilisateurs autorisés à modifier cette plage</span>, ne laissez que vous, puis validez.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'essaie de modifier une cellule de cette colonne depuis mon compte : je suis bloqué. Une cellule d'une autre colonne, je peux.</span></label>
-    <div class="verif">👀 Vérif : je suis Éditeur du fichier, et pourtant je ne peux pas toucher à la colonne protégée.</div>
-  </div>
+<h2>🎯 À vous : l'historique</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> En haut à droite, cliquez sur l'icône <span class="clic">Dernière modification</span> (l'horloge). À droite, la liste des versions, avec qui a modifié quoi, en couleur.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sélectionnez une version › <span class="clic">⋮ Plus</span> › <span class="clic">Nommer cette version</span> › <code>V1 envoyée au client</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Cochez <span class="clic">Afficher uniquement les versions ayant un nom</span> : seules les étapes importantes restent.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sur une version plus ancienne : <span class="clic">Restaurer cette version</span>. Rien n'est perdu : la version actuelle reste dans la liste.</span></label>
+<div class="verif">👀 Vérif : la version « V1 envoyée au client » est en tête de la liste filtrée.</div>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Le développeur a supprimé un paragraphe important il y a trois jours, et depuis, l'équipe a beaucoup avancé. Vous restaurez la version d'il y a trois jours pour récupérer le paragraphe. Avez-vous perdu tout le travail des trois derniers jours ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">Non. Restaurer ne supprime rien : la version d'aujourd'hui reste dans l'historique, et on peut la restaurer à son tour. Mais le document repart de l'état d'il y a trois jours, donc le travail récent n'y est plus.<br><br>La bonne méthode quand on veut seulement récupérer un paragraphe : ouvrir l'ancienne version, <b>copier</b> le paragraphe, revenir à la version actuelle et le <b>coller</b>. Ou, avec <span class="clic">⋮</span> › <span class="clic">Créer une copie</span>, faire un document séparé à partir de l'ancienne version.</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Le développeur a supprimé un paragraphe important il y a trois jours, et depuis, l'équipe a beaucoup avancé. Vous restaurez la version d'il y a trois jours pour récupérer le paragraphe. Avez-vous perdu tout le travail des trois derniers jours ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. Restaurer ne supprime rien : la version d'aujourd'hui reste dans l'historique, et on peut la restaurer à son tour. Mais le document repart de l'état d'il y a trois jours, donc le travail récent n'y est plus.<br/><br/>La bonne méthode quand on veut seulement récupérer un paragraphe : ouvrir l'ancienne version, <b>copier</b> le paragraphe, revenir à la version actuelle et le <b>coller</b>. Ou, avec <span class="clic">⋮</span> › <span class="clic">Créer une copie</span>, faire un document séparé à partir de l'ancienne version.</div></details>
+</div>
 </section>
-
-<!-- ============ 6 ============ -->
-<section data-titre="6 Agenda">
-  <h1>📅 Mission 6 — Convoquer la réunion de lancement <span class="duree">15 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : agenda, événement, invitation, partage</h2>
-<p><b>Le problème.</b> Quand on mène plusieurs projets, les réunions arrivent de partout : sur plusieurs adresses, ajoutées à la main, modifiées par un invité sans prévenir. On rate un rendez-vous ou on en accepte deux en même temps. Google Agenda repose sur deux notions qu'il faut distinguer ; toutes les manipulations en découlent.</p>
-<h3>1. Événement et agenda</h3>
-<ul>
-<li>Un <b>événement</b> est un rendez-vous : une date, une heure, un titre, éventuellement un lieu, des invités, un lien de visioconférence.</li>
-<li>Un <b>agenda</b> est un <b>conteneur d'événements</b>. Chaque compte en a un, à son nom, et on peut en créer d'autres : un agenda par projet, chacun avec sa couleur, qu'on affiche ou masque d'un clic.</li>
-</ul>
-<p>D'où deux façons de faire voir quelque chose à quelqu'un :</p>
-<ul>
-<li><b>inviter</b> quelqu'un à un <b>événement</b> : il voit cet événement, et seulement lui ;</li>
-<li><b>partager</b> un <b>agenda</b> : il voit <b>tous</b> les événements de cet agenda, selon le niveau donné.</li>
-</ul>
-<h3>2. Les autorisations des invités</h3>
-<p>Chaque événement règle ce que ses invités ont le droit de faire :</p>
-<ul>
-<li><b>Modifier l'événement</b> (heure, lieu, description…). Si on la coche, les deux suivantes se cochent automatiquement ;</li>
-<li><b>Inviter d'autres personnes</b> ;</li>
-<li><b>Voir la liste des invités</b>.</li>
-</ul>
-<p>Un invité qui ne peut pas modifier peut toujours <b>proposer un autre horaire</b> : l'organisateur reçoit la proposition et décide.</p>
-<h3>3. Le document joint n'est pas partagé</h3>
-<p>Joindre un fichier Drive à une invitation <b>ne donne pas accès</b> au fichier. Si un invité n'y a pas accès, Agenda ouvre une fenêtre « Quelqu'un a besoin d'accéder à… » avec trois choix :</p>
-<ul>
-<li><b>Partager avec des contacts</b> (les adresses des invités sont affichées en dessous) : les invités sont ajoutés à la liste de partage du fichier. Une fois cette option sélectionnée, on choisit leur <b>rôle</b> (Lecteur, Commentateur ou Éditeur). Seules ces personnes pourront l'ouvrir, et elles garderont cet accès après la réunion ;</li>
-<li><b>Autoriser l'accès à toute personne disposant du lien</b> : l'accès général du fichier devient ouvert, avec le rôle choisi (Lecteur, Commentateur ou Éditeur). Le lien est écrit dans l'invitation : si un invité la transfère, n'importe qui pourra ouvrir le fichier, même sans avoir été invité. À éviter ;</li>
-<li><b>Enregistrer sans mettre à jour l'accès</b> : le fichier est joint, mais les invités qui n'y ont pas accès ne pourront pas l'ouvrir.</li>
-</ul>
-<p><b>Attention : cette fenêtre modifie les droits du fichier lui-même</b>, comme la fenêtre « Partager » de Drive. Si les invités ont <b>déjà accès</b> au fichier (par exemple par le dossier du projet), Agenda ne demande rien.</p>
-<h3>4. Partager son agenda : 5 niveaux</h3>
-<table>
-<tr><th>Niveau</th><th>La personne peut…</th></tr>
-<tr><td>Afficher uniquement les informations de disponibilité</td><td>voir les créneaux occupés, sans titre ni détail</td></tr>
-<tr><td>Voir les détails des événements</td><td>voir tous les événements, avec leurs détails</td></tr>
-<tr><td>Apporter des modifications</td><td>créer et modifier des événements</td></tr>
-<tr><td>… et voir les détails des événements</td><td>idem, en voyant aussi les événements privés</td></tr>
-<tr><td>… et gérer le partage</td><td>tout, y compris repartager l'agenda</td></tr>
-</table>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> vous convoquez avec <b>Modifier l'événement décoché</b>, seul vous déplacez la réunion. Votre équipe a le niveau « disponibilité » sur votre agenda ; une assistante qui pose vos rendez-vous a un niveau « modifications ».</p>
-  </div>
+<section data-titre="Sheets">
+  <h1>📊 Sheets : historique d'une cellule et plages protégées</h1>
   <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sur <code>calendar.google.com</code> : <span class="clic">+ Créer</span> › <span class="clic">Événement</span>. Titre : <code>Lancement Projet Alpha</code>, demain, 1 h.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la petite fenêtre qui s'ouvre, cliquez sur <span class="clic">Autres options</span> (en bas) : la page complète de l'événement s'affiche. Ajoutez mon adresse dans les invités.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> À droite, sous <b>Autorisations des invités</b> : laissez <span class="clic">Modifier l'événement</span> décoché, décochez <span class="clic">Inviter d'autres personnes</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans un autre onglet, créez un Google Docs <code>Ordre-du-jour</code> directement dans <b>Mon Drive</b>, hors de <code>Projet Alpha</code> : il n'est partagé à personne.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Revenez à l'événement et joignez <code>Ordre-du-jour</code> avec l'icône Google Drive de la description, puis <span class="clic">Enregistrer</span>. Une fenêtre s'ouvre, car je n'ai pas accès au fichier : choisissez <span class="clic">Partager avec des contacts</span>, puis le rôle <span class="clic">Lecteur</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre la pièce jointe depuis l'invitation : j'y ai accès.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois l'invitation. Au lieu de « Oui », je fais <span class="clic">Proposer un autre horaire</span> › <span class="clic">Envoyer la proposition</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Vous recevez ma proposition : vous l'acceptez ou non. Personne d'autre que vous n'a pu déplacer la réunion.</span></label>
-    <div class="verif">👀 Vérif : j'ouvre l'événement de mon côté, je ne peux pas le modifier.</div>
-  </div>
+<h2>⭐ Sheets : qui a changé ce chiffre, et verrouiller des cellules</h2>
+<p class="aide">Les notions sont dans le PDF de théorie, page « Sheets ».</p>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ouvre le Sheets <code>Planning_Dev</code> (créé dans la partie Propriété) et je change un chiffre dans une cellule.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Clic droit sur cette cellule › <span class="clic">Afficher l'historique des modifications</span>. Avec les flèches de la petite fenêtre, remontez les modifications.</span></label>
+<div class="verif">👀 Vérif : vous voyez mon nom, l'heure, l'ancienne et la nouvelle valeur.</div>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Toujours dans <code>Planning_Dev</code>, sélectionnez une colonne (cliquez sur sa lettre en haut) › <span class="clic">Données</span> › <span class="clic">Protéger des feuilles et des plages</span>. Donnez une description, par exemple « Totaux ».</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> <span class="clic">Définir les autorisations</span> › choisissez <span class="clic">Restreindre les utilisateurs autorisés à modifier cette plage</span>, ne laissez que vous, puis validez.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'essaie de modifier une cellule de cette colonne depuis mon compte : je suis bloqué. Une cellule d'une autre colonne, je peux.</span></label>
+<div class="verif">👀 Vérif : je suis Éditeur du fichier, et pourtant je ne peux pas toucher à la colonne protégée.</div>
+</div>
+</section>
+<section data-titre="Agenda">
+  <h1>📅 Agenda : invitations</h1>
+  <div class="carte mission">
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sur <code>calendar.google.com</code> : <span class="clic">+ Créer</span> › <span class="clic">Événement</span>. Titre : <code>Lancement Projet Alpha</code>, demain, 1 h.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la petite fenêtre qui s'ouvre, cliquez sur <span class="clic">Autres options</span> (en bas) : la page complète de l'événement s'affiche. Ajoutez mon adresse dans les invités.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> À droite, sous <b>Autorisations des invités</b> : laissez <span class="clic">Modifier l'événement</span> décoché, décochez <span class="clic">Inviter d'autres personnes</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans un autre onglet, créez un Google Docs <code>Ordre-du-jour</code> directement dans <b>Mon Drive</b>, hors de <code>Projet Alpha</code> : il n'est partagé à personne.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Revenez à l'événement et joignez <code>Ordre-du-jour</code> avec l'icône Google Drive de la description, puis <span class="clic">Enregistrer</span>. Une fenêtre s'ouvre, car je n'ai pas accès au fichier : choisissez <span class="clic">Partager avec des contacts</span>, puis le rôle <span class="clic">Lecteur</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ouvre la pièce jointe depuis l'invitation : j'y ai accès.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je reçois l'invitation. Au lieu de « Oui », je fais <span class="clic">Proposer un autre horaire</span> › <span class="clic">Envoyer la proposition</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Vous recevez ma proposition : vous l'acceptez ou non. Personne d'autre que vous n'a pu déplacer la réunion.</span></label>
+<div class="verif">👀 Vérif : j'ouvre l'événement de mon côté, je ne peux pas le modifier.</div>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Vous cochez <b>Modifier l'événement</b> pour un invité. Que se passe-t-il pour les deux autres cases ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">Elles se cochent automatiquement : qui peut modifier l'événement peut aussi inviter et voir la liste.</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Vous cochez <b>Modifier l'événement</b> pour un invité. Que se passe-t-il pour les deux autres cases ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Elles se cochent automatiquement : qui peut modifier l'événement peut aussi inviter et voir la liste.</div></details>
+</div>
 </section>
-
-<!-- ============ 7 ============ -->
-<section data-titre="7 Gmail">
-  <h1>📬 Mission 7 — Que les e-mails du projet se rangent tout seuls <span class="duree">20 min</span></h1>
-  <div class="carte theorie">
-<h2>📖 La notion : libellés et filtres</h2>
-<p><b>Le problème.</b> Les e-mails de tous les projets arrivent mélangés dans la même boîte de réception. On passe du temps à trier, un e-mail important se noie dans les autres, et on ne retrouve plus l'échange d'il y a trois mois. Gmail répond avec trois outils.</p>
-<h3>1. Le libellé : une étiquette, pas un dossier</h3>
-<p>Dans Outlook ou Mail sur Mac, on range un e-mail dans <b>un</b> dossier. Gmail le dit lui-même : « Les libellés sont différents des dossiers. » Un <b>libellé</b> est une <b>étiquette</b> collée sur l'e-mail, et <b>un même e-mail peut en porter plusieurs</b> : la facture du projet Alpha porte « Projet Alpha » et « Factures », et on la retrouve dans les deux sans l'avoir dupliquée.</p>
-<ul>
-<li>Les libellés peuvent s'<b>imbriquer</b> (« Projet Alpha › Clients », « Projet Alpha › Prestataires ») et avoir une <b>couleur</b>.</li>
-<li>Les onglets automatiques (<b>Principale</b>, <b>Promotions</b>, <b>Réseaux sociaux</b>…) sont des <b>catégories</b> : on ne peut pas en créer. Pour ranger par projet, ce sont les libellés.</li>
-</ul>
-<h3>2. Le filtre : une règle « si… alors… »</h3>
-<p>Un <b>filtre</b> est une règle que Gmail applique automatiquement à chaque e-mail qui arrive. Il a deux parties :</p>
-<ul>
-<li>une <b>condition</b> : par exemple « l'expéditeur a une adresse en @client.fr » ou « l'objet contient [Alpha] » ;</li>
-<li>une ou plusieurs <b>actions</b> : appliquer un libellé, marquer comme lu, activer le suivi (étoile), marquer comme important, transférer, supprimer…</li>
-</ul>
-<p><b>Si</b> l'e-mail remplit la condition, <b>alors</b> Gmail applique les actions. Sinon, il arrive normalement. Un filtre ne fait que les actions cochées : avec seulement « appliquer le libellé », l'e-mail reçoit l'étiquette et arrive quand même dans la boîte de réception.</p>
-<p>La condition s'écrit exactement comme une <b>recherche</b> Gmail : <code>from:</code> (expéditeur), <code>to:</code>, <code>subject:</code> (objet), <code>has:attachment</code> (pièce jointe), <code>OR</code>, <code>-</code> (exclure). Par exemple <code>from:client.fr OR subject:Alpha</code>. Tout ce qu'on sait chercher, on sait le filtrer.</p>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un libellé par projet, un filtre par client (son nom de domaine) : chaque e-mail arrive dans la boîte de réception avec l'étiquette de son projet, et on retrouve tout l'historique d'un projet en un clic sur son libellé.</p>
-  </div>
+<section data-titre="Gmail">
+  <h1>📬 Gmail : libellés et filtres</h1>
   <div class="carte mission">
-    <h2>🎯 À vous</h2>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je vous envoie 3 e-mails dont l'objet commence par <code>[Alpha]</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Panneau de gauche, à côté de <b>Libellés</b> : <span class="clic">+</span> (Nouveau libellé) › <code>Projet Alpha</code> › <span class="clic">Créer</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la barre de recherche, cliquez sur l'icône <span class="clic">Afficher les options de recherche</span> (à droite de la barre). Champ <b>Objet</b> : <code>[Alpha]</code> › <span class="clic">Rechercher</span>. Les 3 e-mails sortent.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Rouvrez les options › <span class="clic">Créer un filtre</span>. Cochez l'action qui applique le libellé et choisissez <code>Projet Alpha</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Cochez aussi la case qui applique le filtre aux conversations déjà reçues, puis <span class="clic">Créer un filtre</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'envoie un 4ᵉ e-mail <code>[Alpha] test</code>.</span></label>
-    <div class="verif">👀 Vérif : il arrive dans la boîte de réception avec l'étiquette <b>Projet Alpha</b>, et il apparaît aussi quand on clique sur le libellé <b>Projet Alpha</b> à gauche. 🎉</div>
-    <p class="aide">Pour modifier ou supprimer un filtre : ⚙ <span class="clic">Paramètres</span> › <span class="clic">Afficher tous les paramètres</span> › <span class="clic">Filtres et adresses bloquées</span>.</p>
-  </div>
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je vous envoie 3 e-mails dont l'objet commence par <code>[Alpha]</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Panneau de gauche, à côté de <b>Libellés</b> : <span class="clic">+</span> (Nouveau libellé) › <code>Projet Alpha</code> › <span class="clic">Créer</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la barre de recherche, cliquez sur l'icône <span class="clic">Afficher les options de recherche</span> (à droite de la barre). Champ <b>Objet</b> : <code>[Alpha]</code> › <span class="clic">Rechercher</span>. Les 3 e-mails sortent.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Rouvrez les options › <span class="clic">Créer un filtre</span>. Cochez l'action qui applique le libellé et choisissez <code>Projet Alpha</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Cochez aussi la case qui applique le filtre aux conversations déjà reçues, puis <span class="clic">Créer un filtre</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'envoie un 4ᵉ e-mail <code>[Alpha] test</code>.</span></label>
+<div class="verif">👀 Vérif : il arrive dans la boîte de réception avec l'étiquette <b>Projet Alpha</b>, et il apparaît aussi quand on clique sur le libellé <b>Projet Alpha</b> à gauche. 🎉</div>
+<p class="aide">Pour modifier ou supprimer un filtre : ⚙ <span class="clic">Paramètres</span> › <span class="clic">Afficher tous les paramètres</span> › <span class="clic">Filtres et adresses bloquées</span>.</p>
+</div>
   <div class="carte">
-    <h2>🔎 Bonus : chercher comme un pro</h2>
-    <p>À taper directement dans la barre de recherche :</p>
-    <p><code>from:client@exemple.fr has:attachment</code> · <code>label:projet-alpha is:unread</code> · <code>older_than:1y</code> · <code>filename:pdf</code></p>
-  </div>
-  <div class="carte piege">
-    <h2>🔥 À savoir</h2>
-    <p>Si vous lisez dans Gmail une autre adresse (agence, école) via « Consulter d'autres comptes » (POP) ou Gmailify : Google arrête ces fonctions sur ordinateur en <b>janvier 2027</b>. À anticiper.</p>
-  </div>
+<h2>🔎 Bonus : chercher comme un pro</h2>
+<p>À taper directement dans la barre de recherche :</p>
+<p><code>from:client@exemple.fr has:attachment</code> · <code>label:projet-alpha is:unread</code> · <code>older_than:1y</code> · <code>filename:pdf</code></p>
+</div>
   <div class="carte quiz">
-    <h2>🧠 Question piège</h2>
-    <p>Un e-mail porte les libellés « Projet Alpha » et « Factures ». Vous supprimez le libellé « Factures ». L'e-mail est-il supprimé ?</p>
-    <details><summary>Voir la réponse</summary><div class="rep">Non. Supprimer un libellé retire l'étiquette, pas les e-mails. L'e-mail garde « Projet Alpha ».</div></details>
-  </div>
+<h2>🧠 Question piège</h2>
+<p>Un e-mail porte les libellés « Projet Alpha » et « Factures ». Vous supprimez le libellé « Factures ». L'e-mail est-il supprimé ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. Supprimer un libellé retire l'étiquette, pas les e-mails. L'e-mail garde « Projet Alpha ».</div></details>
+</div>
 </section>
-
-<!-- ============ fin ============ -->
-<section data-titre="🏁">
-  <div class="bravo">🏆</div>
-  <h1 style="text-align:center">Projet Alpha est en place</h1>
-  <div class="carte">
-    <h2>⏱️ Défi chrono final (5 min) : sans regarder, en moins de 3 minutes</h2>
-    <label class="etape"><input type="checkbox"><span>Créer <code>04_Client</code> dans Projet Alpha et le partager à mon adresse en <b>Commentateur</b>.</span></label>
-    <label class="etape"><input type="checkbox"><span>Trouver dans Drive tous vos fichiers ouverts à tout le monde par lien : <code>sharedwith:public</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span>Nommer la version actuelle du brief <code>V2</code>.</span></label>
-    <label class="etape"><input type="checkbox"><span>Retrouver dans Gmail tous les e-mails du projet avec pièce jointe : <code>label:projet-alpha has:attachment</code>.</span></label>
-  </div>
-  <div class="carte">
-    <h2>📚 Pour revoir à tête reposée</h2>
-    <p>Chaque mission a sa fiche (cours + exercices corrigés) dans les dossiers <code>02</code> à <code>07</code> du dépôt.</p>
-  </div>
-</section>
-
 </main>
-
 <nav>
   <button id="prec">← Précédent</button>
   <button id="suiv">Suivant →</button>
@@ -520,7 +237,7 @@
 <script>
 const sections=[...document.querySelectorAll('section')];
 const pastilles=document.getElementById('pastilles');
-const cle='alpha-seance1';
+const cle='alpha-seance1-pratique';
 let etat=JSON.parse(localStorage.getItem(cle)||'{}');
 let courant=etat.page||0;
 const cases=[...document.querySelectorAll('.etape input')];
