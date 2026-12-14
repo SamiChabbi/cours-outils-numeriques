@@ -55,7 +55,7 @@ C'est l'outil de délégation. Dans un commentaire :
 
 La personne reçoit un e-mail, et la tâche lui est attribuée. Quand elle l'a faite, elle **ferme la discussion** (la coche en haut du commentaire). Le commentaire disparaît de la page, mais reste consultable : en haut, **Commentaires**, puis les commentaires fermés. On peut le **rouvrir** si le travail n'est pas satisfaisant.
 
-**Attention :** l'attribution de tâches n'est disponible qu'avec un **compte professionnel ou scolaire**. Avec un compte Gmail personnel, on peut mentionner quelqu'un avec @, mais pas lui attribuer une tâche.
+**À savoir :** Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, nous avons vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.
 
 ### Suivre ce qu'on doit faire
 
@@ -134,7 +134,7 @@ La mise en page peut varier légèrement entre les deux formats : il faut vérif
 ## À retenir
 
 - **Un seul fichier en ligne**, modifié par tous en même temps : plus de versions à fusionner.
-- Les remarques se font en **commentaires** ; on **délègue** avec **@nom + Attribuer** (compte professionnel ou scolaire), et la personne ferme la discussion quand c'est fait.
+- Les remarques se font en **commentaires** ; on **délègue** avec **@nom + Attribuer**, et la personne ferme la discussion quand c'est fait.
 - Un relecteur travaille en **mode suggestion** (Docs) : il propose, l'auteur accepte ou refuse.
 - L'**historique des versions** garde tout ; on **nomme** les versions importantes au lieu de créer des fichiers « final ».
 

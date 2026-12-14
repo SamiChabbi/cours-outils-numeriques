@@ -18,7 +18,7 @@ Dans le rapport du projet, le chiffre d'affaires de la page 3 est à mettre à j
 2. Écrire la demande, avec **@** suivi de l'adresse de Léa.
 3. Cocher **Attribuer à Léa**, puis **Attribuer**.
 
-Il faut un **compte professionnel ou scolaire** : l'attribution de tâches n'existe pas avec un Gmail personnel.
+Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, nous avons vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.
 
 💡 **Explication**
 
