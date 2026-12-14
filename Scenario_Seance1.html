@@ -448,7 +448,7 @@
 <section data-titre="7 Gmail">
   <h1>📬 Mission 7 — Que les e-mails du projet se rangent tout seuls <span class="duree">20 min</span></h1>
   <div class="carte theorie">
-<h2>📖 La notion : libellés, archivage, filtres</h2>
+<h2>📖 La notion : libellés et filtres</h2>
 <p><b>Le problème.</b> Les e-mails de tous les projets arrivent mélangés dans la même boîte de réception. On passe du temps à trier, un e-mail important se noie dans les autres, et on ne retrouve plus l'échange d'il y a trois mois. Gmail répond avec trois outils.</p>
 <h3>1. Le libellé : une étiquette, pas un dossier</h3>
 <p>Dans Outlook ou Mail sur Mac, on range un e-mail dans <b>un</b> dossier. Gmail le dit lui-même : « Les libellés sont différents des dossiers. » Un <b>libellé</b> est une <b>étiquette</b> collée sur l'e-mail, et <b>un même e-mail peut en porter plusieurs</b> : la facture du projet Alpha porte « Projet Alpha » et « Factures », et on la retrouve dans les deux sans l'avoir dupliquée.</p>
@@ -456,31 +456,25 @@
 <li>Les libellés peuvent s'<b>imbriquer</b> (« Projet Alpha › Clients », « Projet Alpha › Prestataires ») et avoir une <b>couleur</b>.</li>
 <li>Les onglets automatiques (<b>Principale</b>, <b>Promotions</b>, <b>Réseaux sociaux</b>…) sont des <b>catégories</b> : on ne peut pas en créer. Pour ranger par projet, ce sont les libellés.</li>
 </ul>
-<h3>2. Archiver n'est pas supprimer</h3>
-<ul>
-<li><b>Archiver</b> retire l'e-mail de la <b>boîte de réception</b> sans le supprimer. Il reste dans ses libellés et dans <b>Tous les messages</b>.</li>
-<li><b>Supprimer</b> le retire de tous ses libellés et l'envoie à la corbeille.</li>
-</ul>
-<p>La boîte de réception devient ainsi une <b>liste de choses à traiter</b>, pas un lieu de stockage.</p>
-<h3>3. Le filtre : une règle « si… alors… »</h3>
+<h3>2. Le filtre : une règle « si… alors… »</h3>
 <p>Un <b>filtre</b> est une règle que Gmail applique automatiquement à chaque e-mail qui arrive. Il a deux parties :</p>
 <ul>
 <li>une <b>condition</b> : par exemple « l'expéditeur a une adresse en @client.fr » ou « l'objet contient [Alpha] » ;</li>
-<li>une ou plusieurs <b>actions</b> : appliquer un libellé, archiver, marquer comme lu, activer le suivi (étoile), marquer comme important, transférer, supprimer…</li>
+<li>une ou plusieurs <b>actions</b> : appliquer un libellé, marquer comme lu, activer le suivi (étoile), marquer comme important, transférer, supprimer…</li>
 </ul>
-<p><b>Si</b> l'e-mail remplit la condition, <b>alors</b> Gmail applique les actions. Sinon, il arrive normalement.</p>
+<p><b>Si</b> l'e-mail remplit la condition, <b>alors</b> Gmail applique les actions. Sinon, il arrive normalement. Un filtre ne fait que les actions cochées : avec seulement « appliquer le libellé », l'e-mail reçoit l'étiquette et arrive quand même dans la boîte de réception.</p>
 <p>La condition s'écrit exactement comme une <b>recherche</b> Gmail : <code>from:</code> (expéditeur), <code>to:</code>, <code>subject:</code> (objet), <code>has:attachment</code> (pièce jointe), <code>OR</code>, <code>-</code> (exclure). Par exemple <code>from:client.fr OR subject:Alpha</code>. Tout ce qu'on sait chercher, on sait le filtrer.</p>
-<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un libellé par projet, un filtre par client (son nom de domaine), et dans la boîte de réception, seulement ce qui demande votre décision.</p>
+<p class="pourvous">👔 <b>Pour vous qui dirigez :</b> un libellé par projet, un filtre par client (son nom de domaine) : chaque e-mail arrive dans la boîte de réception avec l'étiquette de son projet, et on retrouve tout l'historique d'un projet en un clic sur son libellé.</p>
   </div>
   <div class="carte mission">
     <h2>🎯 À vous</h2>
     <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je vous envoie 3 e-mails dont l'objet commence par <code>[Alpha]</code>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Panneau de gauche, à côté de <b>Libellés</b> : <span class="clic">+</span> (Nouveau libellé) › <code>Projet Alpha</code> › <span class="clic">Créer</span>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la barre de recherche, cliquez sur l'icône <span class="clic">Afficher les options de recherche</span> (à droite de la barre). Champ <b>Objet</b> : <code>[Alpha]</code> › <span class="clic">Rechercher</span>. Les 3 e-mails sortent.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Rouvrez les options › <span class="clic">Créer un filtre</span>. Cochez l'action qui applique le libellé et choisissez <code>Projet Alpha</code>, puis cochez l'action dont l'intitulé contient « Archiver ».</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Rouvrez les options › <span class="clic">Créer un filtre</span>. Cochez l'action qui applique le libellé et choisissez <code>Projet Alpha</code>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Cochez aussi la case qui applique le filtre aux conversations déjà reçues, puis <span class="clic">Créer un filtre</span>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'envoie un 4ᵉ e-mail <code>[Alpha] test</code>.</span></label>
-    <div class="verif">👀 Vérif : il n'arrive <b>pas</b> dans la boîte de réception, il est directement dans <b>Projet Alpha</b>. 🎉</div>
+    <div class="verif">👀 Vérif : il arrive dans la boîte de réception avec l'étiquette <b>Projet Alpha</b>, et il apparaît aussi quand on clique sur le libellé <b>Projet Alpha</b> à gauche. 🎉</div>
     <p class="aide">Pour modifier ou supprimer un filtre : ⚙ <span class="clic">Paramètres</span> › <span class="clic">Afficher tous les paramètres</span> › <span class="clic">Filtres et adresses bloquées</span>.</p>
   </div>
   <div class="carte">
