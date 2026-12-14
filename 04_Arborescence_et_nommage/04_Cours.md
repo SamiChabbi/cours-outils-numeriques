@@ -88,7 +88,7 @@ Dans Google Drive, **un fichier n'a qu'un seul emplacement d'origine**. Google a
 
 Un **raccourci** est, selon l'aide Google, **« un lien qui renvoie vers un fichier ou un dossier »**. Il apparaît dans un dossier comme un fichier, avec une petite flèche sur son icône. L'ouvrir ouvre le fichier d'origine : il n'y a qu'**une seule version**, toujours à jour.
 
-**Créer un raccourci :** clic droit sur le fichier > **Ajouter un raccourci à Drive**, choisir le dossier où il doit apparaître, puis **Ajouter un raccourci**. Dans Chrome, on peut aussi copier le fichier (Ctrl+C) puis coller un raccourci dans le dossier voulu (Ctrl+Maj+V).
+**Créer un raccourci :** clic droit sur le fichier > **Organiser** > **Ajouter un raccourci**. Dans la fenêtre qui s'ouvre (onglets **Suggestions**, **Suivis**, **Tous les emplacements**), choisir le dossier où il doit apparaître, puis valider. Dans Chrome, on peut aussi copier le fichier (Ctrl+C) puis coller un raccourci dans le dossier voulu (Ctrl+Maj+V).
 
 **Ce qu'un raccourci ne fait pas : il ne donne aucun droit.** Les autorisations du fichier d'origine ne changent pas. Une personne qui voit le raccourci dans un dossier mais qui n'a pas accès au fichier d'origine devra demander l'accès.
 
