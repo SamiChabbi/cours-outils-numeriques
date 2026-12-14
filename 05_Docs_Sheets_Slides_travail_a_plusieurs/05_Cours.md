@@ -55,7 +55,7 @@ C'est l'outil de délégation. Dans un commentaire :
 
 La personne reçoit un e-mail, et la tâche lui est attribuée. Quand elle l'a faite, elle **ferme la discussion** (la coche en haut du commentaire). Le commentaire disparaît de la page, mais reste consultable : en haut, **Commentaires**, puis les commentaires fermés. On peut le **rouvrir** si le travail n'est pas satisfaisant.
 
-**À savoir :** Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, nous avons vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.
+**À savoir :** Selon l'aide Google, l'attribution de tâches est réservée aux comptes professionnels ou scolaires. En pratique, j'ai vérifié en décembre 2026 qu'un compte Gmail standard peut aussi attribuer une tâche : la personne reçoit bien un e-mail, parfois avec quelques minutes de retard.
 
 ### Suivre ce qu'on doit faire
 
