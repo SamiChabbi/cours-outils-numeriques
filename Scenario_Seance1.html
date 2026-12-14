@@ -407,7 +407,7 @@
 </ul>
 <p>Un invité qui ne peut pas modifier peut toujours <b>proposer un autre horaire</b> : l'organisateur reçoit la proposition et décide.</p>
 <h3>3. Le document joint n'est pas partagé</h3>
-<p>Joindre un fichier Drive à une invitation <b>ne donne pas accès</b> au fichier. Si les invités n'y ont pas accès, Agenda propose : le partager avec <b>les invités de l'événement</b>, avec <b>tous les utilisateurs disposant du lien</b>, ou <b>enregistrer sans partager</b>. On choisit les invités, jamais le lien ouvert.</p>
+<p>Joindre un fichier Drive à une invitation <b>ne donne pas accès</b> au fichier. Si les invités n'y ont pas accès, Agenda propose : le partager avec <b>les invités de l'événement</b>, avec <b>tous les utilisateurs disposant du lien</b>, ou <b>enregistrer sans partager</b>. On choisit les invités, jamais le lien ouvert. Si les invités ont <b>déjà accès</b> au fichier (par exemple par le dossier du projet), Agenda ne demande rien.</p>
 <h3>4. Partager son agenda : 5 niveaux</h3>
 <table>
 <tr><th>Niveau</th><th>La personne peut…</th></tr>
@@ -424,7 +424,9 @@
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Sur <code>calendar.google.com</code> : <span class="clic">+ Créer</span> › <span class="clic">Événement</span>. Titre : <code>Lancement Projet Alpha</code>, demain, 1 h.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans la petite fenêtre qui s'ouvre, cliquez sur <span class="clic">Autres options</span> (en bas) : la page complète de l'événement s'affiche. Ajoutez mon adresse dans les invités.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> À droite, sous <b>Autorisations des invités</b> : laissez <span class="clic">Modifier l'événement</span> décoché, décochez <span class="clic">Inviter d'autres personnes</span>.</span></label>
-    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Joignez le brief depuis Drive (icône de pièce jointe dans la description), puis <span class="clic">Enregistrer</span>. Lisez bien la fenêtre qui s'ouvre : elle demande si les invités doivent avoir accès au fichier.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Dans un autre onglet, créez un Google Docs <code>Ordre-du-jour</code> directement dans <b>Mon Drive</b>, hors de <code>Projet Alpha</code> : il n'est partagé à personne.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Revenez à l'événement et joignez <code>Ordre-du-jour</code> avec l'icône Google Drive de la description, puis <span class="clic">Enregistrer</span>. Une fenêtre s'ouvre, car je n'ai pas accès au fichier : choisissez de le partager avec <b>les invités de l'événement</b>.</span></label>
+    <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> J'ouvre la pièce jointe depuis l'invitation : j'y ai accès.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui moi">MOI</span> Je reçois l'invitation. Au lieu de « Oui », je fais <span class="clic">Proposer un autre horaire</span> › <span class="clic">Envoyer la proposition</span>.</span></label>
     <label class="etape"><input type="checkbox"><span><span class="qui lui">VOUS</span> Vous recevez ma proposition : vous l'acceptez ou non. Personne d'autre que vous n'a pu déplacer la réunion.</span></label>
     <div class="verif">👀 Vérif : j'ouvre l'événement de mon côté, je ne peux pas le modifier.</div>
