@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Séance 2 — Notion : pratique</title>
+<style>
+  :root{--bleu:#1a56db;--vert:#0e9f6e;--orange:#e3a008;--rouge:#e02424;--gris:#6b7280;--fond:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fond);color:#111827;font-size:18px;line-height:1.5}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;padding:.6em 1em;z-index:5}
+  .barre{height:10px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin-top:.4em}
+  .barre div{height:100%;background:linear-gradient(90deg,var(--bleu),var(--vert));width:0;transition:width .4s}
+  .haut{display:flex;justify-content:space-between;align-items:center;gap:1em;flex-wrap:wrap}
+  .pastilles{display:flex;gap:.35em;flex-wrap:wrap}
+  .pastilles button{border:2px solid #d1d5db;background:#fff;border-radius:99px;padding:.15em .65em;font-size:.85em;cursor:pointer}
+  .pastilles button.actif{border-color:var(--bleu);color:var(--bleu);font-weight:700}
+  .pastilles button.fini{background:var(--vert);border-color:var(--vert);color:#fff}
+  main{max-width:900px;margin:1.2em auto;padding:0 1em 6em}
+  section{display:none;animation:entre .35s}
+  section.visible{display:block}
+  @keyframes entre{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  h1{font-size:1.7em;margin:.2em 0}
+  .duree{display:inline-block;background:#e0e7ff;color:#3730a3;border-radius:6px;padding:0 .5em;font-size:.8em;font-weight:600}
+  .carte{background:#fff;border-radius:14px;padding:1em 1.2em;margin:1em 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .theorie{border-left:6px solid var(--bleu)}
+  .mission{border-left:6px solid var(--vert)}
+  .piege{border-left:6px solid var(--rouge);background:#fff5f5}
+  .quiz{border-left:6px solid var(--orange)}
+  .carte h2{font-size:1.1em;margin:0 0 .5em}
+  .theorie h3{font-size:1em;color:var(--bleu);margin:1.1em 0 .3em}
+  .pourvous{background:#eef2ff;border-radius:8px;padding:.6em .8em;margin-top:1em}
+  .etape{display:flex;gap:.7em;align-items:flex-start;padding:.45em .3em;border-radius:8px;cursor:pointer}
+  .etape:hover{background:#f0fdf4}
+  .etape input{width:1.3em;height:1.3em;margin-top:.2em;flex:none;accent-color:var(--vert);cursor:pointer}
+  .etape.coche span{color:var(--gris);text-decoration:line-through}
+  .qui{display:inline-block;font-size:.75em;font-weight:700;border-radius:5px;padding:0 .4em;margin-right:.3em;vertical-align:1px}
+  .lui{background:#dbeafe;color:#1e40af}
+  .moi{background:#fce7f3;color:#9d174d}
+  .clic{background:#f3f4f6;border:1px solid #d1d5db;border-radius:5px;padding:0 .3em;font-weight:600;white-space:nowrap}
+  code{background:#111827;color:#a7f3d0;border-radius:5px;padding:0 .35em;font-size:.9em}
+  .verif{margin-top:.6em;padding:.5em .8em;background:#ecfdf5;border-radius:8px;font-size:.95em}
+  details{margin-top:.5em}
+  summary{cursor:pointer;font-weight:600;color:var(--orange)}
+  .rep{margin-top:.4em;padding:.5em .8em;background:#fffbeb;border-radius:8px}
+  .aide{font-size:.85em;color:var(--gris);margin-top:.4em}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e5e7eb;display:flex;justify-content:space-between;padding:.6em 1em}
+  nav button{font-size:1em;padding:.5em 1.2em;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+  #prec{background:#e5e7eb}
+  #suiv{background:var(--bleu);color:#fff}
+  .bravo{font-size:3em;text-align:center}
+  table{border-collapse:collapse;width:100%;font-size:.95em}
+  td,th{border:1px solid #e5e7eb;padding:.35em .6em;text-align:left}
+  th{background:#f9fafb}
+  .atester{display:inline-block;background:#fef3c7;color:#92400e;border-radius:5px;padding:0 .4em;font-size:.8em;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <div class="haut">
+    <strong>🧭 Notion — séance 2 · support formateur</strong>
+    <div class="pastilles" id="pastilles"></div>
+  </div>
+  <div class="barre"><div id="barre"></div></div>
+</header>
+
+<main>
+<section data-titre="Avant la séance">
+  <h1>🧪 Avant la séance : à tester sur ton écran</h1>
+  <div class="carte piege">
+<h2>Ce que l'aide Notion ne dit pas clairement</h2>
+<p>Tout le reste vient de l'aide Notion en français. Ces points-là, je n'ai pas pu les confirmer : teste-les avec tes deux comptes et dis-moi ce que tu vois. Ils sont repérés par <span class="atester">⚠️ à tester</span> dans les onglets.</p>
+<label class="etape"><input type="checkbox"/><span>Le libellé exact pour créer une base en tapant <code>/base</code> (pleine page ou intégrée).</span></label>
+<label class="etape"><input type="checkbox"/><span>Une vue <span class="clic">Tableau</span> se groupe-t-elle toute seule par <b>État</b> ?</span></label>
+<label class="etape"><input type="checkbox"/><span>Filtre sur une propriété Personne : l'option <span class="clic">Moi</span> existe-t-elle ?</span></label>
+<label class="etape"><input type="checkbox"/><span>Propriété Date : le libellé de l'interrupteur pour avoir une date de fin (période).</span></label>
+<label class="etape"><input type="checkbox"/><span>Agrégation sur <b>État</b> : quel calcul donne le % de tâches « Terminé » ? (en anglais il s'appelle <i>Percent per group</i>)</span></label>
+<label class="etape"><input type="checkbox"/><span>Dans une propriété Relation, peut-on créer une nouvelle tâche directement depuis le compte rendu ?</span></label>
+<label class="etape"><input type="checkbox"/><span>En invitant une adresse : apparaît-il un choix membre / invité (<span class="clic">Ignorer pour l'instant</span>) ?</span></label>
+<label class="etape"><input type="checkbox"/><span>« Peut modifier le contenu » est-il proposé sur l'offre gratuite ?</span></label>
+<label class="etape"><input type="checkbox"/><span>Le libellé pour mettre un modèle <b>par défaut</b> (menu <code>•••</code> du modèle).</span></label>
+<label class="etape"><input type="checkbox"/><span>Après <span class="clic">Dupliquer</span> du Kit projet : les relations de la copie pointent-elles vers les bases de la copie (et pas vers l'original) ? Les modèles sont-ils copiés ?</span></label>
+</div>
+</section>
+
+<section data-titre="Mise en place">
+  <h1>🗂️ Mise en place</h1>
+  <div class="carte mission">
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Connectez-vous sur notion.com avec <b>le compte que vous voulez utiliser pour ce projet</b>. En haut à gauche, cliquez sur le nom de l'espace de travail : la liste de vos espaces s'affiche. Choisissez le bon.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la barre latérale, repérez les deux zones : <b>Privé</b> (vous seul) et <b>Espaces d'équipe</b> (partagé).</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Survolez <b>Privé</b> et cliquez sur <span class="clic">+</span>. Titre de la page : <code>Kit projet</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la page, tapez <code>/</code> : le menu des blocs s'ouvre. Ajoutez un titre, une liste à puces et une case à cocher.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Attrapez un bloc par sa poignée <code>⋮⋮</code> (à gauche, au survol) et déplacez-le.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Tapez <code>/page</code> pour créer une sous-page <code>Brief</code>.</span></label>
+<div class="verif">👀 Vérif : dans la barre latérale, <b>Kit projet</b> a une petite flèche ; en la dépliant, on voit <b>Brief</b> à l'intérieur.</div>
+</div>
+  <div class="carte quiz">
+<h2>🧠 Question piège</h2>
+<p>Vous supprimez la page <code>Kit projet</code>. Que devient <code>Brief</code> ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Elle part avec elle dans la <b>Corbeille</b> (en bas de la barre latérale) : une sous-page fait partie de sa page. On peut tout restaurer pendant 30 jours.</div></details>
+</div>
+</section>
+
+<section data-titre="Bases et vues">
+  <h1>🧱 Base de données et vues</h1>
+  <div class="carte mission">
+<h2>🎯 À vous : la base Tâches</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Kit projet</code>, tapez <code>/base</code> et choisissez la base de données en <b>pleine page</b>. Nom : <code>Tâches</code>. <span class="atester">⚠️ à tester</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ajoutez les propriétés avec le <span class="clic">+</span> à droite de la dernière colonne : <code>État</code> (type <span class="clic">État</span>), <code>Responsable</code> (<span class="clic">Personne</span>), <code>Échéance</code> (<span class="clic">Date</span>), <code>Priorité</code> (<span class="clic">Sélectionner</span> : Haute, Moyenne, Basse).</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Créez 5 tâches : <code>Rédiger le brief</code>, <code>Valider le budget</code>, <code>Maquette page d'accueil</code>, <code>Préparer la démo client</code>, <code>Recruter un développeur</code>. Mettez-vous responsable de 3 d'entre elles, donnez des échéances différentes.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ouvrez une tâche (clic sur son nom) : c'est une page. Écrivez une ligne de notes dedans.</span></label>
+</div>
+  <div class="carte mission">
+<h2>🎯 À vous : trois vues, une seule base</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> <span class="clic">+</span> à côté du nom de la vue › <span class="clic">Tableau</span>. Nommez-la <code>Kanban</code>. Elle doit être groupée par <b>État</b> (sinon : Paramètres › <span class="clic">Grouper</span> › État). <span class="atester">⚠️ à tester</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Glissez la carte <code>Rédiger le brief</code> dans la colonne <b>Terminé</b>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Revenez sur la vue Table : l'état de la tâche a changé là aussi.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> <span class="clic">+</span> › <span class="clic">Calendrier</span>, nom <code>Échéances</code>. Déplacez une tâche à un autre jour, puis regardez son échéance dans la Table.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> <span class="clic">+</span> › <span class="clic">Table</span>, nom <code>Mes tâches</code>. Paramètres › <span class="clic">Filtre</span> › Responsable › <span class="clic">Moi</span> <span class="atester">⚠️ à tester</span>. Puis <span class="clic">Trier</span> › Échéance. Cliquez <span class="clic">Enregistrer pour tout le monde</span>.</span></label>
+<div class="verif">👀 Vérif : la même tâche apparaît dans les 4 vues. Une modification dans l'une se voit dans toutes : ce ne sont pas des copies.</div>
+</div>
+  <div class="carte piege">
+<h2>🔥 Le piège classique</h2>
+<p>On filtre directement le kanban de l'équipe pour ne voir que ses tâches, et on clique « Enregistrer pour tout le monde ». Toute l'équipe ne voit plus que vos tâches. Pour un besoin personnel, on crée <b>sa propre vue</b>, comme « Mes tâches ».</p>
+</div>
+  <div class="carte quiz">
+<h2>🧠 Question piège</h2>
+<p>Vous supprimez la vue <code>Kanban</code>. Que deviennent les tâches ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Rien. Une vue n'est qu'une façon d'afficher la base : les tâches sont toujours là, dans les autres vues.</div></details>
+</div>
+</section>
+
+<section data-titre="Espace projet">
+  <h1>🗺️ L'espace projet</h1>
+  <div class="carte mission">
+<h2>🎯 À vous : la feuille de route</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Kit projet</code>, créez une 2<sup>e</sup> base en pleine page : <code>Feuille de route</code>. Propriétés : <code>Période</code> (<span class="clic">Date</span>, avec une date de fin <span class="atester">⚠️ à tester</span>) et <code>État</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Créez 3 étapes avec leurs périodes : <code>Cadrage</code>, <code>Conception</code>, <code>Lancement</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> <span class="clic">+</span> › <span class="clic">Chronologie</span>. Les 3 étapes s'affichent en barres sur une frise.</span></label>
+</div>
+  <div class="carte mission">
+<h2>🎯 À vous : relier les tâches aux étapes</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Tâches</code> : <span class="clic">+</span> › type <span class="clic">Relation</span> › base <code>Feuille de route</code>. Activez <span class="clic">Afficher dans Feuille de route</span>, nommez la propriété en face <code>Tâches</code>. Cliquez <span class="clic">Ajouter une relation</span>. Renommez la nouvelle propriété <code>Étape</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Pour chaque tâche, choisissez son étape dans la colonne <code>Étape</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ouvrez l'étape <code>Cadrage</code> dans la feuille de route : la propriété <b>Tâches</b> liste ses tâches.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Feuille de route</code> : <span class="clic">+</span> › type <span class="clic">Agrégation</span>, nom <code>Avancement</code>. Relation : <code>Tâches</code> ; propriété : <code>État</code> ; calcul : le % de « Terminé ». <span class="atester">⚠️ à tester</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans le kanban, passez une tâche de <code>Cadrage</code> à Terminé. Revenez sur la feuille de route.</span></label>
+<div class="verif">👀 Vérif : l'avancement de <code>Cadrage</code> a augmenté tout seul.</div>
+</div>
+  <div class="carte mission">
+<h2>🎯 À vous : les comptes rendus</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> 3<sup>e</sup> base en pleine page : <code>Réunions</code>. Propriétés : <code>Date</code> (<span class="clic">Date</span>), <code>Participants</code> (<span class="clic">Personne</span>), et une <span class="clic">Relation</span> vers <code>Tâches</code> nommée <code>Actions décidées</code>, avec <span class="clic">Afficher dans Tâches</span> (en face : <code>Décidée en réunion</code>).</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Créez la page <code>Réunion de lancement</code>. Écrivez deux lignes de notes.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Actions décidées</code>, tapez <code>Envoyer le devis</code> et créez-la comme nouvelle tâche. <span class="atester">⚠️ à tester</span></span></label>
+<div class="verif">👀 Vérif : <code>Envoyer le devis</code> apparaît dans le kanban. Ouverte, la tâche indique la réunion où elle a été décidée.</div>
+</div>
+  <div class="carte piege">
+<h2>🔥 Le piège classique</h2>
+<p>Noter les actions dans le texte du compte rendu, en simples cases à cocher. Elles n'apparaissent nulle part ailleurs : ni dans le kanban, ni dans « Mes tâches » du responsable. Une action = une tâche de la base, reliée à la réunion.</p>
+</div>
+  <div class="carte quiz">
+<h2>🧠 Question piège</h2>
+<p>La tâche <code>Valider le budget</code> passe à Terminé. Combien d'endroits faut-il mettre à jour ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Un seul : la tâche elle-même. Le kanban, « Mes tâches », l'avancement de son étape et le compte rendu qui l'a décidée affichent tous la même page.</div></details>
+</div>
+</section>
+
+<section data-titre="Partage">
+  <h1>🔐 Partage et droits</h1>
+  <div class="carte mission">
+<h2>🎯 À vous</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sur <code>Kit projet</code> : <span class="clic">Partager</span> (en haut à droite). Tapez mon adresse, niveau <span class="clic">Peut commenter</span>, <span class="clic">Inviter</span>. Si Notion propose de m'ajouter comme membre : <span class="clic">Ignorer pour l'instant</span>, je reste invité. <span class="atester">⚠️ à tester</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ouvre la page et j'essaie de modifier une tâche : impossible. Je peux seulement commenter. Je vous montre mon écran.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Passez-moi en <span class="clic">Peut modifier</span>. Je modifie une tâche : ça marche.</span></label>
+<div class="verif">👀 Vérif : j'ai accès aux 3 bases sans que vous les ayez partagées une par une. C'est l'héritage.</div>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Ouvrez la base <code>Réunions</code> › <span class="clic">Partager</span> › mettez-moi en <span class="clic">Peut voir</span>. Notion demande confirmation : <span class="clic">Modifier et dissocier</span>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> Je lis les comptes rendus, mais je ne peux plus les modifier. Les tâches, si.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sur la base <code>Tâches</code>, mettez-moi en <span class="clic">Peut modifier le contenu</span>. <span class="atester">⚠️ à tester (offre gratuite)</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MOI</span> J'ajoute une tâche : ça marche. J'essaie de supprimer la vue Kanban : impossible.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <span class="clic">Partager</span>, regardez l'accès général : laissez <span class="clic">Seulement les personnes invitées</span>. Regardez sans l'activer <span class="clic">Toute personne sur le Web disposant du lien</span> et son option <span class="clic">Expiration du lien</span>, puis l'onglet <span class="clic">Publier</span>.</span></label>
+</div>
+  <div class="carte mission">
+<h2>🎯 À vous : des espaces séparés</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Cliquez sur le nom de l'espace de travail en haut à gauche : vous voyez tous vos espaces (un par organisation). On en change en un clic.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la barre latérale : <span class="clic">+</span> à côté de <b>Espaces d'équipe</b>. Nom : <code>Projet Alpha</code>, puis <span class="clic">Créer un espace d'équipe</span>. Regardez les types proposés : Ouvert, Fermé, Privé.</span></label>
+<div class="verif">👀 Vérif : il sait dire pour chacun de ses projets s'il faut un <b>espace de travail</b>, un <b>espace d'équipe</b> ou une <b>invitation sur une page</b> (tableau de la théorie).</div>
+</div>
+  <div class="carte piege">
+<h2>🔥 Le piège classique</h2>
+<p>Mettre un client en <b>Accès complet</b> « pour qu'il ne soit pas bloqué ». Il peut alors partager la page à qui il veut. Pour quelqu'un d'extérieur, on s'arrête à « Peut commenter » ou « Peut modifier le contenu ».</p>
+</div>
+  <div class="carte quiz">
+<h2>🧠 Question piège</h2>
+<p>J'ai « Peut modifier » sur <code>Kit projet</code>, et vous m'avez mis « Peut voir » sur <code>Réunions</code> en cliquant « Modifier et dissocier ». Puis-je modifier un compte rendu ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. En dissociant, <code>Réunions</code> ne reçoit plus les droits de <code>Kit projet</code> : seul « Peut voir » compte sur cette base.</div></details>
+</div>
+</section>
+
+<section data-titre="Modèles">
+  <h1>📐 Modèles réutilisables</h1>
+  <div class="carte mission">
+<h2>🎯 À vous : le compte rendu type</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Réunions</code> : flèche à côté de <span class="clic">Nouveau</span> › <span class="clic">+ Nouveau modèle</span>. Titre : <code>Compte rendu</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans le modèle, 4 titres : <code>Ordre du jour</code>, <code>Points abordés</code>, <code>Décisions</code>, <code>Actions</code>. Participants : vous. Laissez <code>Actions décidées</code> <b>vide</b>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Flèche à côté de <span class="clic">Nouveau</span> › <code>•••</code> à côté du modèle › mettez-le <b>par défaut</b>. <span class="atester">⚠️ à tester</span></span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Même menu <code>•••</code> › <span class="clic">Répéter</span> › <span class="clic">toutes les semaines</span>, le lundi à 9:00, à partir de lundi prochain.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Cliquez <span class="clic">Nouveau</span> : la page arrive déjà structurée.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Tâches</code>, un modèle <code>Livrable client</code> : une liste à cocher <code>Rédiger</code>, <code>Relire</code>, <code>Envoyer</code>, <code>Faire valider</code> ; Priorité : Haute.</span></label>
+</div>
+  <div class="carte mission">
+<h2>🎯 À vous : le kit pour tous les projets</h2>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Sur <code>Kit projet</code> : <code>•••</code> en haut à droite › <span class="clic">Dupliquer</span>. Renommez la copie <code>Kit projet (vierge)</code>.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans la copie, videz les 3 bases (sélectionnez les lignes, supprimez). On garde les propriétés, les vues et les modèles.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Nouveau projet : dupliquez <code>Kit projet (vierge)</code>, renommez la copie <code>Projet B</code>, et déplacez-la dans l'espace d'équipe <code>Projet Alpha</code> (<code>•••</code> › <span class="clic">Déplacer vers</span>).</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui lui">VOUS</span> Dans <code>Projet B</code>, créez une tâche et reliez-la à une étape. <span class="atester">⚠️ à tester</span></span></label>
+<div class="verif">👀 Vérif : la tâche se relie aux étapes de <b>Projet B</b>, et <code>Kit projet</code> n'a pas bougé.</div>
+</div>
+  <div class="carte piege">
+<h2>🔥 Le piège classique</h2>
+<p>Remplir « Actions décidées » dans le modèle de compte rendu. Toutes les réunions créées ensuite seront reliées aux mêmes tâches. Dans un modèle, on laisse les relations vides.</p>
+</div>
+  <div class="carte quiz">
+<h2>🧠 Question piège</h2>
+<p>Peut-on utiliser le modèle <code>Compte rendu</code> pour créer une page dans la base <code>Tâches</code> ?</p>
+<details><summary>Voir la réponse</summary><div class="rep">Non. Un modèle n'existe que dans la base où il a été créé. Pour la base Tâches, on crée ses propres modèles, comme <code>Livrable client</code>.</div></details>
+</div>
+</section>
+</main>
+</main>
+<nav>
+  <button id="prec">← Précédent</button>
+  <button id="suiv">Suivant →</button>
+</nav>
+
+<script>
+const sections=[...document.querySelectorAll('section')];
+const pastilles=document.getElementById('pastilles');
+const cle='seance2-notion-pratique';
+let etat=JSON.parse(localStorage.getItem(cle)||'{}');
+let courant=etat.page||0;
+const cases=[...document.querySelectorAll('.etape input')];
+cases.forEach((c,i)=>{c.checked=!!(etat.c&&etat.c[i]);maj(c);c.addEventListener('change',()=>{maj(c);sauver();progres();});});
+function maj(c){c.closest('.etape').classList.toggle('coche',c.checked);}
+sections.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.titre;b.onclick=()=>aller(i);pastilles.appendChild(b);});
+function sauver(){etat.c=cases.map(c=>c.checked);etat.page=courant;localStorage.setItem(cle,JSON.stringify(etat));}
+function progres(){
+  document.getElementById('barre').style.width=(100*cases.filter(c=>c.checked).length/cases.length)+'%';
+  sections.forEach((s,i)=>{const cs=[...s.querySelectorAll('.etape input')];const b=pastilles.children[i];
+    b.classList.toggle('fini',cs.length>0&&cs.every(c=>c.checked));b.classList.toggle('actif',i===courant);});
+}
+function aller(i){courant=Math.max(0,Math.min(sections.length-1,i));
+  sections.forEach((s,j)=>s.classList.toggle('visible',j===courant));
+  document.getElementById('prec').style.visibility=courant?'visible':'hidden';
+  document.getElementById('suiv').style.visibility=courant<sections.length-1?'visible':'hidden';
+  window.scrollTo(0,0);sauver();progres();}
+document.getElementById('prec').onclick=()=>aller(courant-1);
+document.getElementById('suiv').onclick=()=>aller(courant+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;
+  if(e.key==='ArrowRight')aller(courant+1);if(e.key==='ArrowLeft')aller(courant-1);});
+aller(courant);
+</script>
+</body>
+</html>

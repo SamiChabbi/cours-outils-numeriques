@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Séance 2 — Notion · Théorie</title><style>@page{size:A4;margin:11mm 13mm 11mm 13mm}
+body{font-family:"DejaVu Sans",system-ui,sans-serif;font-size:9.6pt;line-height:1.33;color:#111827;margin:0}
+.entete{font-size:9pt;color:#6b7280;border-bottom:1px solid #e5e7eb;padding-bottom:4px;margin-bottom:10px}
+section.theme{page-break-before:always}
+section.theme:first-of-type{page-break-before:avoid}
+h1{font-size:15pt;color:#1a56db;margin:0 0 8px;border-bottom:3px solid #1a56db;padding-bottom:4px}
+h3{font-size:10.8pt;color:#1a56db;margin:8px 0 3px}
+p{margin:5px 0}
+ul{margin:4px 0;padding-left:20px}
+li{margin:2px 0}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin:4px 0;page-break-inside:avoid}
+td,th{border:1px solid #d1d5db;padding:3px 6px;text-align:left;vertical-align:top}
+th{background:#f3f4f6}
+code{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:3px;padding:0 3px;font-size:9.5pt}
+.enpratique{background:#eef2ff;border-left:4px solid #1a56db;border-radius:4px;padding:6px 10px;margin-top:10px}
+.savoir{background:#fff5f5;border-left:4px solid #e02424;border-radius:4px;padding:6px 10px;margin-top:10px}
+.source{font-size:8.5pt;color:#6b7280;margin-top:14px;border-top:1px solid #e5e7eb;padding-top:4px}
+section.theme.dense{font-size:9.2pt}
+</style></head><body>
+<div class="entete">Séance 2 — Notion comme espace de pilotage de projet · Théorie</div>
+
+<section class="theme"><h1>🧱 Pages et bases de données</h1>
+<p><b>Le problème.</b> Les notes sont dans un fichier Word, les tâches dans des e-mails, le suivi dans un tableau Excel recopié à la main pour chaque réunion. Chaque copie vieillit à sa vitesse, et personne ne sait laquelle est à jour. Notion repose sur deux briques qui règlent ça : la page et la base de données. La troisième, la vue, fait l'objet de la page suivante.</p>
+
+<h3>1. La page et les blocs</h3>
+<p>Dans Notion, tout est une <b>page</b>. Une page est faite de <b>blocs</b> : un paragraphe, un titre, une liste, une case à cocher, une image, un tableau… Tout ce qu'on ajoute est un bloc, qu'on peut déplacer à la souris (poignée <code>⋮⋮</code> à gauche). Pour insérer un bloc, on tape <code>/</code> : un menu propose tous les types.</p>
+<p>Une page peut contenir d'autres pages : ce sont des <b>sous-pages</b>. La barre latérale de gauche montre cette arborescence. On y trouve deux zones importantes : <b>« Privé »</b> (ce que vous seul voyez) et <b>« Espaces d'équipe »</b> (ce que vous partagez avec une équipe, voir « Partage et droits »).</p>
+
+<h3>2. La base de données</h3>
+<p>Une <b>base de données</b> est une collection de pages qui ont toutes les mêmes <b>propriétés</b>, c'est-à-dire les mêmes champs à remplir. Ce n'est pas un simple tableau : <b>chaque ligne est une page</b>, qu'on ouvre pour y écrire. Une tâche a ainsi son responsable, son échéance et son état (les propriétés), et à l'intérieur, ses notes, ses liens, ses fichiers (le contenu).</p>
+<table>
+<tr><th>Propriété</th><th>Ce qu'elle contient</th><th>Exemple</th></tr>
+<tr><td><b>Nom</b></td><td>Le titre de la page (toujours présent)</td><td>« Maquette page d'accueil »</td></tr>
+<tr><td><b>État</b></td><td>Un avancement en 3 groupes : <b>À faire</b>, <b>En cours</b>, <b>Terminé</b></td><td>En cours</td></tr>
+<tr><td><b>Sélectionner</b> / <b>Sélection multiple</b></td><td>Une valeur (ou plusieurs) dans une liste que vous définissez</td><td>Priorité : Haute</td></tr>
+<tr><td><b>Personne</b></td><td>Un ou plusieurs membres de l'espace</td><td>Responsable</td></tr>
+<tr><td><b>Date</b></td><td>Une date, ou une période (date de début et de fin)</td><td>Échéance : 15/01</td></tr>
+<tr><td><b>Case à cocher</b>, <b>Nombre</b>, <b>URL</b>, <b>Fichier</b>, <b>Texte</b></td><td>Ce que leur nom indique</td><td>Budget : 1 200</td></tr>
+<tr><td><b>Relation</b>, <b>Agrégation</b></td><td>Relier deux bases et calculer à partir des pages reliées</td><td>Voir « L'espace projet »</td></tr>
+</table>
+<p>Une base peut être <b>en page entière</b> (elle occupe toute une page) ou <b>intégrée</b> à l'intérieur d'une page, au milieu d'autres blocs.</p>
+
+<p class="enpratique">🎯 <b>En pratique :</b> une tâche n'est plus une ligne perdue dans un e-mail. C'est une page avec son responsable, son échéance et son état, et tout ce qui la concerne (notes, liens, fichiers) est à l'intérieur. On sait qui fait quoi et pour quand sans le redemander.</p>
+</section>
+
+<section class="theme"><h1>👁️ Les vues</h1>
+<p><b>Le problème.</b> Pour la réunion d'équipe, on veut voir les tâches par état ; pour sa journée, seulement les siennes ; pour anticiper, les échéances sur un calendrier. Avec un tableur, on fait trois copies qui divergent. Dans Notion, on fait trois <b>vues</b> d'une seule base.</p>
+<h3>1. Une base, plusieurs vues</h3>
+<p>Une <b>vue</b> est une façon d'<b>afficher</b> les pages d'une base. On peut créer autant de vues qu'on veut sur la même base : ce ne sont <b>pas des copies</b>. Si vous changez l'état d'une tâche dans une vue, elle change dans toutes les autres. Supprimer une vue ne supprime aucune donnée.</p>
+<h3>2. Les types de vues</h3>
+<p>⚠️ Vocabulaire : dans Notion en français, <b>« Table »</b> désigne le tableau en lignes et colonnes, et <b>« Tableau »</b> désigne le kanban.</p>
+<table>
+<tr><th>Vue</th><th>Ce qu'elle montre</th><th>Usage typique</th></tr>
+<tr><td><b>Table</b></td><td>Lignes et colonnes, une colonne par propriété</td><td>Tout voir, tout remplir vite</td></tr>
+<tr><td><b>Tableau</b></td><td>Des cartes rangées en colonnes selon une propriété. C'est le <b>kanban</b>.</td><td>Les tâches par état : on glisse une carte de « À faire » à « En cours »</td></tr>
+<tr><td><b>Calendrier</b></td><td>Les pages placées sur un calendrier selon une propriété Date</td><td>Les échéances, les réunions</td></tr>
+<tr><td><b>Chronologie</b></td><td>Des barres sur une frise, de la date de début à la date de fin</td><td>La feuille de route</td></tr>
+<tr><td><b>Liste</b>, <b>Galerie</b>, <b>Graphique</b></td><td>Une liste épurée ; des cartes avec image ; un diagramme en barres, en ligne ou en anneau</td><td>Un wiki ; des maquettes ; un bilan</td></tr>
+</table>
+
+<h3>3. Filtrer, trier, grouper</h3>
+<p>Chaque vue a ses propres réglages : <b>Filtre</b> (n'afficher que certaines pages, par exemple « Responsable = moi »), <b>Trier</b> (par échéance) et <b>Grouper</b> (par priorité). Un filtre ou un tri qu'on vient d'ajouter peut être enregistré pour toute l'équipe avec <b>« Enregistrer pour tout le monde »</b>.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> une seule base « Tâches » pour un projet, et trois vues dessus. Un <b>kanban</b> pour la réunion d'équipe, une vue <b>« Mes tâches »</b> filtrée sur soi pour sa journée, un <b>calendrier</b> des échéances pour anticiper. Trois regards, une seule information à tenir à jour.</p>
+</section>
+
+<section class="theme"><h1>🗺️ L'espace projet : feuille de route, tâches, comptes rendus</h1>
+<p><b>Le problème.</b> La feuille de route est dans un PowerPoint, les tâches dans une liste, les comptes rendus dans des documents séparés. Quand une réunion décide d'une action, on la recopie dans la liste des tâches… ou on l'oublie. Rien n'est relié, donc rien ne se met à jour tout seul.</p>
+
+<h3>1. Trois bases, pas trois documents</h3>
+<p>Un espace projet dans Notion, c'est une page « Projet » qui contient <b>trois bases de données reliées entre elles</b> :</p>
+<table>
+<tr><th>Base</th><th>Une page =</th><th>Propriétés utiles</th><th>Vue principale</th></tr>
+<tr><td><b>Feuille de route</b></td><td>Une étape du projet (un jalon, une phase)</td><td>Période (date de début → fin), État, Avancement</td><td><b>Chronologie</b></td></tr>
+<tr><td><b>Tâches</b></td><td>Une chose à faire, par une personne</td><td>État, Responsable, Échéance, Priorité, Étape</td><td><b>Tableau</b> (kanban)</td></tr>
+<tr><td><b>Réunions</b></td><td>Un compte rendu</td><td>Date, Participants, Actions décidées</td><td><b>Table</b> ou <b>Calendrier</b></td></tr>
+</table>
+
+<h3>2. La relation : relier les pages entre elles</h3>
+<p>Une propriété <b>Relation</b> relie une page d'une base à une ou plusieurs pages d'une autre base. Sur une tâche, la propriété « Étape » indique à quelle étape de la feuille de route elle appartient. Sur un compte rendu, « Actions décidées » pointe vers les tâches créées pendant la réunion.</p>
+<p>Une relation peut être <b>à sens unique</b> (c'est le réglage par défaut : seule la tâche montre son étape) ou <b>bidirectionnelle</b> : avec l'option <b>« Afficher dans [nom de l'autre base] »</b>, l'étape affiche aussi la liste de ses tâches. Pour un espace projet, on choisit le bidirectionnel : de n'importe quelle page, on voit ce qui y est lié.</p>
+
+<h3>3. L'agrégation : calculer à partir des pages reliées</h3>
+<p>Une propriété <b>Agrégation</b> va chercher une propriété dans les pages reliées et fait un calcul dessus : compter, additionner, faire une moyenne, trouver la date la plus récente, ou calculer un <b>pourcentage</b>. Sur une étape de la feuille de route, une agrégation sur l'état de ses tâches donne son <b>avancement en %</b>, mis à jour dès qu'une tâche passe à « Terminé ». Plus personne n'a à le calculer ni à le recopier.</p>
+
+<h3>4. Ce que ça change en réunion</h3>
+<ul>
+<li>On ouvre le <b>compte rendu</b> du jour. Chaque décision devient une tâche, créée directement depuis la propriété « Actions décidées », avec un responsable et une échéance.</li>
+<li>Ces tâches apparaissent aussitôt dans le <b>kanban</b> de l'équipe et dans la vue « Mes tâches » de chaque responsable.</li>
+<li>La <b>feuille de route</b> montre où en est chaque étape, en % : on voit ce qui est en retard sans faire le tour de la table.</li>
+</ul>
+<p class="enpratique">🎯 <b>En pratique :</b> préparer un point d'avancement revient à ouvrir la chronologie. Les étapes en retard sont visibles d'un coup d'œil, et un clic sur une étape montre les tâches qui bloquent et leur responsable. Le compte rendu de la réunion précédente indique qui s'était engagé à quoi.</p>
+</section>
+
+<section class="theme dense"><h1>🔐 Partage, droits et espaces séparés</h1>
+<p><b>Le problème.</b> On travaille sur plusieurs projets avec des personnes différentes : une équipe, des associés, un client, un prestataire. Tout le monde ne doit pas tout voir, et certains doivent pouvoir lire sans rien modifier. Notion organise ça à trois niveaux : l'espace de travail, l'espace d'équipe et la page.</p>
+
+<h3>1. Membres et invités</h3>
+<ul>
+<li>L'<b>espace de travail</b> est le niveau le plus haut : celui d'une organisation (une entreprise, une start-up, une association), avec ses membres et son abonnement.</li>
+<li>Un <b>membre</b> fait partie de l'espace de travail : il voit les espaces d'équipe ouverts et peut tout créer. Sur une offre payante, chaque membre est facturé.</li>
+<li>Un <b>invité</b> est une personne extérieure à qui on a partagé <b>une page précise</b>. Il ne voit que cette page et ses sous-pages, rien d'autre. Les invités sont gratuits ; l'offre gratuite en permet 10.</li>
+</ul>
+
+<h3>2. Les niveaux d'accès</h3>
+<p>On partage une page avec le bouton <b>« Partager »</b> en haut à droite, en choisissant un niveau :</p>
+<table>
+<tr><th>Niveau</th><th>Ce qu'il permet</th></tr>
+<tr><td><b>Accès complet</b></td><td>Tout modifier et <b>partager</b> la page avec qui il veut</td></tr>
+<tr><td><b>Peut modifier</b></td><td>Tout modifier, y compris la structure des bases (propriétés, vues), mais pas partager</td></tr>
+<tr><td><b>Peut modifier le contenu</b></td><td><i>(bases de données uniquement)</i> Créer et modifier des pages et leurs valeurs, sans toucher à la structure, aux vues, aux filtres</td></tr>
+<tr><td><b>Peut commenter</b></td><td>Lire et commenter, sans rien modifier</td></tr>
+<tr><td><b>Peut voir</b></td><td>Lire seulement</td></tr>
+</table>
+<p>Deux règles :</p>
+<ul>
+<li><b>Héritage</b> : les sous-pages reçoivent les droits de la page parente. Si on change les droits d'une sous-page, Notion demande de confirmer avec <b>« Modifier et dissocier »</b> : elle ne suit plus sa parente.</li>
+<li><b>L'accès le plus large l'emporte</b> : si quelqu'un a « Peut voir » sur une page, mais que tout l'espace de travail a « Accès complet », il a l'accès complet.</li>
+</ul>
+<p>Dans le même menu, l'<b>accès général</b> règle le sort de ceux qui ne sont pas invités nommément : <b>« Seulement les personnes invitées »</b> (le réglage sûr), <b>« Tout le monde sur [l'espace de travail] »</b>, ou <b>« Toute personne sur le Web disposant du lien »</b> (avec une option <b>« Expiration du lien »</b>). L'onglet <b>« Publier »</b> transforme la page en site public.</p>
+
+<h3>3. Des espaces séparés par projet : trois outils</h3>
+<table>
+<tr><th>Situation</th><th>Outil</th><th>Pourquoi</th></tr>
+<tr><td>Des organisations différentes, chacune avec ses propres membres (une start-up, un projet d'école, une agence)</td><td><b>Un espace de travail par organisation</b></td><td>Membres, abonnement et données séparés. On passe de l'un à l'autre en un clic, avec le même compte.</td></tr>
+<tr><td>Plusieurs équipes ou projets dans la même organisation</td><td><b>Un espace d'équipe par projet</b></td><td>Chacun a ses membres et ses droits. Un espace d'équipe peut être <b>Ouvert</b> (tout membre peut le rejoindre), <b>Fermé</b> (visible, sur invitation) ou <b>Privé</b> (invisible ; offres Business et Enterprise).</td></tr>
+<tr><td>Une personne extérieure sur un seul sujet (un client, un prestataire)</td><td><b>Inviter sur une page</b></td><td>Il ne voit que cette page. On choisit son niveau, souvent « Peut commenter ».</td></tr>
+</table>
+<p class="enpratique">🎯 <b>En pratique :</b> un client est <b>invité</b> sur la seule page de suivi de son projet, en « Peut commenter ». Un prestataire reçoit « Peut modifier le contenu » sur la base Tâches : il met à jour ses tâches, mais ne peut pas casser les vues de l'équipe. Les informations sensibles (budget, contrats) restent dans une page à part, non partagée.</p>
+</section>
+
+<section class="theme"><h1>📐 Modèles réutilisables</h1>
+<p><b>Le problème.</b> À chaque nouveau projet, on refait tout : les bases, les propriétés, les vues. Les comptes rendus n'ont jamais la même forme, et il manque toujours la rubrique « décisions ». Notion permet de construire une fois et de réutiliser à chaque fois, à deux échelles : la page et l'espace projet entier.</p>
+
+<h3>1. Le modèle de base de données</h3>
+<p>Un <b>modèle de base de données</b> est une page toute prête qu'on choisit au moment de créer une nouvelle page dans une base. Il contient déjà la structure (titres, rubriques, listes à cocher) et des propriétés pré-remplies. Exemple pour la base Réunions, un modèle « Compte rendu » : rubriques <i>Ordre du jour</i>, <i>Points abordés</i>, <i>Décisions</i>, <i>Actions</i>.</p>
+<ul>
+<li>On le crée avec la flèche à côté du bouton <b>« Nouveau »</b> de la base, puis <b>« + Nouveau modèle »</b>. Le titre de la page devient le nom du modèle.</li>
+<li>Un modèle n'existe que dans <b>la base où il a été créé</b>.</li>
+<li>On peut en faire le <b>modèle par défaut</b> : chaque nouvelle page de la base le reçoit automatiquement.</li>
+<li>⚠️ Ne pas remplir une propriété <b>Relation</b> dans un modèle : sinon, toutes les pages créées à partir de lui seront reliées à la même page.</li>
+</ul>
+
+<h3>2. Le modèle qui se répète</h3>
+<p>Un modèle peut se <b>répéter</b> : <b>tous les jours</b>, <b>toutes les semaines</b>, <b>tous les mois</b> ou <b>tous les ans</b> (ou toutes les 2, 3… semaines), à partir d'une date et à une heure choisies. Notion crée alors la page tout seul. Exemple : le compte rendu de la réunion d'équipe apparaît chaque lundi à 9 h, déjà structuré et daté. Pour l'arrêter, on désactive « Répéter » dans les options du modèle.</p>
+
+<h3>3. Dupliquer un espace projet entier</h3>
+<p>Le vrai gain est à l'échelle du projet. On construit <b>une fois</b> une page « Kit projet » qui contient les trois bases reliées, leurs vues et leurs modèles, mais aucune donnée. Pour chaque nouveau projet, on <b>duplique</b> cette page (menu <code>•••</code> en haut à droite) et on la renomme. Le nouveau projet démarre avec toute la structure, vide et prête à l'emploi.</p>
+<p>On garde le kit d'origine intact, comme un formulaire vierge : on l'améliore au fil des projets (une propriété utile, une vue de plus), et les projets suivants en profitent.</p>
+
+<h3>4. La galerie de modèles</h3>
+<p>Notion propose aussi des modèles tout faits (gestion de projet, comptes rendus, feuille de route), accessibles depuis la barre latérale. Ils sont utiles pour s'inspirer, mais un kit construit soi-même est plus simple à maîtriser : on sait à quoi sert chaque propriété.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> un nouveau projet démarre en deux minutes. On duplique le kit, on le place dans l'espace d'équipe du projet, on invite les personnes concernées. Les comptes rendus ont toujours la même forme, donc on retrouve les décisions de n'importe quelle réunion au même endroit.</p>
+<div class="source">Sources : aide Notion en français (notion.com/fr/help) : bases de données, propriétés, vues, relations et agrégations, modèles de bases de données, partage et autorisations, espaces d'équipe, membres et invités ; page des offres (notion.com/pricing). Consultées le 26/12/2026.</div>
+</section>
+</body></html>

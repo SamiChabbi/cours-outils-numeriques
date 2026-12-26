@@ -31,3 +31,8 @@ Chaque document existe en **PDF** (à télécharger ou imprimer) et en **Markdow
 ## Sources
 
 Les faits, les noms de menus et les limites ont été vérifiés sur l'aide officielle de Google (support.google.com, version française) en décembre 2026. Google modifie régulièrement ses interfaces : un intitulé peut avoir légèrement changé. Les schémas sont réalisés pour ce dépôt.
+
+## Séance 2 — Notion comme espace de pilotage de projet
+
+- 📖 [**Théorie de la séance 2 (PDF)**](Seance2_Theorie.pdf) : pages et bases de données, vues, espace projet, partage et droits, modèles ;
+- 🛠️ [**Pratique, support formateur**](https://samichabbi.github.io/cours-outils-numeriques/Scenario_Seance2.html) : construire un « Kit projet » (feuille de route, tâches, comptes rendus reliés), étape par étape, avec les questions pièges.
