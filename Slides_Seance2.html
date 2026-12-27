@@ -74,6 +74,14 @@
   .note{display:flex;gap:4%;margin-top:.8em}
   .note div{flex:1;border-radius:12px;padding:.6em .9em;background:#eef2ff;font-size:.95em}
   .note div b{color:var(--bleu)}
+  .kb{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin:.4em 0}
+  .kb .col{background:#f7f7f5;border-radius:12px;padding:.6em;display:flex;flex-direction:column;gap:.5em}
+  .kc{background:#fff;border-radius:8px;padding:.5em .7em;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+  .prog{height:.6em;background:#e5e7eb;border-radius:99px;margin:.3em 0;overflow:hidden}.prog div{height:100%;background:var(--vert)}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin:.5em 0}
+  .carteb{background:#f8fafc;border-radius:16px;padding:1em;display:flex;flex-direction:column;gap:.3em;text-align:center}
+  .carteb .ico{font-size:2em}.carteb p{color:var(--gris);font-size:.85em;margin:0}
+  .sol{margin-top:auto;background:#fffbeb;border-radius:10px;padding:.4em;font-weight:600;color:#92400e}
 </style>
 </head>
 <body>
@@ -121,7 +129,7 @@
   <h2>Où sont les informations de votre projet ?</h2>
   <div class="duo">
     <div class="pan avant">
-      <h3>Aujourd'hui</h3>
+      <h3>Sans Notion</h3>
       <div class="chip"><span class="ico">📊</span><div><b>Un fichier Excel</b><small>pour les tâches</small></div></div>
       <div class="chip"><span class="ico">📄</span><div><b>Un document Word</b><small>pour les notes</small></div></div>
       <div class="chip"><span class="ico">✉️</span><div><b>Des mails</b><small>pour les décisions</small></div></div>
@@ -156,122 +164,142 @@
 <!-- 6 -->
 <section class="slide" data-p="2">
   <div class="tag">Les vues</div>
-  <h2>Le problème : chacun veut voir autre chose</h2>
-  <div class="row">
-    <div class="txt">
-      <p>Le responsable du projet veut voir l'avancement. Chaque membre de l'équipe veut voir ses propres tâches. Le client veut voir le planning.</p>
-      <p>Avec des fichiers, on ferait trois tableaux différents, qui finiraient par ne plus dire la même chose.</p>
-      <p><b>L'idée de Notion</b> : une seule base, et plusieurs <b>vues</b>. Une vue est une façon de regarder la même liste. Quand on change une tâche dans une vue, toutes les autres le montrent.</p>
+  <h2>Chacun veut voir le projet à sa façon</h2>
+  <div class="duo">
+    <div class="pan avant">
+      <h3>Sans Notion</h3>
+      <div class="chip"><span class="ico">📊</span><div><b>Un fichier pour le responsable</b><small>l'avancement</small></div></div>
+      <div class="chip"><span class="ico">📊</span><div><b>Un fichier pour l'équipe</b><small>la liste de chacun</small></div></div>
+      <div class="chip"><span class="ico">📊</span><div><b>Un fichier pour le client</b><small>le planning</small></div></div>
+      <p class="fin">Trois fichiers, qui finissent par se contredire.</p>
     </div>
-    <div class="img"><img src="img_seance2/07_kanban.png" alt="Vue Kanban"></div>
+    <div class="pan apres">
+      <h3>Avec Notion</h3>
+      <div class="chip"><span class="ico">🗂️</span><div><b>Une seule base de tâches</b><small>tout le monde travaille dedans</small></div></div>
+      <div class="chip"><span class="ico">👁️</span><div><b>Plusieurs vues</b><small>chacun la regarde à sa façon</small></div></div>
+      <p class="fin">On modifie une tâche une fois, toutes les vues suivent.</p>
+    </div>
   </div>
 </section>
 
 <!-- 7 -->
 <section class="slide" data-p="2">
   <div class="tag">Les vues</div>
-  <h2>Une base, quatre vues</h2>
-  <div class="schema" style="margin:.6em 0 1em">
-    <div class="bloc v" style="min-width:18%"><b>✅ Tâches</b><small>une seule liste</small></div>
-    <div class="fl">→</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6em;width:62%">
-      <div class="bloc"><b>Table</b><small>tout, en lignes et colonnes</small></div>
-      <div class="bloc"><b>Kanban</b><small>une colonne par état</small></div>
-      <div class="bloc"><b>Calendrier</b><small>les tâches à leur date</small></div>
-      <div class="bloc"><b>Mes tâches</b><small>seulement celles de la personne connectée</small></div>
-    </div>
+  <h2>La même base, vue en Kanban</h2>
+  <div class="kb">
+    <div class="col"><div class="kh"><span class="pill p-pas">Pas commencé</span></div><div class="kc">Maquette page d'accueil</div><div class="kc">Préparer la démo client</div></div>
+    <div class="col"><div class="kh"><span class="pill p-cours">En cours</span></div><div class="kc">Valider le budget</div></div>
+    <div class="col"><div class="kh"><span class="pill p-ok">Terminé</span></div><div class="kc">Rédiger le brief</div></div>
   </div>
-  <p>Le Kanban range les cartes selon une propriété, en général l'état. Faire glisser une carte d'une colonne à l'autre change l'état de la tâche.</p>
+  <div class="note">
+    <div><b>Table</b><br>Tout, en lignes et en colonnes.</div>
+    <div><b>Kanban</b><br>Une colonne par état. On fait glisser les cartes.</div>
+    <div><b>Calendrier</b><br>Chaque tâche à sa date.</div>
+    <div><b>Mes tâches</b><br>Seulement les vôtres.</div>
+  </div>
 </section>
 
 <!-- 8 -->
 <section class="slide" data-p="3">
   <div class="tag">L'espace projet</div>
-  <h2>Le problème : la même information à plusieurs endroits</h2>
-  <div class="row">
-    <div class="txt">
-      <p>Une tâche est terminée. Il faut le noter dans la liste des tâches, mettre à jour l'avancement de l'étape, et le signaler dans le compte rendu. Trois endroits, trois risques d'oubli.</p>
-      <p><b>L'idée de Notion</b> : on <b>relie</b> les bases entre elles. Chaque tâche est reliée à son étape. L'étape calcule alors toute seule la part de ses tâches qui est terminée.</p>
-      <p>L'information n'est écrite qu'à un seul endroit, et elle apparaît partout où elle sert.</p>
+  <h2>Une tâche est finie : que faut-il mettre à jour ?</h2>
+  <div class="duo">
+    <div class="pan avant">
+      <h3>Sans Notion</h3>
+      <div class="chip"><span class="ico">✏️</span><div><b>La liste des tâches</b></div></div>
+      <div class="chip"><span class="ico">✏️</span><div><b>L'avancement de l'étape</b></div></div>
+      <div class="chip"><span class="ico">✏️</span><div><b>Le compte rendu de réunion</b></div></div>
+      <p class="fin">Trois endroits, trois risques d'oubli.</p>
     </div>
-    <div class="img"><img src="img_seance2/10_agregation_50.png" alt="Avancement à 50 %"></div>
+    <div class="pan apres">
+      <h3>Avec Notion</h3>
+      <div class="chip"><span class="ico">✅</span><div><b>La tâche seulement</b><small>on la passe à Terminé</small></div></div>
+      <div class="chip"><span class="ico">🔗</span><div><b>Les bases sont reliées</b><small>chaque tâche est rattachée à son étape</small></div></div>
+      <div class="chip"><span class="ico">📈</span><div style="flex:1"><b>Étape Cadrage</b><div class="prog"><div style="width:50%"></div></div><small>50 % des tâches terminées, calculé tout seul</small></div></div>
+    </div>
   </div>
 </section>
 
 <!-- 9 -->
 <section class="slide" data-p="3">
   <div class="tag">L'espace projet</div>
-  <h2>Une action décidée en réunion devient une tâche</h2>
-  <div class="schema grand" style="margin:.8em 0 1em">
-    <div class="bloc o"><b>📝 Réunion de lancement</b><small>Actions décidées : Envoyer le devis</small></div>
+  <h2>Une décision de réunion devient une vraie tâche</h2>
+  <div class="schema grand" style="margin:1em 0 1.2em">
+    <div class="bloc o"><b>📝 Réunion de lancement</b><small>on décide d'envoyer le devis</small></div>
     <div class="fl">→</div>
-    <div class="bloc v"><b>✅ Envoyer le devis</b><small>avec un responsable et une échéance</small></div>
+    <div class="bloc v"><b>✅ Envoyer le devis</b><small>un responsable, une échéance</small></div>
     <div class="fl">→</div>
     <div class="bloc"><b>🗺️ Étape Cadrage</b><small>son avancement en tient compte</small></div>
   </div>
-  <p>Si on note les actions en simples cases à cocher dans le texte du compte rendu, elles restent enfouies dans ce texte. Personne ne les retrouve dans sa liste de tâches.</p>
-  <p>Reliée à la base des tâches, chaque action a un responsable, une échéance, et apparaît dans le Kanban.</p>
+  <div class="note">
+    <div style="background:#fef2f2"><b style="color:#b91c1c">Une case à cocher dans le compte rendu</b><br>reste enfouie dans le texte. Personne ne la retrouve.</div>
+    <div style="background:#ecfdf5"><b style="color:#047857">Une tâche reliée à la réunion</b><br>apparaît dans le Kanban et dans « Mes tâches ».</div>
+  </div>
 </section>
 
 <!-- 10 -->
 <section class="slide" data-p="4">
   <div class="tag">Partage et droits</div>
-  <h2>Le problème : tout le monde ne doit pas tout voir</h2>
-  <div class="schema" style="margin:.8em 0 1em">
+  <h2>Tout le monde ne doit pas tout voir</h2>
+  <div class="schema" style="margin:.6em 0 1em">
     <div class="bloc" style="min-width:20%"><b>📁 Votre projet</b></div>
     <div class="fl">→</div>
     <div style="display:grid;gap:.5em;width:62%">
-      <div class="bloc v"><b>👥 L'équipe</b><small>membres de l'espace : travaillent dans tout le projet</small></div>
-      <div class="bloc o"><b>🔧 Un prestataire</b><small>invité : met à jour ses tâches</small></div>
-      <div class="bloc"><b>🤝 Le client</b><small>invité : lit et commente le suivi</small></div>
+      <div class="chip"><span class="ico">👥</span><div><b>L'équipe</b><small>travaille dans tout le projet</small></div></div>
+      <div class="chip"><span class="ico">🔧</span><div><b>Un prestataire</b><small>met à jour ses tâches</small></div></div>
+      <div class="chip"><span class="ico">🤝</span><div><b>Le client</b><small>lit le suivi et laisse des commentaires</small></div></div>
     </div>
   </div>
-  <p>On partage <b>page par page</b>, et on donne à chacun le niveau d'accès dont il a besoin. Ce qu'une page contient reçoit automatiquement les mêmes droits qu'elle.</p>
+  <p class="fin" style="font-weight:600">On partage page par page. Ce que la page contient suit automatiquement.</p>
 </section>
 
 <!-- 11 -->
 <section class="slide" data-p="4">
   <div class="tag">Partage et droits</div>
-  <h2>Les niveaux d'accès</h2>
-  <table style="font-size:.95em;margin:.6em 0">
-    <tr><th>Niveau</th><th>Ce que la personne peut faire</th><th>Offre</th></tr>
-    <tr><td><b>Accès complet</b></td><td>tout modifier, et partager à son tour</td><td class="free">Gratuite</td></tr>
-    <tr><td><b>Modifications autorisées</b></td><td>tout modifier, sans pouvoir partager</td><td class="pay">Plus</td></tr>
-    <tr><td><b>Modifications de contenu autorisées</b></td><td>remplir une base sans toucher à ses vues</td><td class="pay">Plus</td></tr>
-    <tr><td><b>Commentaires autorisés</b></td><td>lire et commenter</td><td class="free">Gratuite</td></tr>
-    <tr><td><b>Lecture seule</b></td><td>lire</td><td class="free">Gratuite</td></tr>
+  <h2>Cinq niveaux d'accès</h2>
+  <table class="nt">
+    <tr><th>Niveau</th><th>La personne peut…</th><th>Offre</th></tr>
+    <tr><td><b>Accès complet</b></td><td>tout modifier, et partager à son tour</td><td><span class="pill p-ok">Gratuite</span></td></tr>
+    <tr><td><b>Modifications autorisées</b></td><td>tout modifier, sans partager</td><td><span class="pill p-m">Plus</span></td></tr>
+    <tr><td><b>Modifications de contenu autorisées</b></td><td>remplir une base, sans toucher à ses vues</td><td><span class="pill p-m">Plus</span></td></tr>
+    <tr><td><b>Commentaires autorisés</b></td><td>lire et commenter</td><td><span class="pill p-ok">Gratuite</span></td></tr>
+    <tr><td><b>Lecture seule</b></td><td>lire</td><td><span class="pill p-ok">Gratuite</span></td></tr>
   </table>
-  <div class="boite euro">Avec l'offre gratuite, il n'y a pas de niveau « modifier sans partager ». Notion propose un essai de l'offre Plus de 14 ou 30 jours. Il demande en général une carte bancaire, et l'abonnement devient payant à la fin si on ne l'annule pas.</div>
+  <div class="boite euro">💶 L'offre Plus s'essaie gratuitement 14 ou 30 jours. Une carte est en général demandée, et l'abonnement devient payant si on n'annule pas.</div>
 </section>
 
 <!-- 11b -->
 <section class="slide" data-p="4">
   <div class="tag">Partage et droits</div>
-  <h2>Des espaces séparés pour chaque projet</h2>
-  <table style="font-size:.95em;margin:.6em 0">
-    <tr><th>Situation</th><th>Solution dans Notion</th></tr>
-    <tr><td>Deux organisations qui n'ont rien à voir (par exemple votre entreprise et une association)</td><td><b>Un espace de travail par organisation</b>. On passe de l'un à l'autre en un clic.</td></tr>
-    <tr><td>Plusieurs projets ou équipes dans la même organisation</td><td><b>Un espace d'équipe par projet</b>, avec ses propres membres.</td></tr>
-    <tr><td>Une personne extérieure sur un seul sujet (un client, un prestataire)</td><td><b>Une invitation sur la page</b> du projet. Elle ne voit rien d'autre.</td></tr>
-  </table>
-  <p>Membre ou invité : un <b>membre</b> fait partie de l'espace et voit les pages ouvertes à tous. Un <b>invité</b> ne voit que les pages qu'on lui a partagées.</p>
+  <h2>Un espace séparé pour chaque projet</h2>
+  <div class="trio">
+    <div class="carteb"><span class="ico">🏢</span><b>Deux organisations</b><p>votre entreprise et une association, par exemple</p><div class="sol">Un espace de travail pour chacune</div></div>
+    <div class="carteb"><span class="ico">📁</span><b>Plusieurs projets</b><p>dans la même organisation</p><div class="sol">Un espace d'équipe par projet</div></div>
+    <div class="carteb"><span class="ico">🤝</span><b>Une personne extérieure</b><p>un client, un prestataire</p><div class="sol">Une invitation sur la page du projet</div></div>
+  </div>
+  <div class="note">
+    <div><b>Un membre</b> fait partie de l'équipe et voit les pages ouvertes à tous.</div>
+    <div><b>Un invité</b> ne voit que les pages qu'on lui a partagées.</div>
+  </div>
 </section>
 
 <!-- 12 -->
 <section class="slide" data-p="5">
   <div class="tag">Modèles réutilisables</div>
-  <h2>Le problème : refaire la même structure à chaque fois</h2>
-  <p>Chaque compte rendu reprend les mêmes rubriques. Chaque nouveau projet a besoin des mêmes tableaux, des mêmes colonnes, des mêmes vues.</p>
-  <h2 style="margin-top:.8em">L'idée de Notion</h2>
-  <ul>
-    <li>Un <b>modèle</b> est une page type rangée dans une base. Un nouveau compte rendu part de ce modèle, déjà structuré. Il peut même se créer tout seul chaque semaine.</li>
-    <li>Le <b>kit projet</b> se duplique en entier. La copie a ses propres tableaux, déjà reliés entre eux, et ne touche pas à l'original.</li>
-  </ul>
-  <div class="schema" style="margin-top:.8em">
-    <div class="bloc"><b>Kit projet (vierge)</b><small>la structure, sans données</small></div>
-    <div class="fl">→</div>
-    <div class="bloc v"><b>Projet A</b></div>
-    <div class="bloc v"><b>Projet B</b></div>
+  <h2>Ne plus refaire la même structure</h2>
+  <div class="duo">
+    <div class="pan avant">
+      <h3>Sans Notion</h3>
+      <div class="chip"><span class="ico">🔁</span><div><b>Chaque réunion</b><small>on recopie le même plan de compte rendu</small></div></div>
+      <div class="chip"><span class="ico">🔁</span><div><b>Chaque projet</b><small>on recrée les mêmes tableaux</small></div></div>
+      <p class="fin">On perd du temps, et chacun fait à sa façon.</p>
+    </div>
+    <div class="pan apres">
+      <h3>Avec Notion</h3>
+      <div class="chip"><span class="ico">📐</span><div><b>Un modèle de compte rendu</b><small>déjà structuré, il peut même se créer tout seul chaque semaine</small></div></div>
+      <div class="chip"><span class="ico">📦</span><div><b>Un kit projet à dupliquer</b><small>la copie a ses propres tableaux, déjà reliés</small></div></div>
+      <p class="fin">On construit une fois, on réutilise à chaque fois.</p>
+    </div>
   </div>
 </section>
 
