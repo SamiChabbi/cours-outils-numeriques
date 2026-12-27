@@ -36,3 +36,4 @@ Les faits, les noms de menus et les limites ont été vérifiés sur l'aide offi
 
 - 📖 [**Théorie de la séance 2 (PDF)**](Seance2_Theorie.pdf) : pages et bases de données, vues, espace projet, partage et droits, modèles ;
 - 🛠️ [**Pratique, support formateur**](https://samichabbi.github.io/cours-outils-numeriques/Scenario_Seance2.html) : construire un « Kit projet » (feuille de route, tâches, comptes rendus reliés), étape par étape, avec les questions pièges.
+- 🖥️ [**Slides**](https://samichabbi.github.io/cours-outils-numeriques/Slides_Seance2.html) : 20 slides avec captures de Notion, à projeter (flèches du clavier), dans le même ordre que la pratique.

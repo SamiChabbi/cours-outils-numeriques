@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Séance 2 — Notion : slides</title>
+<style>
+  :root{--bleu:#1a56db;--vert:#0e9f6e;--rouge:#e02424;--orange:#e3a008;--gris:#6b7280}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:#1f2937;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#111827}
+  .slide{display:none;position:absolute;inset:0;margin:auto;width:min(96vw,170vh);height:min(54vw,94vh);background:#fff;border-radius:14px;padding:3.2% 4%;flex-direction:column;overflow:hidden}
+  .slide.on{display:flex;animation:in .3s}
+  @keyframes in{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
+  .slide{font-size:min(1.9vw,3.4vh)}
+  .tag{font-size:.7em;font-weight:700;color:var(--bleu);text-transform:uppercase;letter-spacing:.06em}
+  h1{font-size:1.9em;margin:.1em 0 .4em}
+  h2{font-size:1.45em;margin:.1em 0 .5em}
+  p{margin:.3em 0}
+  .row{display:flex;gap:4%;flex:1;min-height:0;align-items:center}
+  .txt{flex:1 1 40%}
+  .img{flex:1 1 55%;display:flex;gap:3%;justify-content:center;align-items:center;min-height:0;height:100%}
+  .img img{max-width:100%;max-height:100%;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.12);object-fit:contain;min-width:0}
+  .img.deux{flex-direction:column;gap:4%}
+  .img.deux img{max-height:48%}
+  .img.cote{flex-direction:row}.img.cote img{max-width:48%;max-height:100%}
+  .serre table{font-size:.72em}.serre .txt{flex:1 1 55%}.serre .img{flex:1 1 40%}
+  .clic{background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:0 .3em;font-weight:600;white-space:nowrap}
+  ul{margin:.3em 0;padding-left:1.1em} li{margin:.35em 0}
+  .boite{border-radius:10px;padding:.5em .8em;margin-top:.6em;font-size:.9em}
+  .astuce{background:#eef2ff;border-left:5px solid var(--bleu)}
+  .piege{background:#fff5f5;border-left:5px solid var(--rouge)}
+  .euro{background:#fffbeb;border-left:5px solid var(--orange)}
+  table{border-collapse:collapse;width:100%;font-size:.85em}
+  td,th{border:1px solid #e5e7eb;padding:.3em .5em;text-align:left}
+  th{background:#f9fafb}
+  .pay{color:var(--rouge);font-weight:700}.free{color:var(--vert);font-weight:700}
+  /* schémas */
+  .schema{display:flex;align-items:center;justify-content:center;gap:2%;flex-wrap:nowrap;width:100%}
+  .bloc{border:3px solid var(--bleu);border-radius:12px;padding:.5em .8em;text-align:center;background:#f8faff;min-width:22%}
+  .bloc b{display:block;font-size:1.05em}
+  .bloc small{color:var(--gris);font-size:.75em}
+  .bloc.v{border-color:var(--vert);background:#f0fdf4}.bloc.o{border-color:var(--orange);background:#fffbeb}
+  .fl{font-size:1.6em;color:var(--gris)}
+  .fl small{display:block;font-size:.4em;text-align:center}
+  .grand{font-size:1.15em}
+  .titre{justify-content:center;background:linear-gradient(135deg,#1a56db,#0e9f6e);color:#fff}
+  .titre h1{font-size:2.6em}.titre .tag{color:#dbeafe}
+  .cit{font-size:1.2em;font-style:italic;border-left:5px solid #fff;padding-left:.7em;margin:1em 0}
+  #barre{position:fixed;left:0;bottom:0;height:5px;background:var(--vert);transition:width .3s}
+  #nav{position:fixed;right:1em;bottom:.8em;display:flex;gap:.5em;align-items:center;color:#d1d5db;font-size:14px}
+  #nav button{border:none;border-radius:8px;padding:.4em .9em;font-size:16px;cursor:pointer;background:#374151;color:#fff}
+  #nav a{color:#93c5fd}
+  .pied{margin-top:auto;font-size:.7em;color:var(--gris);padding-top:.4em}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide titre">
+  <div class="tag">Séance 2</div>
+  <h1>Notion : un espace de pilotage par projet</h1>
+  <p class="cit">« Un espace Notion par projet… que je sais faire évoluer seul »</p>
+  <p>Pages et bases · Vues · Espace projet · Partage · Modèles</p>
+  <p class="pied" style="color:#dbeafe">Flèches ← → ou espace pour avancer · Exercices : page pratique</p>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <div class="tag">Le but de la séance</div>
+  <h2>À la fin, vous avez un « Kit projet » réutilisable</h2>
+  <div class="schema grand" style="margin:1em 0">
+    <div class="bloc"><b>🗺️ Feuille de route</b><small>les grandes étapes</small></div>
+    <div class="fl">⇄<small>relation</small></div>
+    <div class="bloc v"><b>✅ Tâches</b><small>qui fait quoi, pour quand</small></div>
+    <div class="fl">⇄<small>relation</small></div>
+    <div class="bloc o"><b>📝 Réunions</b><small>comptes rendus</small></div>
+  </div>
+  <ul>
+    <li>On le construit <b>une fois</b>, avec des <b>modèles</b> de pages.</li>
+    <li>Pour chaque nouveau projet : on le <b>duplique</b>, et on le <b>partage</b> aux bonnes personnes.</li>
+  </ul>
+  <p class="pied">Chaque slide correspond à un onglet de la page pratique.</p>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <div class="tag">1 · Pages et bases</div>
+  <h2>Une page, une base de données</h2>
+  <div class="row">
+    <div class="txt">
+      <ul>
+        <li>Une <b>page</b> = un document (texte, listes, images).</li>
+        <li>Une <b>base de données</b> = un tableau où <b>chaque ligne est une page</b>.</li>
+      </ul>
+      <p>Pour en créer une, dans une page, tapez <span class="clic">/base</span> puis choisissez <span class="clic">Base de données – Pleine page</span>.</p>
+      <div class="boite astuce">« Intégrée » = la base vit dans la page. « Pleine page » = la base est une page à elle seule.</div>
+    </div>
+    <div class="img"><img src="img_seance2/01_base.png" alt="Menu /base"></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <div class="tag">1 · Pages et bases</div>
+  <h2>Le panneau qui s'ouvre : fermez-le</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Notion propose de décrire la base à son IA, d'importer un CSV, ou des modèles tout faits.</p>
+      <p>Pour apprendre, on part de zéro : cliquez sur <span class="clic">✕</span>.</p>
+      <p>Puis cliquez sur le titre « Nouvelle base de données » et renommez-la <b>Tâches</b>.</p>
+    </div>
+    <div class="img"><img src="img_seance2/02_panneau.png" alt="Panneau Nouvelle base de données"></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <div class="tag">1 · Pages et bases</div>
+  <h2>Les propriétés = les colonnes</h2>
+  <div class="row">
+    <div class="txt">
+      <p><span class="clic">Ajouter une propriété</span> ou <span class="clic">+</span> : <b>tapez d'abord le nom</b>, puis choisissez le type.</p>
+      <table>
+        <tr><td><b>État</b></td><td>Pas commencé / En cours / Terminé</td></tr>
+        <tr><td><b>Personne</b></td><td>le responsable</td></tr>
+        <tr><td><b>Date</b></td><td>échéance, ou période (« Date de fin »)</td></tr>
+        <tr><td><b>Sélectionner</b></td><td>une étiquette : Haute, Basse…</td></tr>
+        <tr><td><b>Numéro</b></td><td>un budget, un nombre d'heures</td></tr>
+      </table>
+      <div class="boite piege">Si vous tapez le nom après l'ouverture du menu, il part dans la recherche de type.</div>
+    </div>
+    <div class="img"><img src="img_seance2/03_types.png" alt="Types de propriétés"></div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <div class="tag">2 · Les vues</div>
+  <h2>Mêmes données, plusieurs présentations</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Une <b>vue</b> ne copie rien : elle montre la même base autrement.</p>
+      <p><span class="clic">+</span> à côté du nom de la vue, puis choisissez :</p>
+      <ul>
+        <li><b>Table</b> : lignes et colonnes</li>
+        <li><b>Kanban</b> : des cartes en colonnes</li>
+        <li><b>Calendrier</b>, <b>Chronologie</b> : par dates</li>
+      </ul>
+      <div class="boite astuce">Modifier une tâche dans une vue la modifie partout.</div>
+    </div>
+    <div class="img"><img src="img_seance2/04_vues.png" alt="Choix des vues"></div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <div class="tag">2 · Les vues</div>
+  <h2>Le Kanban : une colonne par état</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Notion range les cartes selon une propriété : <b>« Grouper par »</b>.</p>
+      <p>Sur une base de tâches, il choisit tout seul <b>État</b>.</p>
+      <p>On <b>glisse une carte</b> d'une colonne à l'autre : l'état change.</p>
+      <div class="boite astuce">Possible aussi avec Sélectionner ou Personne : un kanban par priorité, par responsable…</div>
+    </div>
+    <div class="img"><img src="img_seance2/07_kanban.png" alt="Vue Kanban"></div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <div class="tag">2 · Les vues</div>
+  <h2>« Mes tâches » : filtrer sur Moi</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Icône filtre <span class="clic">☰</span> › <b>Responsable</b> › <span class="clic">Moi</span>.</p>
+      <p>« Moi », c'est toujours la personne connectée : chacun voit <b>ses</b> tâches dans la même vue.</p>
+      <p>Puis icône tri <span class="clic">⇅</span> › Échéance : les plus urgentes en haut.</p>
+    </div>
+    <div class="img"><img src="img_seance2/06_filtre_moi.png" alt="Filtre Moi"></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <div class="tag">3 · L'espace projet</div>
+  <h2>Relier deux bases : la relation</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Chaque tâche appartient à une étape de la feuille de route.</p>
+      <p>Propriété type <span class="clic">Relation</span> › base <b>Tâches</b>.</p>
+      <p>Activez <span class="clic">Relation bidirectionnelle</span> : la tâche montre son étape, <b>et</b> l'étape montre ses tâches.</p>
+      <div class="boite astuce">Dans une case de relation : « Lier ou créer une page… » permet de créer la tâche sur place.</div>
+    </div>
+    <div class="img"><img src="img_seance2/08_relation.png" alt="Nouvelle relation"></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <div class="tag">3 · L'espace projet</div>
+  <h2>L'avancement calculé tout seul</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Propriété type <span class="clic">Agrégation</span> :</p>
+      <ul>
+        <li>Relation : <b>Tâches</b></li>
+        <li>Propriété : <b>État</b></li>
+        <li>Calculer › <span class="clic">Pourcentage</span> › <span class="clic">Pourcentage par groupe</span> › <span class="clic">Complete</span></li>
+      </ul>
+      <p>En clair : « quelle part des tâches de cette étape est terminée ? » 1 tâche sur 2 → <b>50 %</b>.</p>
+      <div class="boite piege">Ce dernier menu est en anglais : To-do / In progress / Complete.</div>
+    </div>
+    <div class="img deux"><img src="img_seance2/09_agregation_menu.png" alt="Menu agrégation"><img src="img_seance2/10_agregation_50.png" alt="Résultat 50 %"></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>Inviter quelqu'un sur une page</h2>
+  <div class="row">
+    <div class="txt">
+      <p><span class="clic">Partager</span> en haut à droite › adresse e-mail › niveau › <span class="clic">Partager</span>.</p>
+      <p>Il ne voit <b>que cette page</b> et ses sous-pages.</p>
+      <p><b>Accès général</b> : laissez <span class="clic">Uniquement les personnes invitées</span>.</p>
+      <div class="boite piege">« Toute personne disposant du lien » : n'importe qui ayant le lien peut ouvrir la page.</div>
+    </div>
+    <div class="img"><img src="img_seance2/15_partage.png" alt="Menu Partager"></div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>Les niveaux d'accès</h2>
+  <div class="row serre">
+    <div class="txt">
+      <table>
+        <tr><th>Niveau</th><th>Permet</th><th>Offre</th></tr>
+        <tr><td><b>Accès complet</b></td><td>tout, y compris partager</td><td class="free">Gratuit</td></tr>
+        <tr><td><b>Modifications autorisées</b></td><td>tout modifier, sans partager</td><td class="pay">Plus</td></tr>
+        <tr><td><b>Modifications de contenu autorisées</b></td><td>remplir la base, sans toucher aux vues</td><td class="pay">Plus</td></tr>
+        <tr><td><b>Commentaires autorisés</b></td><td>lire et commenter</td><td class="free">Gratuit</td></tr>
+        <tr><td><b>Lecture seule</b></td><td>lire</td><td class="free">Gratuit</td></tr>
+      </table>
+      <div class="boite astuce">Client : Commentaires autorisés. Prestataire : Modifications de contenu autorisées.</div>
+    </div>
+    <div class="img"><img src="img_seance2/16_niveaux.png" alt="Niveaux d'accès"></div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>Membre ou invité ?</h2>
+  <div class="row">
+    <div class="txt">
+      <ul>
+        <li><b>Invité</b> : ne voit que les pages partagées avec lui. Pour un client, un prestataire.</li>
+        <li><b>Membre</b> : fait partie de l'espace, voit les pages ouvertes à tous. Pour l'équipe.</li>
+      </ul>
+      <p>Pour un extérieur : <span class="clic">Ignorer pour l'instant</span>.</p>
+    </div>
+    <div class="img"><img src="img_seance2/17_membre.png" alt="Accorder le statut de membre"></div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>Ce que voit l'invité</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Seulement « Pages partagées » : la page reçue, rien d'autre de l'espace.</p>
+      <p>En « Commentaires autorisés », il peut écrire dans <b>Discussions</b>, mais ne peut rien modifier.</p>
+    </div>
+    <div class="img deux"><img src="img_seance2/20_invite_vue.png" alt="Vue de l'invité"><img src="img_seance2/21_commentaire.png" alt="Commentaire"></div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>Héritage et dissociation</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Les sous-pages <b>héritent</b> des droits de la page parente.</p>
+      <p>Changer les droits d'une sous-page la <b>coupe</b> de sa parente : Notion demande <span class="clic">Changer et dissocier</span>.</p>
+      <p>Exemple : accès complet au projet, mais <b>lecture seule</b> sur les comptes rendus.</p>
+      <div class="boite piege">Après dissociation, changer la page parente ne change plus cette sous-page.</div>
+    </div>
+    <div class="img"><img src="img_seance2/18_dissocier.png" alt="Changer et dissocier"></div>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+  <div class="tag">4 · Partage</div>
+  <h2>💶 Gratuit ou payant ?</h2>
+  <div class="row">
+    <div class="txt">
+      <p><b>Gratuit</b> : un invité peut lire, commenter, ou tout faire (partage compris).</p>
+      <p><b>Plus</b> : ajoute « modifier <b>sans</b> pouvoir partager ».</p>
+      <div class="boite euro">
+        <b>Essai gratuit</b> : 14 ou 30 jours. Carte bancaire en général demandée. <b>Payant à la fin si on n'annule pas</b> : notez la date.
+      </div>
+    </div>
+    <div class="img"><img src="img_seance2/19_payant.png" alt="Fenêtre Passer au forfait Plus"></div>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+  <div class="tag">5 · Modèles</div>
+  <h2>Un modèle de page dans une base</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Flèche à côté de <span class="clic">Nouveau</span> › <span class="clic">Nouveau modèle</span>.</p>
+      <p>Exemple : un <b>compte rendu</b> déjà structuré (participants, décisions, actions).</p>
+      <p>Menu <span class="clic">•••</span> du modèle › <span class="clic">Utiliser par défaut</span> : chaque nouvelle page le reçoit.</p>
+    </div>
+    <div class="img deux"><img src="img_seance2/11_modeles.png" alt="Modèles"><img src="img_seance2/12_modele_menu.png" alt="Menu du modèle"></div>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+  <div class="tag">5 · Modèles</div>
+  <h2>Un modèle qui se répète</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Dans le modèle : <span class="clic">Dupliquer tous/toutes les…</span></p>
+      <p>Jour, Semaine, 2 semaines, Mois… </p>
+      <p>Exemple : chaque lundi, la page du compte rendu de réunion apparaît toute seule.</p>
+    </div>
+    <div class="img"><img src="img_seance2/13_repetition.png" alt="Répétition"></div>
+  </div>
+</section>
+
+<!-- 19 -->
+<section class="slide">
+  <div class="tag">5 · Modèles</div>
+  <h2>Dupliquer le Kit projet</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Barre latérale : clic droit sur la page › <span class="clic">Dupliquer</span> (<b>⌘ + D</b>).</p>
+      <div class="schema" style="margin:.8em 0">
+        <div class="bloc"><b>Kit projet</b><small>vide, 3 bases</small></div>
+        <div class="fl">→</div>
+        <div class="bloc v"><b>Projet B</b><small>copie, ses propres bases</small></div>
+      </div>
+      <p>La copie a <b>ses propres bases</b>, et ses relations pointent vers la copie.</p>
+      <p><span class="clic">Déplacer</span> : la ranger ailleurs (un espace d'équipe par exemple).</p>
+    </div>
+    <div class="img"><img src="img_seance2/14_clic_droit.png" alt="Clic droit sur une page"></div>
+  </div>
+</section>
+
+<!-- 20 -->
+<section class="slide titre">
+  <div class="tag">À vous</div>
+  <h1>Récapitulatif</h1>
+  <ul class="grand">
+    <li>Une base = un tableau de pages, avec des propriétés.</li>
+    <li>Des vues : Table, Kanban, « Mes tâches ».</li>
+    <li>Des relations et un avancement calculé.</li>
+    <li>Un partage page par page, au bon niveau.</li>
+    <li>Des modèles, et un Kit projet à dupliquer.</li>
+  </ul>
+  <p class="pied" style="color:#dbeafe">Le PDF de théorie reste votre mémo.</p>
+</section>
+
+<div id="barre"></div>
+<div id="nav"><a href="Scenario_Seance2.html" target="_blank">Pratique</a> <a href="Seance2_Theorie.pdf" target="_blank">PDF</a> <button id="p">←</button><span id="n"></span><button id="s">→</button></div>
+<script>
+  const S=[...document.querySelectorAll('.slide')];let i=+(location.hash.slice(1)||1)-1;
+  function show(k){i=Math.max(0,Math.min(S.length-1,k));S.forEach((s,j)=>s.classList.toggle('on',j===i));
+    document.getElementById('n').textContent=(i+1)+' / '+S.length;document.getElementById('barre').style.width=((i+1)/S.length*100)+'%';history.replaceState(null,'','#'+(i+1));}
+  document.addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();show(i+1)}if(['ArrowLeft','PageUp'].includes(e.key))show(i-1)});
+  document.getElementById('p').onclick=()=>show(i-1);document.getElementById('s').onclick=()=>show(i+1);
+  show(i);
+</script>
+</body>
+</html>
