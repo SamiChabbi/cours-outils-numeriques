@@ -57,6 +57,16 @@
   section[data-p] h1{color:var(--pc);border-bottom:5px solid var(--pc);padding-bottom:.2em}
   section[data-p] .carte.theorie{border-left-color:var(--pc)}
   ol li{margin:.3em 0}
+  .resultat{background:#f8fafc;border:2px dashed #cbd5e1;border-radius:12px;padding:.7em .9em;margin:.5em 0 .8em}
+  .resultat h3{margin:0 0 .4em;font-size:.95em;color:#334155}
+  .nt{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:8px;font-size:.9em}
+  .nt th{background:none;color:var(--gris);font-weight:500;border:none;border-bottom:1px solid #e5e7eb;padding:.4em .5em}
+  .nt td{border:none;border-bottom:1px solid #f1f1f1;padding:.45em .5em;vertical-align:top}
+  .nt .plus{color:#94a3b8;font-style:italic}
+  .nt td{white-space:nowrap}.pill{display:inline-block;white-space:nowrap;border-radius:6px;padding:0 .45em;font-size:.9em;margin:1px 0}
+  .p-ok{background:#dcfce7;color:#166534}.p-cours{background:#dbeafe;color:#1e40af}.p-pas{background:#f3f4f6;color:#374151}
+  .lien{border-bottom:1px solid #cbd5e1}
+  .barre-av{display:inline-block;width:4em;height:.5em;background:#e5e7eb;border-radius:99px;vertical-align:middle;margin-left:.3em;overflow:hidden}.barre-av i{display:block;height:100%;background:var(--vert)}
 </style>
 </head>
 <body>
@@ -169,6 +179,16 @@
   <div class="carte mission">
 <h2>👀 Tu montres</h2>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Crée une deuxième base pleine page, <b>Feuille de route</b>, avec <b>Période</b> (type Date, avec une date de fin) et <b>État</b> (type État). Ajoute trois étapes : Cadrage, Conception, Lancement.</span></label>
+<div class="resultat">
+<h3>🎯 À quoi elle doit ressembler à la fin de l'onglet</h3>
+<table class="nt">
+<tr><th>Aa Nom</th><th>📅 Période</th><th>✳️ État</th><th class="plus">↗ Tâches</th><th class="plus">🔍 Avancement</th></tr>
+<tr><td>📄 Cadrage</td><td>5 → 16 janv. 2027</td><td><span class="pill p-cours">En cours</span></td><td><span class="lien">Rédiger le brief</span><br><span class="lien">Valider le budget</span></td><td>50 % <span class="barre-av"><i style="width:50%"></i></span></td></tr>
+<tr><td>📄 Conception</td><td>19 janv. → 13 févr. 2027</td><td><span class="pill p-pas">Pas commencé</span></td><td><span class="lien">Maquette page d'accueil</span></td><td>0 % <span class="barre-av"><i style="width:0"></i></span></td></tr>
+<tr><td>📄 Lancement</td><td>16 → 27 févr. 2027</td><td><span class="pill p-pas">Pas commencé</span></td><td></td><td>0 % <span class="barre-av"><i style="width:0"></i></span></td></tr>
+</table>
+<p class="aide">À ce stade, seules les trois premières colonnes existent. Les colonnes en gris se remplissent avec la relation et l'agrégation, un peu plus bas. Pour que Cadrage affiche 50 %, Rédiger le brief doit être Terminé et Valider le budget En cours.</p>
+</div>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Ajoute une vue <b>Chronologie</b> pour voir les étapes sur une frise.</span></label>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Relie les deux bases : dans Feuille de route, une propriété <b>Tâches</b> (type Relation vers Tâches, bidirectionnelle, nommée <b>Étape</b> de l'autre côté). Rattache chaque tâche à son étape.</span></label>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Ajoute <b>Avancement</b> (type Agrégation) : le pourcentage de tâches terminées. Passe une tâche à Terminé et montre que l'avancement monte.</span></label>
