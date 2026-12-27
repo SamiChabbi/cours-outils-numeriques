@@ -11,7 +11,9 @@
   .slide{display:none;position:absolute;inset:0;margin:auto;width:min(96vw,170vh);height:min(54vw,94vh);background:#fff;border-radius:14px;padding:3.2% 4%;flex-direction:column;overflow:hidden}
   .slide.on{display:flex;animation:in .3s}
   @keyframes in{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:none}}
-  .slide{font-size:min(1.9vw,3.4vh)}
+  .slide{font-size:min(1.6vw,2.85vh)}
+  .slide.dense{font-size:min(1.42vw,2.5vh)}
+  .slide .row{align-items:center}
   .tag{font-size:.7em;font-weight:700;color:var(--bleu);text-transform:uppercase;letter-spacing:.06em}
   h1{font-size:1.9em;margin:.1em 0 .4em}
   h2{font-size:1.45em;margin:.1em 0 .5em}
@@ -60,315 +62,359 @@
   <div class="tag">Séance 2</div>
   <h1>Notion : un espace de pilotage par projet</h1>
   <p class="cit">« Un espace Notion par projet… que je sais faire évoluer seul »</p>
-  <p>Pages et bases · Vues · Espace projet · Partage · Modèles</p>
-  <p class="pied" style="color:#dbeafe">Flèches ← → ou espace pour avancer · Exercices : page pratique</p>
+  <p>Aujourd'hui, vous construisez cet espace vous-même, étape par étape.</p>
+  <p class="pied" style="color:#dbeafe">Les flèches ← → font avancer les slides. Chaque slide renvoie à un onglet de la page pratique.</p>
 </section>
 
 <!-- 2 -->
 <section class="slide">
   <div class="tag">Le but de la séance</div>
-  <h2>À la fin, vous avez un « Kit projet » réutilisable</h2>
-  <div class="schema grand" style="margin:1em 0">
+  <h2>À la fin, vous aurez un « Kit projet » réutilisable</h2>
+  <div class="schema grand" style="margin:.8em 0">
     <div class="bloc"><b>🗺️ Feuille de route</b><small>les grandes étapes</small></div>
-    <div class="fl">⇄<small>relation</small></div>
+    <div class="fl">⇄</div>
     <div class="bloc v"><b>✅ Tâches</b><small>qui fait quoi, pour quand</small></div>
-    <div class="fl">⇄<small>relation</small></div>
-    <div class="bloc o"><b>📝 Réunions</b><small>comptes rendus</small></div>
+    <div class="fl">⇄</div>
+    <div class="bloc o"><b>📝 Réunions</b><small>les comptes rendus</small></div>
   </div>
-  <ul>
-    <li>On le construit <b>une fois</b>, avec des <b>modèles</b> de pages.</li>
-    <li>Pour chaque nouveau projet : on le <b>duplique</b>, et on le <b>partage</b> aux bonnes personnes.</li>
-  </ul>
-  <p class="pied">Chaque slide correspond à un onglet de la page pratique.</p>
+  <p>Le kit contient trois tableaux reliés entre eux. Quand une tâche est terminée, l'avancement de son étape se met à jour tout seul, et le compte rendu de la réunion qui l'a décidée le montre aussi.</p>
+  <p>Vous le construisez une seule fois. Pour chaque nouveau projet, vous le dupliquez, puis vous le partagez avec les bonnes personnes.</p>
+  <p class="pied">Déroulé : mise en place → base de données et vues → espace projet → partage → modèles.</p>
 </section>
 
 <!-- 3 -->
 <section class="slide">
-  <div class="tag">1 · Pages et bases</div>
-  <h2>Une page, une base de données</h2>
+  <div class="tag">Onglet « Mise en place »</div>
+  <h2>Où travailler dans Notion</h2>
   <div class="row">
     <div class="txt">
+      <p>Un <b>espace de travail</b> regroupe tout ce qui concerne une organisation. Si vous en avez plusieurs, vous passez de l'un à l'autre en cliquant sur son nom, en bas à gauche.</p>
+      <p>Dans la barre latérale, deux zones comptent :</p>
       <ul>
-        <li>Une <b>page</b> = un document (texte, listes, images).</li>
-        <li>Une <b>base de données</b> = un tableau où <b>chaque ligne est une page</b>.</li>
+        <li><b>Pages privées</b> : ce que vous êtes seul à voir. C'est ici qu'on construit le kit.</li>
+        <li><b>Espaces d'équipe</b> : ce qui est partagé avec un groupe de personnes.</li>
       </ul>
-      <p>Pour en créer une, dans une page, tapez <span class="clic">/base</span> puis choisissez <span class="clic">Base de données – Pleine page</span>.</p>
-      <div class="boite astuce">« Intégrée » = la base vit dans la page. « Pleine page » = la base est une page à elle seule.</div>
+      <p>Pour créer une page, survolez « Pages privées » et cliquez sur <span class="clic">+</span>. Appelez-la <b>Kit projet</b>.</p>
     </div>
-    <div class="img"><img src="img_seance2/01_base.png" alt="Menu /base"></div>
+    <div class="img">
+      <div class="bloc" style="text-align:left;min-width:60%">
+        <small>barre latérale</small>
+        <p>⭐ Favoris</p>
+        <p><b>🔒 Pages privées</b><br>&nbsp;&nbsp;📄 Kit projet</p>
+        <p><b>👥 Espaces d'équipe</b><br>&nbsp;&nbsp;🏢 Général</p>
+        <p style="margin-top:1em">💼 Nom de l'espace ▾ <small>(en bas à gauche)</small></p>
+      </div>
+    </div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Mise en place », étapes 1 à 3.</p>
 </section>
 
 <!-- 4 -->
-<section class="slide">
-  <div class="tag">1 · Pages et bases</div>
-  <h2>Le panneau qui s'ouvre : fermez-le</h2>
+<section class="slide dense">
+  <div class="tag">Onglet « Mise en place »</div>
+  <h2>Une page se construit avec des blocs</h2>
   <div class="row">
     <div class="txt">
-      <p>Notion propose de décrire la base à son IA, d'importer un CSV, ou des modèles tout faits.</p>
-      <p>Pour apprendre, on part de zéro : cliquez sur <span class="clic">✕</span>.</p>
-      <p>Puis cliquez sur le titre « Nouvelle base de données » et renommez-la <b>Tâches</b>.</p>
+      <p>Chaque ligne d'une page est un <b>bloc</b> : un titre, une liste, une case à cocher, une image… En tapant <span class="clic">/</span>, vous ouvrez le menu de tous les blocs.</p>
+      <table>
+        <tr><th>Pour obtenir</th><th>Tapez</th><th>Ou, en début de ligne</th></tr>
+        <tr><td>un grand titre</td><td><b>/titre 1</b></td><td><b>#</b> puis espace</td></tr>
+        <tr><td>une liste à puces</td><td><b>/puces</b></td><td><b>-</b> puis espace</td></tr>
+        <tr><td>une case à cocher</td><td><b>/tâches</b></td><td><b>[]</b> puis espace</td></tr>
+        <tr><td>une sous-page</td><td><b>/page</b></td><td></td></tr>
+      </table>
+      <p>Pour déplacer un bloc, attrapez la poignée <b>⋮⋮</b> qui apparaît à sa gauche quand on le survole.</p>
     </div>
-    <div class="img"><img src="img_seance2/02_panneau.png" alt="Panneau Nouvelle base de données"></div>
+    <div class="img"><img src="img_seance2/01_base.png" alt="Menu des blocs"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Mise en place », étapes 4 à 6.</p>
 </section>
 
 <!-- 5 -->
 <section class="slide">
-  <div class="tag">1 · Pages et bases</div>
-  <h2>Les propriétés = les colonnes</h2>
+  <div class="tag">Onglet « Base de données et vues »</div>
+  <h2>Créer la base Tâches</h2>
   <div class="row">
     <div class="txt">
-      <p><span class="clic">Ajouter une propriété</span> ou <span class="clic">+</span> : <b>tapez d'abord le nom</b>, puis choisissez le type.</p>
-      <table>
-        <tr><td><b>État</b></td><td>Pas commencé / En cours / Terminé</td></tr>
-        <tr><td><b>Personne</b></td><td>le responsable</td></tr>
-        <tr><td><b>Date</b></td><td>échéance, ou période (« Date de fin »)</td></tr>
-        <tr><td><b>Sélectionner</b></td><td>une étiquette : Haute, Basse…</td></tr>
-        <tr><td><b>Numéro</b></td><td>un budget, un nombre d'heures</td></tr>
-      </table>
-      <div class="boite piege">Si vous tapez le nom après l'ouverture du menu, il part dans la recherche de type.</div>
+      <p>Une <b>base de données</b> est un tableau dont chaque ligne est une page. Ici, chaque ligne sera une tâche du projet.</p>
+      <p>Dans la page Kit projet, tapez <span class="clic">/base</span> et choisissez <span class="clic">Base de données – Pleine page</span>.</p>
+      <p>Un panneau s'ouvre à droite pour vous proposer l'aide de l'IA ou des modèles tout faits. Comme on veut apprendre, on part de zéro : fermez-le avec <span class="clic">✕</span>.</p>
+      <p>Cliquez ensuite sur le titre de la base et renommez-la <b>Tâches</b>.</p>
     </div>
-    <div class="img"><img src="img_seance2/03_types.png" alt="Types de propriétés"></div>
+    <div class="img"><img src="img_seance2/02_panneau.png" alt="Panneau Nouvelle base de données"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Base de données et vues », étape 1.</p>
 </section>
 
 <!-- 6 -->
-<section class="slide">
-  <div class="tag">2 · Les vues</div>
-  <h2>Mêmes données, plusieurs présentations</h2>
+<section class="slide dense">
+  <div class="tag">Onglet « Base de données et vues »</div>
+  <h2>Ajouter les colonnes : les propriétés</h2>
   <div class="row">
     <div class="txt">
-      <p>Une <b>vue</b> ne copie rien : elle montre la même base autrement.</p>
-      <p><span class="clic">+</span> à côté du nom de la vue, puis choisissez :</p>
+      <p>Chaque colonne de la base s'appelle une <b>propriété</b>, et chaque propriété a un type. Le type dit ce qu'on peut y mettre : une date, une personne, un état…</p>
+      <p>Cliquez sur <span class="clic">Ajouter une propriété</span>. Tapez d'abord son nom, puis choisissez son type dans la liste. Pour la base Tâches, on ajoute :</p>
       <ul>
-        <li><b>Table</b> : lignes et colonnes</li>
-        <li><b>Kanban</b> : des cartes en colonnes</li>
-        <li><b>Calendrier</b>, <b>Chronologie</b> : par dates</li>
+        <li><b>État</b>, de type État : Pas commencé, En cours ou Terminé ;</li>
+        <li><b>Responsable</b>, de type Personne ;</li>
+        <li><b>Échéance</b>, de type Date ;</li>
+        <li><b>Priorité</b>, de type Sélectionner : Haute, Moyenne, Basse.</li>
       </ul>
-      <div class="boite astuce">Modifier une tâche dans une vue la modifie partout.</div>
+      <div class="boite piege">Si vous tapez le nom après l'ouverture de la liste des types, il part dans la case de recherche.</div>
     </div>
-    <div class="img"><img src="img_seance2/04_vues.png" alt="Choix des vues"></div>
+    <div class="img"><img src="img_seance2/03_types.png" alt="Types de propriétés"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Base de données et vues », étapes 2 à 4.</p>
 </section>
 
 <!-- 7 -->
 <section class="slide">
-  <div class="tag">2 · Les vues</div>
-  <h2>Le Kanban : une colonne par état</h2>
+  <div class="tag">Onglet « Base de données et vues »</div>
+  <h2>Une même base, plusieurs façons de la regarder</h2>
   <div class="row">
     <div class="txt">
-      <p>Notion range les cartes selon une propriété : <b>« Grouper par »</b>.</p>
-      <p>Sur une base de tâches, il choisit tout seul <b>État</b>.</p>
-      <p>On <b>glisse une carte</b> d'une colonne à l'autre : l'état change.</p>
-      <div class="boite astuce">Possible aussi avec Sélectionner ou Personne : un kanban par priorité, par responsable…</div>
+      <p>Une <b>vue</b> est une façon d'afficher la base. Elle ne copie rien : toutes les vues montrent les mêmes tâches.</p>
+      <p>Pour en ajouter une, cliquez sur le <span class="clic">+</span> à côté du nom de la vue actuelle, puis choisissez sa forme : Table, Kanban, Calendrier, Chronologie…</p>
+      <div class="boite astuce">Si vous modifiez une tâche dans une vue, la modification se voit dans toutes les autres.</div>
     </div>
-    <div class="img"><img src="img_seance2/07_kanban.png" alt="Vue Kanban"></div>
+    <div class="img"><img src="img_seance2/04_vues.png" alt="Choix des vues"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Base de données et vues », partie « trois vues, une seule base ».</p>
 </section>
 
 <!-- 8 -->
 <section class="slide">
-  <div class="tag">2 · Les vues</div>
-  <h2>« Mes tâches » : filtrer sur Moi</h2>
+  <div class="tag">Onglet « Base de données et vues »</div>
+  <h2>Le Kanban : une colonne par état</h2>
   <div class="row">
     <div class="txt">
-      <p>Icône filtre <span class="clic">☰</span> › <b>Responsable</b> › <span class="clic">Moi</span>.</p>
-      <p>« Moi », c'est toujours la personne connectée : chacun voit <b>ses</b> tâches dans la même vue.</p>
-      <p>Puis icône tri <span class="clic">⇅</span> › Échéance : les plus urgentes en haut.</p>
+      <p>Le Kanban range les tâches en cartes, dans des colonnes. Notion choisit les colonnes à partir d'une propriété : c'est le réglage « Grouper par ».</p>
+      <p>Sur la base Tâches, il groupe tout seul par <b>État</b> : une colonne Pas commencé, une En cours, une Terminé.</p>
+      <p>Quand vous glissez une carte dans une autre colonne, l'état de la tâche change, et la vue Table le montre aussi.</p>
     </div>
-    <div class="img"><img src="img_seance2/06_filtre_moi.png" alt="Filtre Moi"></div>
+    <div class="img"><img src="img_seance2/07_kanban.png" alt="Vue Kanban"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Base de données et vues », étapes Kanban.</p>
 </section>
 
 <!-- 9 -->
 <section class="slide">
-  <div class="tag">3 · L'espace projet</div>
-  <h2>Relier deux bases : la relation</h2>
+  <div class="tag">Onglet « Base de données et vues »</div>
+  <h2>Une vue « Mes tâches » pour chacun</h2>
   <div class="row">
     <div class="txt">
-      <p>Chaque tâche appartient à une étape de la feuille de route.</p>
-      <p>Propriété type <span class="clic">Relation</span> › base <b>Tâches</b>.</p>
-      <p>Activez <span class="clic">Relation bidirectionnelle</span> : la tâche montre son étape, <b>et</b> l'étape montre ses tâches.</p>
-      <div class="boite astuce">Dans une case de relation : « Lier ou créer une page… » permet de créer la tâche sur place.</div>
+      <p>On crée une nouvelle vue Table appelée <b>Mes tâches</b>, puis on la filtre : icône filtre <span class="clic">☰</span>, propriété Responsable, puis <span class="clic">Moi</span>.</p>
+      <p>« Moi » désigne toujours la personne connectée. Chaque membre de l'équipe ouvre donc la même vue, mais n'y voit que ses propres tâches.</p>
+      <p>Enfin, on trie par échéance avec l'icône <span class="clic">⇅</span> : les tâches les plus urgentes passent en haut.</p>
     </div>
-    <div class="img"><img src="img_seance2/08_relation.png" alt="Nouvelle relation"></div>
+    <div class="img"><img src="img_seance2/06_filtre_moi.png" alt="Filtre Moi"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Base de données et vues », dernière étape.</p>
 </section>
 
 <!-- 10 -->
 <section class="slide">
-  <div class="tag">3 · L'espace projet</div>
-  <h2>L'avancement calculé tout seul</h2>
+  <div class="tag">Onglet « Espace projet »</div>
+  <h2>Relier les tâches aux étapes du projet</h2>
   <div class="row">
     <div class="txt">
-      <p>Propriété type <span class="clic">Agrégation</span> :</p>
-      <ul>
-        <li>Relation : <b>Tâches</b></li>
-        <li>Propriété : <b>État</b></li>
-        <li>Calculer › <span class="clic">Pourcentage</span> › <span class="clic">Pourcentage par groupe</span> › <span class="clic">Complete</span></li>
-      </ul>
-      <p>En clair : « quelle part des tâches de cette étape est terminée ? » 1 tâche sur 2 → <b>50 %</b>.</p>
-      <div class="boite piege">Ce dernier menu est en anglais : To-do / In progress / Complete.</div>
+      <p>On crée une deuxième base, <b>Feuille de route</b>, avec les grandes étapes : Cadrage, Conception, Lancement.</p>
+      <p>Chaque tâche appartient à une étape. Pour le dire à Notion, on ajoute dans la Feuille de route une propriété de type <span class="clic">Relation</span> vers la base Tâches.</p>
+      <p>En activant <span class="clic">Relation bidirectionnelle</span>, le lien se voit des deux côtés : la tâche indique son étape, et l'étape liste ses tâches.</p>
     </div>
-    <div class="img deux"><img src="img_seance2/09_agregation_menu.png" alt="Menu agrégation"><img src="img_seance2/10_agregation_50.png" alt="Résultat 50 %"></div>
+    <div class="img"><img src="img_seance2/08_relation.png" alt="Nouvelle relation"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Espace projet », parties « feuille de route » et « relier les tâches ».</p>
 </section>
 
 <!-- 11 -->
-<section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>Inviter quelqu'un sur une page</h2>
+<section class="slide dense">
+  <div class="tag">Onglet « Espace projet »</div>
+  <h2>L'avancement de chaque étape, calculé tout seul</h2>
   <div class="row">
     <div class="txt">
-      <p><span class="clic">Partager</span> en haut à droite › adresse e-mail › niveau › <span class="clic">Partager</span>.</p>
-      <p>Il ne voit <b>que cette page</b> et ses sous-pages.</p>
-      <p><b>Accès général</b> : laissez <span class="clic">Uniquement les personnes invitées</span>.</p>
-      <div class="boite piege">« Toute personne disposant du lien » : n'importe qui ayant le lien peut ouvrir la page.</div>
+      <p>Une propriété de type <span class="clic">Agrégation</span> fait un calcul sur les tâches reliées. Ici, on lui demande quelle part des tâches de l'étape est terminée.</p>
+      <p>Les réglages sont : la relation <b>Tâches</b>, la propriété <b>État</b>, puis Calculer › Pourcentage › Pourcentage par groupe › Complete.</p>
+      <p>Si l'étape Cadrage a deux tâches et qu'une seule est terminée, elle affiche <b>50 %</b>.</p>
+      <div class="boite piege">Ce dernier menu s'affiche en anglais : To-do, In progress, Complete.</div>
     </div>
-    <div class="img"><img src="img_seance2/15_partage.png" alt="Menu Partager"></div>
+    <div class="img deux"><img src="img_seance2/09_agregation_menu.png" alt="Menu agrégation"><img src="img_seance2/10_agregation_50.png" alt="Résultat 50 %"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Espace projet », étapes « Avancement ».</p>
 </section>
 
 <!-- 12 -->
-<section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>Les niveaux d'accès</h2>
-  <div class="row serre">
-    <div class="txt">
-      <table>
-        <tr><th>Niveau</th><th>Permet</th><th>Offre</th></tr>
-        <tr><td><b>Accès complet</b></td><td>tout, y compris partager</td><td class="free">Gratuit</td></tr>
-        <tr><td><b>Modifications autorisées</b></td><td>tout modifier, sans partager</td><td class="pay">Plus</td></tr>
-        <tr><td><b>Modifications de contenu autorisées</b></td><td>remplir la base, sans toucher aux vues</td><td class="pay">Plus</td></tr>
-        <tr><td><b>Commentaires autorisés</b></td><td>lire et commenter</td><td class="free">Gratuit</td></tr>
-        <tr><td><b>Lecture seule</b></td><td>lire</td><td class="free">Gratuit</td></tr>
-      </table>
-      <div class="boite astuce">Client : Commentaires autorisés. Prestataire : Modifications de contenu autorisées.</div>
-    </div>
-    <div class="img"><img src="img_seance2/16_niveaux.png" alt="Niveaux d'accès"></div>
+<section class="slide dense">
+  <div class="tag">Onglet « Espace projet »</div>
+  <h2>Les comptes rendus et leurs actions</h2>
+  <div class="schema grand" style="margin:.6em 0 1em">
+    <div class="bloc o"><b>📝 Réunion de lancement</b><small>Actions décidées : Envoyer le devis</small></div>
+    <div class="fl">→</div>
+    <div class="bloc v"><b>✅ Envoyer le devis</b><small>une vraie tâche, visible dans le Kanban</small></div>
   </div>
+  <p>La troisième base, <b>Réunions</b>, contient un compte rendu par réunion. Elle est reliée à la base Tâches par une propriété « Actions décidées ».</p>
+  <p>Quand une action est décidée, on la crée directement depuis le compte rendu, avec « Lier ou créer une page… ». Elle devient une tâche comme les autres : elle a un responsable, une échéance, et elle apparaît dans le Kanban.</p>
+  <div class="boite piege">Si on note les actions en simples cases à cocher dans le texte du compte rendu, elles n'apparaissent nulle part ailleurs.</div>
+  <p class="pied">👉 Pratique : onglet « Espace projet », partie « comptes rendus ».</p>
 </section>
 
 <!-- 13 -->
-<section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>Membre ou invité ?</h2>
+<section class="slide dense">
+  <div class="tag">Onglet « Partage »</div>
+  <h2>Inviter quelqu'un sur une page</h2>
   <div class="row">
     <div class="txt">
-      <ul>
-        <li><b>Invité</b> : ne voit que les pages partagées avec lui. Pour un client, un prestataire.</li>
-        <li><b>Membre</b> : fait partie de l'espace, voit les pages ouvertes à tous. Pour l'équipe.</li>
-      </ul>
-      <p>Pour un extérieur : <span class="clic">Ignorer pour l'instant</span>.</p>
+      <p>Sur la page Kit projet, cliquez sur <span class="clic">Partager</span> en haut à droite. Tapez l'adresse e-mail de la personne, choisissez son niveau d'accès, puis cliquez sur <span class="clic">Partager</span>.</p>
+      <p>La personne ne verra que cette page et ce qu'elle contient, rien d'autre de votre espace.</p>
+      <p>En dessous, l'<b>accès général</b> doit rester sur « Uniquement les personnes invitées ».</p>
+      <div class="boite piege">Avec « Toute personne disposant du lien », n'importe qui ayant reçu le lien peut ouvrir la page.</div>
     </div>
-    <div class="img"><img src="img_seance2/17_membre.png" alt="Accorder le statut de membre"></div>
+    <div class="img"><img src="img_seance2/15_partage.png" alt="Menu Partager"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », étape 1.</p>
 </section>
 
 <!-- 14 -->
 <section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>Ce que voit l'invité</h2>
+  <div class="tag">Onglet « Partage »</div>
+  <h2>Membre ou invité ?</h2>
   <div class="row">
     <div class="txt">
-      <p>Seulement « Pages partagées » : la page reçue, rien d'autre de l'espace.</p>
-      <p>En « Commentaires autorisés », il peut écrire dans <b>Discussions</b>, mais ne peut rien modifier.</p>
+      <p>Juste après l'invitation, Notion demande si la personne doit devenir <b>membre</b> de votre espace.</p>
+      <p>Un <b>membre</b> fait partie de l'équipe : il voit toutes les pages ouvertes à l'espace. Un <b>invité</b> ne voit que les pages qu'on lui a partagées.</p>
+      <p>Pour un client ou un prestataire, on clique sur <span class="clic">Ignorer pour l'instant</span> : il reste invité.</p>
     </div>
-    <div class="img deux"><img src="img_seance2/20_invite_vue.png" alt="Vue de l'invité"><img src="img_seance2/21_commentaire.png" alt="Commentaire"></div>
+    <div class="img"><img src="img_seance2/17_membre.png" alt="Accorder le statut de membre"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », étape 1.</p>
 </section>
 
 <!-- 15 -->
 <section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>Héritage et dissociation</h2>
-  <div class="row">
+  <div class="tag">Onglet « Partage »</div>
+  <h2>Choisir le bon niveau d'accès</h2>
+  <div class="row serre">
     <div class="txt">
-      <p>Les sous-pages <b>héritent</b> des droits de la page parente.</p>
-      <p>Changer les droits d'une sous-page la <b>coupe</b> de sa parente : Notion demande <span class="clic">Changer et dissocier</span>.</p>
-      <p>Exemple : accès complet au projet, mais <b>lecture seule</b> sur les comptes rendus.</p>
-      <div class="boite piege">Après dissociation, changer la page parente ne change plus cette sous-page.</div>
+      <table>
+        <tr><th>Niveau</th><th>Ce que la personne peut faire</th><th>Offre</th></tr>
+        <tr><td><b>Accès complet</b></td><td>tout modifier, et partager à son tour</td><td class="free">Gratuite</td></tr>
+        <tr><td><b>Modifications autorisées</b></td><td>tout modifier, sans pouvoir partager</td><td class="pay">Plus</td></tr>
+        <tr><td><b>Modifications de contenu autorisées</b></td><td>remplir une base sans toucher à ses vues</td><td class="pay">Plus</td></tr>
+        <tr><td><b>Commentaires autorisés</b></td><td>lire et commenter</td><td class="free">Gratuite</td></tr>
+        <tr><td><b>Lecture seule</b></td><td>lire</td><td class="free">Gratuite</td></tr>
+      </table>
+      <div class="boite astuce">Un client reçoit en général « Commentaires autorisés ». Un prestataire reçoit « Modifications de contenu autorisées », si l'offre le permet.</div>
     </div>
-    <div class="img"><img src="img_seance2/18_dissocier.png" alt="Changer et dissocier"></div>
+    <div class="img"><img src="img_seance2/16_niveaux.png" alt="Niveaux d'accès"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », étapes 2 à 5.</p>
 </section>
 
 <!-- 16 -->
 <section class="slide">
-  <div class="tag">4 · Partage</div>
-  <h2>💶 Gratuit ou payant ?</h2>
+  <div class="tag">Onglet « Partage »</div>
+  <h2>Ce que voit la personne invitée</h2>
   <div class="row">
     <div class="txt">
-      <p><b>Gratuit</b> : un invité peut lire, commenter, ou tout faire (partage compris).</p>
-      <p><b>Plus</b> : ajoute « modifier <b>sans</b> pouvoir partager ».</p>
-      <div class="boite euro">
-        <b>Essai gratuit</b> : 14 ou 30 jours. Carte bancaire en général demandée. <b>Payant à la fin si on n'annule pas</b> : notez la date.
-      </div>
+      <p>Dans sa barre latérale, l'invité ne voit qu'une rubrique « Pages partagées », avec la page que vous lui avez donnée.</p>
+      <p>Avec « Commentaires autorisés », il peut écrire dans la zone Discussions d'une page, mais il ne peut rien modifier.</p>
     </div>
-    <div class="img"><img src="img_seance2/19_payant.png" alt="Fenêtre Passer au forfait Plus"></div>
+    <div class="img deux"><img src="img_seance2/20_invite_vue.png" alt="Vue de l'invité"><img src="img_seance2/21_commentaire.png" alt="Commentaire"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », étape 2 (c'est moi qui joue l'invité).</p>
 </section>
 
 <!-- 17 -->
 <section class="slide">
-  <div class="tag">5 · Modèles</div>
-  <h2>Un modèle de page dans une base</h2>
+  <div class="tag">Onglet « Partage »</div>
+  <h2>Des droits différents sur une partie du projet</h2>
   <div class="row">
     <div class="txt">
-      <p>Flèche à côté de <span class="clic">Nouveau</span> › <span class="clic">Nouveau modèle</span>.</p>
-      <p>Exemple : un <b>compte rendu</b> déjà structuré (participants, décisions, actions).</p>
-      <p>Menu <span class="clic">•••</span> du modèle › <span class="clic">Utiliser par défaut</span> : chaque nouvelle page le reçoit.</p>
+      <p>Les pages et les bases contenues dans Kit projet reçoivent automatiquement les mêmes droits que lui : c'est l'<b>héritage</b>.</p>
+      <p>On peut quand même donner des droits différents sur une partie. Par exemple, la personne garde l'accès complet au projet, mais seulement la lecture sur les comptes rendus.</p>
+      <p>Notion prévient alors que la base ne suivra plus sa page parente, et demande de confirmer avec <span class="clic">Changer et dissocier</span>.</p>
     </div>
-    <div class="img deux"><img src="img_seance2/11_modeles.png" alt="Modèles"><img src="img_seance2/12_modele_menu.png" alt="Menu du modèle"></div>
+    <div class="img"><img src="img_seance2/18_dissocier.png" alt="Changer et dissocier"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », base Réunions.</p>
 </section>
 
 <!-- 18 -->
 <section class="slide">
-  <div class="tag">5 · Modèles</div>
-  <h2>Un modèle qui se répète</h2>
+  <div class="tag">Onglet « Partage »</div>
+  <h2>💶 Ce que permet l'offre gratuite</h2>
   <div class="row">
     <div class="txt">
-      <p>Dans le modèle : <span class="clic">Dupliquer tous/toutes les…</span></p>
-      <p>Jour, Semaine, 2 semaines, Mois… </p>
-      <p>Exemple : chaque lundi, la page du compte rendu de réunion apparaît toute seule.</p>
+      <p>Avec l'offre gratuite, une personne invitée peut lire, commenter, ou tout faire, y compris partager la page à d'autres.</p>
+      <p>L'offre Plus ajoute les niveaux intermédiaires : modifier sans pouvoir partager, ou remplir une base sans pouvoir changer ses vues.</p>
+      <div class="boite euro">Notion propose un essai gratuit de 14 ou 30 jours. Il demande en général une carte bancaire, et l'abonnement devient payant à la fin si on ne l'annule pas. Il faut donc noter la date de fin.</div>
     </div>
-    <div class="img"><img src="img_seance2/13_repetition.png" alt="Répétition"></div>
+    <div class="img"><img src="img_seance2/19_payant.png" alt="Fenêtre Passer au forfait Plus"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Partage », étape « Modifications de contenu autorisées ».</p>
 </section>
 
 <!-- 19 -->
-<section class="slide">
-  <div class="tag">5 · Modèles</div>
-  <h2>Dupliquer le Kit projet</h2>
+<section class="slide dense">
+  <div class="tag">Onglet « Modèles »</div>
+  <h2>Un compte rendu déjà structuré</h2>
   <div class="row">
     <div class="txt">
-      <p>Barre latérale : clic droit sur la page › <span class="clic">Dupliquer</span> (<b>⌘ + D</b>).</p>
-      <div class="schema" style="margin:.8em 0">
-        <div class="bloc"><b>Kit projet</b><small>vide, 3 bases</small></div>
-        <div class="fl">→</div>
-        <div class="bloc v"><b>Projet B</b><small>copie, ses propres bases</small></div>
-      </div>
-      <p>La copie a <b>ses propres bases</b>, et ses relations pointent vers la copie.</p>
-      <p><span class="clic">Déplacer</span> : la ranger ailleurs (un espace d'équipe par exemple).</p>
+      <p>Un <b>modèle</b> est une page type, rangée dans une base. Chaque nouvelle page peut partir de ce modèle au lieu d'une page vide.</p>
+      <p>Dans la base Réunions, cliquez sur la flèche à côté de <span class="clic">Nouveau</span>, puis sur <span class="clic">Nouveau modèle</span>. Écrivez-y les titres d'un compte rendu : ordre du jour, points abordés, décisions, actions.</p>
+      <p>Dans le menu <span class="clic">•••</span> du modèle, <span class="clic">Utiliser par défaut</span> fait que chaque nouvelle réunion le reçoit automatiquement.</p>
     </div>
-    <div class="img"><img src="img_seance2/14_clic_droit.png" alt="Clic droit sur une page"></div>
+    <div class="img deux"><img src="img_seance2/11_modeles.png" alt="Modèles"><img src="img_seance2/12_modele_menu.png" alt="Menu du modèle"></div>
   </div>
+  <p class="pied">👉 Pratique : onglet « Modèles », étapes 1 à 3.</p>
 </section>
 
 <!-- 20 -->
+<section class="slide">
+  <div class="tag">Onglet « Modèles »</div>
+  <h2>Un modèle qui se crée tout seul chaque semaine</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Dans le même menu, l'option <span class="clic">Dupliquer tous/toutes les…</span> fait apparaître une nouvelle page à intervalle régulier : chaque jour, chaque semaine, chaque mois…</p>
+      <p>Par exemple, chaque lundi à 9 h, le compte rendu de la réunion d'équipe est déjà prêt, avec sa structure.</p>
+    </div>
+    <div class="img"><img src="img_seance2/13_repetition.png" alt="Répétition"></div>
+  </div>
+  <p class="pied">👉 Pratique : onglet « Modèles », étape 4.</p>
+</section>
+
+<!-- 21 -->
+<section class="slide dense">
+  <div class="tag">Onglet « Modèles »</div>
+  <h2>Un nouveau projet en un clic</h2>
+  <div class="row">
+    <div class="txt">
+      <p>Dans la barre latérale, faites un clic droit sur Kit projet, puis <span class="clic">Dupliquer</span>. On peut aussi utiliser le raccourci <b>⌘ + D</b>.</p>
+      <div class="schema" style="margin:.6em 0">
+        <div class="bloc"><b>Kit projet (vierge)</b><small>la structure, sans données</small></div>
+        <div class="fl">→</div>
+        <div class="bloc v"><b>Projet B</b><small>une copie indépendante</small></div>
+      </div>
+      <p>La copie a ses propres bases. Ce que vous faites dans Projet B ne touche pas au kit.</p>
+      <p>Avec <span class="clic">Déplacer</span>, vous rangez ensuite le projet dans l'espace d'équipe qui lui correspond.</p>
+    </div>
+    <div class="img"><img src="img_seance2/14_clic_droit.png" alt="Clic droit sur une page"></div>
+  </div>
+  <p class="pied">👉 Pratique : onglet « Modèles », partie « le kit pour tous les projets ».</p>
+</section>
+
+<!-- 22 -->
 <section class="slide titre">
-  <div class="tag">À vous</div>
-  <h1>Récapitulatif</h1>
+  <div class="tag">Pour finir</div>
+  <h1>Ce que vous savez faire maintenant</h1>
   <ul class="grand">
-    <li>Une base = un tableau de pages, avec des propriétés.</li>
-    <li>Des vues : Table, Kanban, « Mes tâches ».</li>
-    <li>Des relations et un avancement calculé.</li>
-    <li>Un partage page par page, au bon niveau.</li>
-    <li>Des modèles, et un Kit projet à dupliquer.</li>
+    <li>Créer une page et une base de données, avec ses propriétés.</li>
+    <li>Afficher la même base en Table, en Kanban, et filtrer « Mes tâches ».</li>
+    <li>Relier les tâches aux étapes et aux réunions, avec un avancement automatique.</li>
+    <li>Partager un projet avec chacun au bon niveau d'accès.</li>
+    <li>Créer des modèles et dupliquer le kit pour chaque nouveau projet.</li>
   </ul>
-  <p class="pied" style="color:#dbeafe">Le PDF de théorie reste votre mémo.</p>
+  <p class="pied" style="color:#dbeafe">Le PDF de théorie vous sert de mémo.</p>
 </section>
 
 <div id="barre"></div>
