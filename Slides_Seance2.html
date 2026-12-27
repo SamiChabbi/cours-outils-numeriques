@@ -55,6 +55,25 @@
   .slide[data-p]::after{content:var(--pn);position:absolute;left:1.2em;bottom:.6em;font-size:.9em;font-weight:700;color:var(--pc);opacity:.75}
   .slide[data-p="1"]{--pc:#1a56db;--pn:"①"}.slide[data-p="2"]{--pc:#7e3af2;--pn:"②"}.slide[data-p="3"]{--pc:#0e9f6e;--pn:"③"}.slide[data-p="4"]{--pc:#e3a008;--pn:"④"}.slide[data-p="5"]{--pc:#d61f69;--pn:"⑤"}
   .slide[data-p] .tag{color:var(--pc)}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:4%;flex:1;align-items:stretch;margin-top:.4em}
+  .pan{border-radius:18px;padding:1em 1.2em;display:flex;flex-direction:column;gap:.7em}
+  .pan h3{margin:0;font-size:1.05em;text-transform:uppercase;letter-spacing:.06em}
+  .pan.avant{background:#fef2f2}.pan.avant h3{color:#b91c1c}
+  .pan.apres{background:#ecfdf5}.pan.apres h3{color:#047857}
+  .chip{display:flex;align-items:center;gap:.7em;background:#fff;border-radius:12px;padding:.55em .8em;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+  .chip .ico{font-size:1.7em;line-height:1}
+  .chip b{display:block}.chip small{color:var(--gris);font-size:.8em}
+  .pan .fin{margin-top:auto;font-weight:600;font-size:1.05em}
+  .avant .chip:nth-child(2){transform:rotate(-2deg)}.avant .chip:nth-child(3){transform:rotate(1.5deg) translateX(6%)}.avant .chip:nth-child(4){transform:rotate(-1deg) translateX(-3%)}
+  .nt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95em;margin:.4em 0}
+  .nt th{background:none;color:var(--gris);font-weight:500;border:none;border-bottom:1px solid #e5e7eb;text-align:left;padding:.45em .6em}
+  .nt td{border:none;border-bottom:1px solid #f1f1f1;padding:.5em .6em}
+  .pill{display:inline-block;border-radius:6px;padding:0 .45em;font-size:.9em}
+  .p-ok{background:#dcfce7;color:#166534}.p-cours{background:#dbeafe;color:#1e40af}.p-pas{background:#f3f4f6;color:#374151}
+  .p-h{background:#fee2e2;color:#991b1b}.p-m{background:#fef3c7;color:#92400e}
+  .note{display:flex;gap:4%;margin-top:.8em}
+  .note div{flex:1;border-radius:12px;padding:.6em .9em;background:#eef2ff;font-size:.95em}
+  .note div b{color:var(--bleu)}
 </style>
 </head>
 <body>
@@ -99,26 +118,39 @@
 <!-- 4 -->
 <section class="slide" data-p="1">
   <div class="tag">Pages et bases de données</div>
-  <h2>Le problème : des informations éparpillées</h2>
-  <p>Les tâches sont dans un fichier Excel, les notes dans un document, les décisions dans des mails. Personne n'a la vue d'ensemble, et chaque fichier a sa propre version.</p>
-  <h2 style="margin-top:.8em">L'idée de Notion</h2>
-  <ul>
-    <li>Une <b>page</b> est un document : du texte, des listes, des cases à cocher. Une page peut contenir d'autres pages.</li>
-    <li>Une <b>base de données</b> est une liste d'éléments du même genre, par exemple les tâches. Chaque élément est une page, et ses informations (état, responsable, échéance) sont rangées en colonnes : les <b>propriétés</b>.</li>
-  </ul>
+  <h2>Où sont les informations de votre projet ?</h2>
+  <div class="duo">
+    <div class="pan avant">
+      <h3>Aujourd'hui</h3>
+      <div class="chip"><span class="ico">📊</span><div><b>Un fichier Excel</b><small>pour les tâches</small></div></div>
+      <div class="chip"><span class="ico">📄</span><div><b>Un document Word</b><small>pour les notes</small></div></div>
+      <div class="chip"><span class="ico">✉️</span><div><b>Des mails</b><small>pour les décisions</small></div></div>
+      <p class="fin">Tout est éparpillé. Personne n'a la vue d'ensemble.</p>
+    </div>
+    <div class="pan apres">
+      <h3>Avec Notion</h3>
+      <div class="chip"><span class="ico">📝</span><div><b>Des pages</b><small>pour écrire : notes, listes, comptes rendus</small></div></div>
+      <div class="chip"><span class="ico">🗂️</span><div><b>Des bases de données</b><small>pour suivre : les tâches, les étapes, les réunions</small></div></div>
+      <p class="fin">Tout est au même endroit, et à jour.</p>
+    </div>
+  </div>
 </section>
 
 <!-- 5 -->
 <section class="slide" data-p="1">
   <div class="tag">Pages et bases de données</div>
-  <h2>Une base de tâches, vue de près</h2>
-  <table style="font-size:1em;margin:.8em 0">
-    <tr><th>Tâche</th><th>État</th><th>Responsable</th><th>Échéance</th><th>Priorité</th></tr>
-    <tr><td>📄 Rédiger le brief</td><td>Terminé</td><td>Marie</td><td>10 janv.</td><td>Haute</td></tr>
-    <tr><td>📄 Valider le budget</td><td>En cours</td><td>Paul</td><td>15 janv.</td><td>Haute</td></tr>
-    <tr><td>📄 Maquette page d'accueil</td><td>Pas commencé</td><td>Marie</td><td>30 janv.</td><td>Moyenne</td></tr>
+  <h2>Une base de données, c'est un tableau de pages</h2>
+  <table class="nt">
+    <tr><th>Aa Tâche</th><th>État</th><th>Responsable</th><th>Échéance</th><th>Priorité</th></tr>
+    <tr><td>📄 Rédiger le brief</td><td><span class="pill p-ok">Terminé</span></td><td>Marie</td><td>10 janv.</td><td><span class="pill p-h">Haute</span></td></tr>
+    <tr><td>📄 Valider le budget</td><td><span class="pill p-cours">En cours</span></td><td>Paul</td><td>15 janv.</td><td><span class="pill p-h">Haute</span></td></tr>
+    <tr><td>📄 Maquette page d'accueil</td><td><span class="pill p-pas">Pas commencé</span></td><td>Marie</td><td>30 janv.</td><td><span class="pill p-m">Moyenne</span></td></tr>
   </table>
-  <p>Chaque ligne est une page : on l'ouvre pour y écrire des notes. Chaque colonne a un <b>type</b> (un état, une personne, une date…), et c'est ce type qui permet ensuite de trier, filtrer et calculer.</p>
+  <div class="note">
+    <div><b>Chaque ligne est une page.</b><br>On l'ouvre pour y écrire des notes.</div>
+    <div><b>Chaque colonne est une propriété.</b><br>Un état, une personne, une date…</div>
+    <div><b>C'est ce qui permet</b><br>de trier, de filtrer et de calculer.</div>
+  </div>
 </section>
 
 <!-- 6 -->
