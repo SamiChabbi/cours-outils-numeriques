@@ -191,7 +191,17 @@
 </div>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Ajoute une vue <b>Chronologie</b> pour voir les étapes sur une frise.</span></label>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Relie les deux bases : dans Feuille de route, une propriété <b>Tâches</b> (type Relation vers Tâches, bidirectionnelle, nommée <b>Étape</b> de l'autre côté). Rattache chaque tâche à son étape.</span></label>
-<label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Ajoute <b>Avancement</b> (type Agrégation) : le pourcentage de tâches terminées. Passe une tâche à Terminé et montre que l'avancement monte.</span></label>
+<label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Ajoute <b>Avancement</b> (type Agrégation). Explique-lui l'idée : l'agrégation va lire une info dans les tâches reliées à l'étape, puis elle fait un calcul dessus. Passe ensuite une tâche à Terminé et montre que l'avancement monte.</span></label>
+<div class="resultat">
+<h3>🎯 Les trois réglages de l'agrégation</h3>
+<table class="nt">
+<tr><th>Notion demande</th><th>La question</th><th>Ta réponse</th></tr>
+<tr><td>Relation</td><td>Quelles tâches ?</td><td><b>Tâches</b> : celles reliées à l'étape</td></tr>
+<tr><td>Propriété cible</td><td>Quelle info lire dans ces tâches ?</td><td><b>État</b></td></tr>
+<tr><td>Calculer</td><td>Quel calcul faire ?</td><td><b>Pourcentage › Pourcentage par groupe › Complete</b></td></tr>
+</table>
+<p class="aide">En une phrase : « regarde l'État de chaque tâche reliée et donne le pourcentage de celles qui sont terminées ».</p>
+</div>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Crée une troisième base, <b>Réunions</b>, avec <b>Date</b> (Date), <b>Participants</b> (Personne) et <b>Actions décidées</b> (Relation vers Tâches, bidirectionnelle).</span></label>
 <label class="etape"><input type="checkbox"/><span><span class="qui moi">MONTRER</span> Dans une réunion, crée l'action <b>Envoyer le devis</b> directement depuis la case Actions décidées. Montre qu'elle apparaît dans le Kanban.</span></label>
 </div>
@@ -202,6 +212,7 @@
 <label class="etape"><input type="checkbox"/><span><span class="qui lui">LUI</span> Il ajoute l'avancement de chaque étape. C'est le plus difficile : aide-le si besoin.</span></label>
 <label class="etape"><input type="checkbox"/><span><span class="qui lui">LUI</span> Il crée la base de ses réunions et y note sa dernière réunion, avec une action décidée.</span></label>
 <div class="verif">⚠️ Le menu de l'avancement est caché : Calculer › Pourcentage › Pourcentage par groupe › <b>Complete</b>. Ce dernier menu est en anglais.</div>
+<div class="verif">⚠️ Si la colonne Avancement affiche la liste des tâches au lieu d'un pourcentage, c'est que Propriété cible est restée sur Nom ou que Calculer est resté sur « Afficher l'original ». Corrige-les dans Modifier la propriété.</div>
 </div>
   <div class="carte piege">
 <h2>🔥 Le piège classique</h2>
