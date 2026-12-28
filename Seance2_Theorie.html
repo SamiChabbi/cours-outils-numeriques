@@ -76,20 +76,79 @@ section.theme.dense{font-size:9.2pt}
 <tr><td><b>Réunions</b></td><td>Un compte rendu</td><td>Date, Participants, Actions décidées</td><td><b>Table</b> ou <b>Calendrier</b></td></tr>
 </table>
 
-<h3>2. La relation : relier les pages entre elles</h3>
-<p>Une propriété <b>Relation</b> relie une page d'une base à une ou plusieurs pages d'une autre base. Sur une tâche, la propriété « Étape » indique à quelle étape de la feuille de route elle appartient. Sur un compte rendu, « Actions décidées » pointe vers les tâches créées pendant la réunion.</p>
-<p>Une relation peut être <b>à sens unique</b> (c'est le réglage par défaut : seule la tâche montre son étape) ou <b>bidirectionnelle</b> : en activant l'interrupteur <b>« Relation bidirectionnelle »</b> (et en nommant la propriété créée en face), l'étape affiche aussi la liste de ses tâches. Pour un espace projet, on choisit le bidirectionnel : de n'importe quelle page, on voit ce qui y est lié.</p>
+<h3>2. Deux notions pour relier les bases</h3>
+<p>Pour que ces trois bases fonctionnent ensemble, deux notions sont nécessaires. Elles font chacune l'objet d'un thème à part, juste après celui-ci :</p>
+<ul>
+<li>la <b>Relation</b>, qui dit quelle tâche appartient à quelle étape, et quelle réunion a décidé quelle tâche ;</li>
+<li>l'<b>Agrégation</b>, qui calcule l'avancement d'une étape à partir de l'état de ses tâches.</li>
+</ul>
 
-<h3>3. L'agrégation : calculer à partir des pages reliées</h3>
-<p>Une propriété <b>Agrégation</b> va chercher une propriété dans les pages reliées et fait un calcul dessus : compter, additionner, faire une moyenne, trouver la date la plus récente, ou calculer un <b>pourcentage</b>. Sur une étape de la feuille de route, une agrégation sur l'état de ses tâches donne son <b>avancement en %</b>, mis à jour dès qu'une tâche passe à « Terminé ». Plus personne n'a à le calculer ni à le recopier.</p>
-
-<h3>4. Ce que ça change en réunion</h3>
+<h3>3. Ce que ça change en réunion</h3>
 <ul>
 <li>On ouvre le <b>compte rendu</b> du jour. Chaque décision devient une tâche, créée directement depuis la propriété « Actions décidées », avec un responsable et une échéance.</li>
 <li>Ces tâches apparaissent aussitôt dans le <b>kanban</b> de l'équipe et dans la vue « Mes tâches » de chaque responsable.</li>
 <li>La <b>feuille de route</b> montre où en est chaque étape, en % : on voit ce qui est en retard sans faire le tour de la table.</li>
 </ul>
 <p class="enpratique">🎯 <b>En pratique :</b> préparer un point d'avancement revient à ouvrir la chronologie. Les étapes en retard sont visibles d'un coup d'œil, et un clic sur une étape montre les tâches qui bloquent et leur responsable. Le compte rendu de la réunion précédente indique qui s'était engagé à quoi.</p>
+</section>
+
+<section class="theme"><h1>🔗 La relation : relier les pages de deux bases</h1>
+<p><b>Le problème.</b> Le projet a des étapes (Cadrage, Conception, Lancement) et des tâches (Rédiger le brief, Valider le budget, Maquette page d'accueil). Les étapes sont dans la base Feuille de route, les tâches dans la base Tâches. Tant que rien ne les relie, Notion ne sait pas que Rédiger le brief fait partie du Cadrage. On peut l'écrire dans un texte, mais Notion ne peut rien en faire : ni l'afficher sur l'étape, ni s'en servir pour un calcul.</p>
+
+<h3>1. L'idée</h3>
+<p>Une propriété <b>Relation</b> est un lien entre des pages de deux bases. Dans la ligne d'une étape, on désigne les tâches qui en font partie. Ce n'est pas un texte recopié : c'est un vrai lien vers la page de la tâche. On clique dessus, et on arrive sur la tâche.</p>
+<p><b>Une image.</b> Dans un établissement, il y a une liste de classes et une liste d'élèves. La Relation, c'est la liste des élèves inscrits dans chaque classe : dans la ligne « 1re A », on trouve Léa et Tom. Elle ne contient pas leurs notes, elle dit seulement qui est dans quelle classe.</p>
+
+<h3>2. Comment elle se règle</h3>
+<p>On ajoute une propriété de type Relation et on choisit <b>la base vers laquelle elle pointe</b>. Une Relation pointe toujours vers une base de données, jamais vers une simple page ou un document. Ensuite, dans chaque ligne, on clique dans la cellule et on choisit les pages à relier (« Lier ou créer une page… »). Une étape peut être reliée à plusieurs tâches.</p>
+
+<h3>3. Sens unique ou bidirectionnelle</h3>
+<table>
+<tr><th>Réglage</th><th>Ce qu'on voit</th><th>Quand l'utiliser</th></tr>
+<tr><td><b>À sens unique</b> (par défaut)</td><td>Seule la Feuille de route montre ses tâches. Rien n'apparaît côté Tâches.</td><td>Quand l'autre base n'a pas besoin de savoir.</td></tr>
+<tr><td><b>Relation bidirectionnelle</b> (interrupteur à activer)</td><td>Notion crée aussi une propriété dans l'autre base : chaque tâche affiche son étape. Si on relie d'un côté, l'autre côté se remplit tout seul.</td><td>Presque toujours dans un espace projet : de n'importe quelle page, on voit ce qui y est lié.</td></tr>
+</table>
+
+<h3>4. Ce qu'elle permet</h3>
+<ul>
+<li><b>Naviguer :</b> depuis une étape, ouvrir ses tâches ; depuis une tâche, retrouver son étape ou la réunion qui l'a décidée.</li>
+<li><b>Ne rien recopier :</b> la tâche n'existe qu'à un seul endroit, la base Tâches. L'étape et le compte rendu affichent un lien vers elle, pas une copie.</li>
+<li><b>Calculer :</b> c'est la condition pour faire une Agrégation (thème suivant).</li>
+</ul>
+
+<p class="savoir">⚠️ <b>À ne pas confondre.</b> La propriété <b>Personne</b> désigne un compte Notion (un membre ou un invité), pas une page d'une base. Une propriété <b>Sélectionner</b> est une étiquette. Ni l'une ni l'autre ne relie deux bases.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> dans un espace projet, on crée deux relations bidirectionnelles. Feuille de route ↔ Tâches (chaque tâche dans son étape) et Réunions ↔ Tâches (chaque décision devient une tâche). Une fois ces liens posés, une réunion, ses décisions et l'étape concernée sont à un clic les unes des autres.</p>
+</section>
+
+<section class="theme dense"><h1>🧮 L'agrégation : calculer à partir des pages reliées</h1>
+<p><b>Le problème.</b> Le Cadrage est relié à ses tâches. Pour savoir où il en est, il faut encore ouvrir chaque tâche et compter celles qui sont terminées, et recommencer chaque fois qu'une tâche avance. L'information existe (l'état de chaque tâche), mais elle est dans la base Tâches, alors que la question se pose dans la Feuille de route.</p>
+
+<h3>1. L'idée</h3>
+<p><b>Agréger</b>, c'est rassembler plusieurs informations pour en tirer un seul résultat. Une propriété <b>Agrégation</b> va chercher une information dans les pages reliées à une ligne et affiche un résultat, pour chaque ligne, mis à jour tout seul.</p>
+<p><b>La même image.</b> La Relation donne la liste des élèves d'une classe. L'Agrégation, c'est la moyenne de la classe : on ne la tape pas, elle est calculée à partir des notes des élèves de cette classe, et elle change dès qu'une note change.</p>
+
+<h3>2. Trois questions, dans l'ordre</h3>
+<p>Pour calculer, une Agrégation a besoin de trois réponses. Chacune dépend de la précédente.</p>
+<table>
+<tr><th>Réglage</th><th>La question</th><th>Pour l'avancement d'une étape</th></tr>
+<tr><td><b>Relation</b></td><td>Quelles pages regarder ?</td><td><b>Tâches</b> : seulement les tâches reliées à l'étape, pas toute la base.</td></tr>
+<tr><td><b>Propriété cible</b></td><td>Quelle information lire dans ces pages ?</td><td><b>État</b> : c'est lui qui dit si une tâche est finie (ni le nom, ni l'échéance).</td></tr>
+<tr><td><b>Calculer</b></td><td>Quel calcul faire ?</td><td><b>Pourcentage › Pourcentage par groupe › Complete</b> : la part de tâches terminées.</td></tr>
+</table>
+<p>Sans Relation, il n'y a pas d'Agrégation possible : la première question n'a pas de réponse, et Notion grise les deux suivantes. Une Agrégation lit à travers <b>une</b> Relation de sa propre base, et la propriété cible est une colonne de <b>l'autre</b> base.</p>
+
+<h3>3. Comment Notion sait ce qui est « fini »</h3>
+<p>Il ne le devine pas. Les options du type <b>État</b> sont rangées en trois groupes fixes : À faire (Pas commencé), En cours (En cours) et Complete (Terminé). En choisissant le groupe <b>Complete</b>, on lui dit ce qui compte comme fini. Une tâche En cours compte pour zéro, pas pour une moitié : 1 tâche terminée sur 2 donne 50 %, quel que soit l'état de l'autre. C'est pour ça qu'on utilise le type État plutôt que Sélectionner, dont les options n'ont pas de groupes.</p>
+
+<h3>4. Exemple et erreur classique</h3>
+<p>Le Cadrage est relié à Rédiger le brief (Terminé) et Valider le budget (En cours) : l'Agrégation affiche <b>50 %</b>. Le jour où le budget est validé, elle affiche 100 %, sans que personne ne touche à la feuille de route. Le <b>Type d'affichage</b> permet de montrer ce chiffre sous forme de nombre, de barre ou d'anneau.</p>
+<p>Si on laisse la propriété cible sur <b>Nom</b> et qu'on choisit « % de cellules non vides », on obtient 100 % alors que tout n'est pas fini. Le calcul n'est pas faux : il donne la part de tâches qui ont un nom, et toutes en ont un. Une Agrégation répond exactement à la question qu'on lui pose. Si le résultat est absurde, c'est la question qu'il faut vérifier.</p>
+
+<h3>5. Ce qu'elle sait calculer d'autre</h3>
+<p>Selon la propriété cible : compter (combien de tâches), calculer un pourcentage (de cases cochées, de cellules remplies, d'un groupe d'état), additionner ou faire une moyenne (des montants, des heures), trouver une date (la dernière échéance des tâches d'une étape), ou simplement afficher les valeurs telles quelles.</p>
+
+<p class="savoir">⚠️ <b>À ne pas confondre avec « Calculer » en bas d'une colonne.</b> En bas de chaque colonne, Notion peut afficher un calcul sur <b>toute la colonne</b> de la base où l'on est (par exemple le % de tâches terminées dans tout le projet). L'Agrégation, elle, donne un résultat <b>pour chaque ligne</b>, à partir des pages reliées à cette ligne.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> une Agrégation sert chaque fois qu'on veut, dans une base, un résultat qui dépend des pages d'une autre base. L'avancement de chaque étape, le nombre de tâches encore ouvertes par réunion, le total des dépenses d'un projet ou la prochaine échéance d'une étape : à chaque fois, une Relation, une propriété cible et un calcul.</p>
 </section>
 
 <section class="theme dense"><h1>🔐 Partage, droits et espaces séparés</h1>
