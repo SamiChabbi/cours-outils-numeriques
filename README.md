@@ -36,4 +36,4 @@ Les faits, les noms de menus et les limites ont été vérifiés sur l'aide offi
 
 - 📖 [**Théorie de la séance 2 (PDF)**](Seance2_Theorie.pdf) : pages et bases de données, vues, espace projet, partage et droits, modèles ;
 - 🛠️ [**Script formateur**](https://samichabbi.github.io/cours-outils-numeriques/Scenario_Seance2.html) : pour chaque partie, ce que le formateur montre, puis ce que le participant refait sur son propre projet, avec les pièges et les questions.
-- 🖥️ [**Slides**](https://samichabbi.github.io/cours-outils-numeriques/Slides_Seance2.html) : 14 slides sur le pourquoi de chaque notion (aucun clic), avec un code couleur ①–⑤ commun avec le script.
+- 🖥️ [**Slides**](https://samichabbi.github.io/cours-outils-numeriques/Slides_Seance2.html) : 16 slides sur le pourquoi de chaque notion (aucun clic), avec un code couleur ①–⑤ commun avec le script.

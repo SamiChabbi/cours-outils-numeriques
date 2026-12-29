@@ -4,7 +4,7 @@ body{font-family:"DejaVu Sans",system-ui,sans-serif;font-size:9.6pt;line-height:
 section.theme{page-break-before:always}
 section.theme:first-of-type{page-break-before:avoid}
 h1{font-size:15pt;color:#1a56db;margin:0 0 8px;border-bottom:3px solid #1a56db;padding-bottom:4px}
-h3{font-size:10.8pt;color:#1a56db;margin:8px 0 3px}
+h3{font-size:10.8pt;color:#1a56db;margin:8px 0 3px;break-after:avoid;page-break-after:avoid}
 p{margin:5px 0}
 ul{margin:4px 0;padding-left:20px}
 li{margin:2px 0}
@@ -16,6 +16,7 @@ code{background:#f3f4f6;border:1px solid #e5e7eb;border-radius:3px;padding:0 3px
 .savoir{background:#fff5f5;border-left:4px solid #e02424;border-radius:4px;padding:6px 10px;margin-top:10px}
 .source{font-size:8.5pt;color:#6b7280;margin-top:14px;border-top:1px solid #e5e7eb;padding-top:4px}
 section.theme.dense{font-size:9.2pt}
+section.theme.suite{page-break-before:auto;margin-top:14px}
 </style></head><body>
 <div class="entete">Séance 2 — Notion comme espace de pilotage de projet · Théorie</div>
 
@@ -151,42 +152,95 @@ section.theme.dense{font-size:9.2pt}
 <p class="enpratique">🎯 <b>En pratique :</b> une Agrégation sert chaque fois qu'on veut, dans une base, un résultat qui dépend des pages d'une autre base. L'avancement de chaque étape, le nombre de tâches encore ouvertes par réunion, le total des dépenses d'un projet ou la prochaine échéance d'une étape : à chaque fois, une Relation, une propriété cible et un calcul.</p>
 </section>
 
-<section class="theme dense"><h1>🔐 Partage, droits et espaces séparés</h1>
-<p><b>Le problème.</b> On travaille sur plusieurs projets avec des personnes différentes : une équipe, des associés, un client, un prestataire. Tout le monde ne doit pas tout voir, et certains doivent pouvoir lire sans rien modifier. Notion organise ça à trois niveaux : l'espace de travail, l'espace d'équipe et la page.</p>
+<section class="theme dense"><h1>🔐 Partage et droits d'accès</h1>
+<p><b>Le problème.</b> Sur un projet, il y a l'équipe, parfois un associé, un client, un prestataire. On partage « pour que ce soit plus simple » : tout le monde en accès complet, ou un lien envoyé par e-mail. Quelques semaines plus tard, le prestataire a invité son sous-traitant, le client tombe sur le budget, et plus personne ne sait qui voit quoi. Pour maîtriser ses partages dans Notion, on retrouve les notions vues avec Google Drive, avec quelques différences importantes.</p>
 
-<h3>1. Membres et invités</h3>
-<ul>
-<li>L'<b>espace de travail</b> est le niveau le plus haut : celui d'une organisation (une entreprise, une start-up, une association), avec ses membres et son abonnement.</li>
-<li>Un <b>membre</b> fait partie de l'espace de travail : il voit les espaces d'équipe ouverts et peut tout créer. Sur une offre payante, chaque membre est facturé.</li>
-<li>Un <b>invité</b> est une personne extérieure à qui on a partagé <b>une page précise</b>. Il ne voit que cette page et ses sous-pages, rien d'autre. Les invités sont gratuits ; l'offre gratuite en permet 10.</li>
-</ul>
+<h3>1. Ce que vous savez déjà avec Drive</h3>
+<table>
+<tr><th>Question</th><th>Google Drive</th><th>Notion</th></tr>
+<tr><td>Ce qu'on partage</td><td>un fichier ou un dossier</td><td>une page (avec tout ce qu'elle contient : sous-pages, bases)</td></tr>
+<tr><td>Les rôles</td><td>Lecteur, Commentateur, Éditeur</td><td>cinq niveaux d'accès, dont deux payants</td></tr>
+<tr><td>Repartager</td><td>une case à décocher pour les éditeurs</td><td>pas de case : seul l'<b>Accès complet</b> permet de partager</td></tr>
+<tr><td>L'héritage</td><td>sur un fichier, on ne peut pas donner moins que sur son dossier</td><td>sur une sous-page, on peut donner <b>moins</b> (en la dissociant) ou plus</td></tr>
+<tr><td>L'espace commun</td><td>le Drive partagé (compte d'entreprise)</td><td>l'espace d'équipe (possible avec l'offre gratuite)</td></tr>
+</table>
 
 <h3>2. Les niveaux d'accès</h3>
-<p>On partage une page avec le bouton <b>« Partager »</b> en haut à droite, en choisissant un niveau :</p>
-<table>
+<p>Chaque niveau contient le précédent. La règle d'usage est la même que dans Drive : <b>on donne le niveau le plus bas qui suffit</b>.</p>
+<table class="serre">
 <tr><th>Niveau</th><th>Ce qu'il permet</th><th>Offre</th></tr>
-<tr><td><b>Accès complet</b></td><td>Tout modifier et <b>partager</b> la page avec qui il veut</td><td>Gratuite</td></tr>
-<tr><td><b>Modifications autorisées</b></td><td>Tout modifier, mais pas partager</td><td><b>Payante (Plus)</b></td></tr>
-<tr><td><b>Modifications de contenu autorisées</b></td><td><i>(bases de données uniquement)</i> Créer et modifier des pages et leurs valeurs, sans toucher à la structure ni aux vues</td><td><b>Payante (Plus)</b></td></tr>
-<tr><td><b>Commentaires autorisés</b></td><td>Lire et commenter, sans rien modifier</td><td>Gratuite</td></tr>
-<tr><td><b>Lecture seule</b></td><td>Lire seulement</td><td>Gratuite</td></tr>
+<tr><td>Lecture seule</td><td>Lire.</td><td>Gratuite</td></tr>
+<tr><td>Commentaires autorisés</td><td>En plus : commenter. Il propose, il ne modifie rien.</td><td>Gratuite</td></tr>
+<tr><td>Modifications de contenu autorisées</td><td>(bases uniquement) En plus : créer et modifier des pages et leurs valeurs, sans toucher à la structure ni aux vues.</td><td>Plus</td></tr>
+<tr><td>Modifications autorisées</td><td>En plus : tout modifier, mais <b>sans partager</b>.</td><td>Plus</td></tr>
+<tr><td>Accès complet</td><td>En plus : <b>partager la page avec qui il veut</b> et changer les accès des autres.</td><td>Gratuite</td></tr>
 </table>
-<p>Deux règles :</p>
-<ul>
-<li><b>Héritage</b> : les sous-pages reçoivent les droits de la page parente. Si on change les droits d'une sous-page, Notion demande de confirmer avec <b>« Changer et dissocier »</b> : elle ne suit plus sa parente.</li>
-<li><b>L'accès le plus large l'emporte</b> : si quelqu'un a « Lecture seule » sur une page, mais que tout l'espace de travail a « Accès complet », il a l'accès complet.</li>
-</ul>
-<p>Dans le même menu, l'<b>accès général</b> règle le sort de ceux qui ne sont pas invités nommément : <b>« Uniquement les personnes invitées »</b> (le réglage sûr), <b>« Tous les membres de [l'espace] »</b>, ou <b>« Toute personne disposant du lien »</b>. L'onglet <b>« Publier »</b> transforme la page en site public.</p>
-<p class="savoir" style="margin-top:6px">💶 <b>Gratuit ou payant ?</b> Avec l'offre gratuite, un invité peut seulement <b>lire</b>, <b>commenter</b>, ou <b>tout faire, partage compris</b> (Accès complet). Les niveaux intermédiaires « modifier sans partager » demandent l'offre <b>Plus</b>. Notion propose un essai gratuit de 14 ou 30 jours ; il demande en général une carte bancaire et devient payant à la fin si on n'annule pas.</p>
+<p><b>La conséquence à connaître.</b> Avec l'offre gratuite, le seul niveau qui permet de modifier est l'Accès complet, et il permet aussi de partager. Un prestataire qui doit mettre à jour ses tâches peut donc, en gratuit, inviter qui il veut. Pour l'éviter, il faut l'offre Plus (« Modifications autorisées ») ou garder les extérieurs en Commentaires autorisés.</p>
 
-<h3>3. Des espaces séparés par projet : trois outils</h3>
+<h3>3. L'héritage : l'emplacement d'une page décide de qui la voit</h3>
+<p>Comme dans Drive, l'accès « descend » : une sous-page prend les droits de sa page parente, et elle reste liée à la page ou à l'espace d'équipe dans lequel elle se trouve. Conséquences :</p>
+<ul>
+<li><b>Partager la page du projet suffit</b>, y compris pour les pages et les bases qu'on y ajoutera plus tard ;</li>
+<li><b>Ranger, c'est partager</b> : une page qu'on crée ou qu'on <b>déplace</b> dans le projet prend aussitôt les accès du projet. À l'inverse, une page qu'on sort du projet pour la remettre à la racine de ses Pages privées redevient privée. Avant de déplacer une page, on se demande donc qui la verra à son nouvel endroit ;</li>
+<li><b>Donner moins sur une sous-page</b> est possible, contrairement à un fichier Drive. Notion demande de confirmer avec « Changer et dissocier » : la sous-page garde ses propres réglages et ne suit plus les changements de sa parente.</li>
+</ul>
+<p><b>L'accès le plus large l'emporte.</b> Si une personne a accès par deux chemins (invitée en Lecture seule, mais aussi membre d'un espace d'équipe en Accès complet), Notion applique le plus large. Avant de croire une page protégée, on vérifie dans « Partager » tous les accès qu'elle a.</p>
+
+<h3>4. Ce que le partage ne cache pas</h3>
+<ul>
+<li><b>Les vues ne cachent rien.</b> Une vue filtrée « Mes tâches » trie l'affichage, elle ne protège rien : un invité qui a accès à la base Tâches voit <b>toutes</b> les tâches, toutes les colonnes et toutes les vues. Limiter l'accès ligne par ligne ou colonne par colonne existe, mais à partir de l'offre Business.</li>
+<li><b>Les informations sensibles se rangent à part.</b> Le budget, les contrats, les marges vont dans une page séparée, non partagée, et pas dans une colonne de la base Tâches.</li>
+</ul>
+
+<h3>5. L'accès général et le lien</h3>
+<p>Dans « Partager », l'accès général règle le sort de ceux qu'on n'a pas invités nommément : « Uniquement les personnes invitées » (le réglage sûr), « Tous les membres de [l'espace] », ou « Toute personne disposant du lien ». Comme dans Drive, un lien ne vérifie pas qui l'ouvre : s'il est transféré, il circule. L'onglet « Publier » transforme la page en site public : ses sous-pages sont publiées avec elle, et elle peut apparaître dans les moteurs de recherche si on coche l'option.</p>
+
+<p class="savoir">💶 <b>Ce que l'offre gratuite ne permet pas de bloquer.</b> Dans Paramètres › Sécurité, interdire les liens publics, la duplication de pages vers un autre espace de travail et l'export de pages demande une offre supérieure. C'est l'équivalent de la case Drive « empêcher de télécharger », mais ici elle est payante. Pour un document vraiment confidentiel, la seule protection gratuite est de ne pas le partager.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> l'équipe a accès à la page du projet, le client y est invité en Commentaires autorisés, l'accès général reste sur « Uniquement les personnes invitées », et le budget vit dans une page à part. Pour un prestataire qui doit modifier : soit on accepte qu'il puisse repartager, soit on passe à l'offre Plus.</p>
+</section>
+
+<section class="theme dense suite"><h1>🏢 Membres, invités et espaces séparés</h1>
+<p><b>Le problème.</b> Pierre mène plusieurs projets. Des personnes arrivent sur un projet, d'autres repartent. Il faut que chacun trouve son projet sans voir ceux des autres, et que le jour où quelqu'un s'en va, le projet ne parte pas avec lui. Notion répond à trois niveaux : l'espace de travail, l'espace d'équipe et la page.</p>
+
+<h3>1. Membre, invité, membre restreint</h3>
+<table>
+<tr><th></th><th>Ce qu'il voit</th><th>Ce qu'il peut faire</th><th>Coût sur une offre payante</th></tr>
+<tr><td><b>Membre</b></td><td>les espaces d'équipe ouverts, et les pages qu'on lui partage</td><td>créer ses pages, rejoindre des espaces d'équipe, inviter</td><td>une place payante par membre</td></tr>
+<tr><td><b>Membre restreint</b></td><td>seulement les espaces d'équipe où on l'ajoute et les pages qu'on lui partage (il n'est pas ajouté à l'espace d'équipe par défaut)</td><td>comme un membre, mais il ne crée pas d'espace d'équipe et ne partage qu'avec les personnes de ses espaces et pages</td><td>compté comme un membre</td></tr>
+<tr><td><b>Invité</b></td><td>seulement les pages qu'on lui a partagées (« Pages partagées »)</td><td>ne voit pas les espaces d'équipe, ne change aucun réglage, n'ajoute pas de membres</td><td>gratuit (10 invités avec l'offre gratuite)</td></tr>
+</table>
+<p>Quand on invite quelqu'un sur une page, Notion propose parfois d'en faire un membre. Si la personne est extérieure, on répond « Ignorer pour l'instant » : elle reste invitée.</p>
+
+<h3>2. L'espace d'équipe : le « Drive partagé » de Notion</h3>
+<p>Un espace d'équipe regroupe les pages d'une équipe ou d'un projet, avec ses propres membres et ses propres droits. Il se crée dans Paramètres › Espaces d'équipe › « Nouvel espace d'équipe », y compris avec l'offre gratuite. Son réglage de sécurité :</p>
+<table class="serre">
+<tr><th>Type</th><th>Qui le voit, qui y entre</th><th>Offre</th></tr>
+<tr><td>Par défaut</td><td>tous les membres de l'espace de travail en font partie</td><td>Gratuite</td></tr>
+<tr><td>Ouvert</td><td>tout le monde le voit et peut le rejoindre</td><td>Gratuite</td></tr>
+<tr><td>Fermé</td><td>tout le monde le voit, mais on n'y entre que sur invitation</td><td>Gratuite</td></tr>
+<tr><td>Privé</td><td>seuls ses membres savent qu'il existe</td><td>Payante (Business)</td></tr>
+</table>
+<p>Ses propriétaires fixent les droits par défaut de ses pages et décident qui peut y inviter.</p>
+
+<h3>3. Trois outils, trois situations</h3>
 <table>
 <tr><th>Situation</th><th>Outil</th><th>Pourquoi</th></tr>
-<tr><td>Des organisations différentes, chacune avec ses propres membres (une start-up, un projet d'école, une agence)</td><td><b>Un espace de travail par organisation</b></td><td>Membres, abonnement et données séparés. On passe de l'un à l'autre en un clic, avec le même compte.</td></tr>
-<tr><td>Plusieurs équipes ou projets dans la même organisation</td><td><b>Un espace d'équipe par projet</b></td><td>Chacun a ses membres et ses droits. Un espace d'équipe peut être <b>Ouvert</b> (tout membre peut le rejoindre), <b>Fermé</b> (visible, sur invitation) ou <b>Privé</b> (invisible ; offres Business et Enterprise).</td></tr>
-<tr><td>Une personne extérieure sur un seul sujet (un client, un prestataire)</td><td><b>Inviter sur une page</b></td><td>Il ne voit que cette page. On choisit son niveau, souvent « Commentaires autorisés ».</td></tr>
+<tr><td>Des organisations différentes (une entreprise, une association)</td><td>Un espace de travail par organisation</td><td>Membres, abonnement et données séparés. On passe de l'un à l'autre en bas à gauche, avec le même compte.</td></tr>
+<tr><td>Plusieurs projets dans la même organisation</td><td>Un espace d'équipe par projet, souvent Fermé</td><td>Chaque projet a ses membres. Ceux des autres projets le voient sans y entrer.</td></tr>
+<tr><td>Une personne extérieure sur un seul sujet</td><td>Une invitation sur la page du projet</td><td>Elle ne voit que cette page. On choisit son niveau, souvent Commentaires autorisés.</td></tr>
 </table>
-<p class="enpratique">🎯 <b>En pratique :</b> un client est <b>invité</b> sur la seule page de suivi de son projet, en « Commentaires autorisés ». Un prestataire reçoit « Modifications de contenu autorisées » sur la base Tâches : il met à jour ses tâches, mais ne peut pas casser les vues de l'équipe (offre payante). Les informations sensibles (budget, contrats) restent dans une page à part, non partagée.</p>
+
+<h3>4. Quand quelqu'un s'en va</h3>
+<p>Dans Drive, la question était « à qui appartient le fichier ? ». Dans Notion, la question est <b>« où est rangée la page ? »</b>. Quand un membre est retiré de l'espace de travail, les pages de ses <b>Pages privées</b> sont masquées. L'aide Notion précise qu'elles ne réapparaissent que si on réintègre ce même compte. Les pages rangées dans un espace d'équipe restent en place, pour l'équipe. Récupérer les pages privées de quelqu'un qui part n'est possible qu'avec l'offre Enterprise.</p>
+<p><b>La règle qui en découle :</b> un projet partagé ne vit pas dans les Pages privées de quelqu'un, il vit dans un espace d'équipe.</p>
+
+<h3>5. Garder le contrôle dans le temps</h3>
+<ul>
+<li><b>Page par page :</b> le bouton « Partager » liste toutes les personnes qui ont accès, avec leur niveau.</li>
+<li><b>Pour tout l'espace :</b> Paramètres › Personnes, onglets Invités et Membres, liste tout le monde. C'est là qu'on retire quelqu'un à la fin d'une mission. Le lien « Ajouter des membres via un lien » s'y trouve aussi : s'il est activé, toute personne qui ouvre ce lien devient automatiquement membre (une place payante sur une offre payante). On peut le désactiver avec son interrupteur.</li>
+<li><b>En cas d'erreur :</b> l'historique d'une page permet de revenir à une version précédente, sur 7 jours avec l'offre gratuite (30 jours avec Plus).</li>
+</ul>
+<p class="enpratique">🎯 <b>En pratique :</b> un espace de travail pour l'organisation, un espace d'équipe Fermé par projet, les associés comme membres de leur projet, les clients et prestataires invités sur la seule page de leur projet. Une fois par mois, un coup d'œil à Paramètres › Personnes pour retirer ceux qui ont fini.</p>
 </section>
 
 <section class="theme"><h1>📐 Modèles réutilisables</h1>
@@ -211,6 +265,6 @@ section.theme.dense{font-size:9.2pt}
 <h3>4. La galerie de modèles</h3>
 <p>Notion propose aussi des modèles tout faits (gestion de projet, comptes rendus, feuille de route), accessibles depuis la barre latérale. Ils sont utiles pour s'inspirer, mais un kit construit soi-même est plus simple à maîtriser : on sait à quoi sert chaque propriété.</p>
 <p class="enpratique">🎯 <b>En pratique :</b> un nouveau projet démarre en deux minutes. On duplique le kit, on le place dans l'espace d'équipe du projet, on invite les personnes concernées. Les comptes rendus ont toujours la même forme, donc on retrouve les décisions de n'importe quelle réunion au même endroit.</p>
-<div class="source">Sources : aide Notion en français (notion.com/fr/help) : bases de données, propriétés, vues, relations et agrégations, modèles de bases de données, partage et autorisations, espaces d'équipe, membres et invités ; page des offres (notion.com/pricing). Consultées le 26/12/2026.</div>
+<div class="source">Sources : aide Notion en français (notion.com/fr/help) : bases de données, propriétés, vues, relations et agrégations, modèles de bases de données, partage et autorisations, espaces d'équipe, membres et invités ; page des offres (notion.com/pricing). Consultées le 26/12/2026 et le 29/12/2026.</div>
 </section>
 </body></html>
