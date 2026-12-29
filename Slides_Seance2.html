@@ -68,6 +68,7 @@
   .nt{width:100%;border-collapse:separate;border-spacing:0;font-size:.95em;margin:.4em 0}
   .nt th{background:none;color:var(--gris);font-weight:500;border:none;border-bottom:1px solid #e5e7eb;text-align:left;padding:.45em .6em}
   .nt td{border:none;border-bottom:1px solid #f1f1f1;padding:.5em .6em}
+  .nt.mi td,.nt.mi th{padding:.22em .6em}
   .pill{display:inline-block;border-radius:6px;padding:0 .45em;font-size:.9em}
   .p-ok{background:#dcfce7;color:#166534}.p-cours{background:#dbeafe;color:#1e40af}.p-pas{background:#f3f4f6;color:#374151}
   .p-h{background:#fee2e2;color:#991b1b}.p-m{background:#fef3c7;color:#92400e}
@@ -291,18 +292,20 @@
 <!-- 11a -->
 <section class="slide" data-p="4">
   <div class="tag">Partage et droits</div>
-  <h2>Ranger une page, c'est décider qui la voit</h2>
-  <div class="schema" style="margin:.4em 0 1em">
-    <div class="bloc"><b>📁 Projet</b><small>partagé à l'équipe et au client</small></div>
-    <div class="fl">→</div>
-    <div class="bloc v"><b>✅ Tâches · 📝 Réunions</b><small>suivent toutes seules</small></div>
-    <div class="fl">&nbsp;</div>
-    <div class="bloc o"><b>💰 Budget</b><small>dans une page à part, non partagée</small></div>
-  </div>
-  <div class="note">
-    <div style="background:#fef2f2"><b style="color:#b91c1c">Le budget dans une colonne de Tâches</b><br>le client le voit, même dans une vue filtrée.</div>
-    <div style="background:#fef2f2"><b style="color:#b91c1c">Le projet dans vos Pages privées</b><br>il dépend de vous : si vous partez, l'équipe peut le perdre.</div>
-    <div style="background:#ecfdf5"><b style="color:#047857">Le projet dans un espace d'équipe</b><br>il reste à l'équipe, quoi qu'il arrive.</div>
+  <h2>L'endroit où vous rangez une page décide qui la voit</h2>
+  <div class="duo">
+    <div class="pan" style="background:#fffbeb">
+      <h3 style="color:#b45309">📁 Dans le projet partagé</h3>
+      <div class="chip"><span class="ico">👥</span><div><b>Elle est vue par tous ceux qui ont accès au projet</b><small>sans que vous la partagiez</small></div></div>
+      <div class="chip"><span class="ico">✅</span><div><b>Tâches, Réunions</b><small>l'équipe et le client y ont accès automatiquement</small></div></div>
+      <div class="fin">Ici : ce que tout le monde peut voir.</div>
+    </div>
+    <div class="pan" style="background:#f3f4f6">
+      <h3 style="color:#374151">🔒 En dehors du projet</h3>
+      <div class="chip"><span class="ico">🙈</span><div><b>Elle reste privée</b><small>tant que vous ne la partagez pas</small></div></div>
+      <div class="chip"><span class="ico">💰</span><div><b>Le Budget</b><small>dans une page à part, pas dans une colonne de Tâches</small></div></div>
+      <div class="fin">Ici : ce que le client ne doit pas voir.</div>
+    </div>
   </div>
 </section>
 
@@ -319,6 +322,28 @@
     <div><b>Un membre</b> fait partie de l'équipe et voit les pages ouvertes à tous.</div>
     <div><b>Un invité</b> ne voit que les pages qu'on lui a partagées.</div>
   </div>
+</section>
+
+<!-- 11c -->
+<section class="slide" data-p="4">
+  <div class="tag">Partage et droits</div>
+  <h2>Membre ou invité en Accès complet ?</h2>
+  <table class="nt mi" style="font-size:.72em;margin:.1em 0">
+    <tr><th>En offre gratuite</th><th style="text-align:center">Membre <small>(= propriétaire)</small></th><th style="text-align:center">Invité en Accès complet</th></tr>
+    <tr><td>Modifier les pages qu'on lui partage</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+    <tr><td>Repartager ces pages à d'autres</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+    <tr><td>Supprimer ces pages</td><td style="text-align:center">✅</td><td style="text-align:center">✅</td></tr>
+    <tr><td>Voir les pages qu'on ne lui a pas partagées</td><td style="text-align:center">❌</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Voir vos Pages privées</td><td style="text-align:center">❌</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Voir les pages partagées à « tous les membres »</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Entrer dans un espace d'équipe</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Créer ses propres pages dans votre espace</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Ouvrir les Paramètres de l'espace</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Inviter ou retirer des gens de l'espace</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Vous retirer, vous, de votre propre espace</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+    <tr><td>Supprimer tout l'espace de travail</td><td style="text-align:center">✅</td><td style="text-align:center">❌</td></tr>
+  </table>
+  <div style="margin-top:.3em;font-weight:600">Sur les pages partagées, ils sont égaux. Sur le reste de l'espace, l'invité n'a aucun pouvoir.</div>
 </section>
 
 <!-- 12 -->
