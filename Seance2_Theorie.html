@@ -211,16 +211,8 @@ section.theme.suite{page-break-before:auto;margin-top:14px}
 </table>
 <p>Quand on invite quelqu'un sur une page, Notion propose parfois d'en faire un membre. Si la personne est extérieure, on répond « Ignorer pour l'instant » : elle reste invitée.</p>
 
-<h3>2. L'espace d'équipe : le « Drive partagé » de Notion</h3>
-<p>Un espace d'équipe regroupe les pages d'une équipe ou d'un projet, avec ses propres membres et ses propres droits. Il se crée dans Paramètres › Espaces d'équipe › « Nouvel espace d'équipe », y compris avec l'offre gratuite. Son réglage de sécurité :</p>
-<table class="serre">
-<tr><th>Type</th><th>Qui le voit, qui y entre</th><th>Offre</th></tr>
-<tr><td>Par défaut</td><td>tous les membres de l'espace de travail en font partie</td><td>Gratuite</td></tr>
-<tr><td>Ouvert</td><td>tout le monde le voit et peut le rejoindre</td><td>Gratuite</td></tr>
-<tr><td>Fermé</td><td>tout le monde le voit, mais on n'y entre que sur invitation</td><td>Gratuite</td></tr>
-<tr><td>Privé</td><td>seuls ses membres savent qu'il existe</td><td>Payante (Business)</td></tr>
-</table>
-<p>Ses propriétaires fixent les droits par défaut de ses pages et décident qui peut y inviter.</p>
+<h3>2. L'espace d'équipe</h3>
+<p>Un espace d'équipe regroupe les pages d'un projet avec ses propres membres et ses propres droits. Il a son thème à lui, à la suite de celui-ci.</p>
 
 <h3>3. Trois outils, trois situations</h3>
 <table>
@@ -241,6 +233,49 @@ section.theme.suite{page-break-before:auto;margin-top:14px}
 <li><b>En cas d'erreur :</b> l'historique d'une page permet de revenir à une version précédente, sur 7 jours avec l'offre gratuite (30 jours avec Plus).</li>
 </ul>
 <p class="enpratique">🎯 <b>En pratique :</b> un espace de travail pour l'organisation, un espace d'équipe Fermé par projet, les associés comme membres de leur projet, les clients et prestataires invités sur la seule page de leur projet. Une fois par mois, un coup d'œil à Paramètres › Personnes pour retirer ceux qui ont fini.</p>
+</section>
+
+<style>section.theme.dense.eq{font-size:8.6pt}.eq table td,.eq table th{padding-top:2px;padding-bottom:2px}</style>
+<section class="theme dense eq"><h1>🏢 L'espace d'équipe : la place du projet</h1>
+<p><b>Le problème.</b> Sans espace d'équipe, un projet est rangé chez quelqu'un, dans ses Pages privées, et partagé page par page. À chaque nouvel arrivant, il faut repartager à la main. Et si la personne qui le range quitte l'espace de travail, l'équipe risque de perdre le projet.</p>
+<p><b>L'idée.</b> Un espace d'équipe est une section de l'espace de travail réservée à un projet ou à une équipe. Il a son nom dans la barre latérale, ses membres et ses droits. Les pages qu'on y range appartiennent à l'espace d'équipe, pas à la personne qui les a créées. C'est l'équivalent du Drive partagé de la séance 1.</p>
+
+<h3>1. Le créer</h3>
+<p>Paramètres › Espaces d'équipe › « Nouvel espace d'équipe ». On choisit un nom, une description et un réglage de sécurité. Les textes ci-dessous sont ceux que Notion affiche :</p>
+<table class="serre">
+<tr><th>Réglage</th><th>Ce que dit Notion</th><th>Offre</th></tr>
+<tr><td>Par défaut</td><td>Tous les membres de l'espace de travail doivent être membres</td><td>Gratuite</td></tr>
+<tr><td>Ouvert</td><td>Tout le monde peut voir cet espace d'équipe et le rejoindre</td><td>Gratuite</td></tr>
+<tr><td>Fermé</td><td>Tout le monde peut voir cet espace d'équipe, mais pas le rejoindre</td><td>Gratuite</td></tr>
+<tr><td>Privé</td><td>Seuls les membres de cet espace d'équipe ont connaissance de son existence</td><td>Business</td></tr>
+</table>
+<p>Pour un projet, on choisit <b>Fermé</b> : les autres membres de l'espace de travail savent qu'il existe, mais n'y entrent que si on les ajoute.</p>
+
+<h3>2. Qui peut y entrer, avec quel rôle</h3>
+<p>Notion propose d'inviter des personnes juste après la création, ou plus tard avec « Ajouter des membres » (menu ⋯). Deux rôles, gratuits :</p>
+<table class="serre">
+<tr><th>Rôle</th><th>Ce que dit Notion</th></tr>
+<tr><td>Propriétaire de l'espace d'équipe</td><td>peut modifier les paramètres de l'espace d'équipe et a l'accès complet aux pages</td></tr>
+<tr><td>Membre de l'espace d'équipe</td><td>ne peut pas modifier les paramètres de l'espace d'équipe, mais peut accéder aux pages qu'il contient</td></tr>
+</table>
+<p class="savoir">⚠️ Seuls les membres de l'espace de travail sont proposés : un invité n'entre pas dans un espace d'équipe. Et en offre gratuite, tout membre de l'espace de travail en est aussi propriétaire (voir le thème précédent). Un client ou un prestataire reste donc invité sur une page précise, avec le bouton Partager de cette page.</p>
+
+<h3>3. Les droits par défaut</h3>
+<p>Dans le menu ⋯ de l'espace d'équipe, « Paramètres de l'espace d'équipe », onglet Général, trois lignes fixent les droits sur toutes ses pages :</p>
+<table class="serre">
+<tr><th>Qui</th><th>Accès</th></tr>
+<tr><td>Propriétaires de l'espace d'équipe</td><td>Accès complet</td></tr>
+<tr><td>Membres de l'espace d'équipe</td><td>au choix : Accès complet, Commentaires autorisés, Lecture seule (Modifications autorisées demande l'offre Plus)</td></tr>
+<tr><td>Tous les autres membres de l'espace de travail</td><td>Aucun accès, pour un espace Fermé</td></tr>
+</table>
+<p>Sur chaque page de l'espace d'équipe, le bouton Partager affiche une ligne « Participants à » suivie du nom de l'espace d'équipe. Ajouter quelqu'un à l'espace d'équipe lui ouvre donc toutes ses pages d'un coup.</p>
+
+<h3>4. Les réglages de sécurité</h3>
+<p>Onglet Sécurité : qui peut inviter ou retirer des membres, qui peut réorganiser la section de l'espace d'équipe dans la barre latérale, et un lien d'invitation, qu'on peut désactiver. Désactiver les invités, les exports de page ou la publication de liens publics demande l'offre Enterprise.</p>
+
+<h3>5. Pour le projet suivant</h3>
+<p>Le menu ⋯ propose « Dupliquer l'espace d'équipe ». Notion copie les autorisations et les réglages, mais ni les pages ni les membres. Pour repartir d'un projet complet, on duplique aussi l'espace projet (thème « Modèles réutilisables »). Le même menu permet de le « Quitter » ou de l'« Archiver » pour tous ses membres.</p>
+<p class="enpratique">🎯 <b>En pratique :</b> TeamTam devient un espace d'équipe Fermé, avec les cofondateurs en membres de l'espace d'équipe. Le projet y est rangé, pas dans les Pages privées de quelqu'un. Les personnes extérieures sont invitées sur la seule page qui les concerne.</p>
 </section>
 
 <section class="theme"><h1>📐 Modèles réutilisables</h1>
